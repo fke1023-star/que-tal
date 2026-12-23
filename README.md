@@ -1,6 +1,6 @@
 # ¿Qué tal? 西语对话街
 
-A2 到 B2 日常对话练习，完全离线。16 个场景，每个 5 步；20 题水平测试和个人学习计划；84 道专项练习；2 个有声故事。
+A2 到 B2 日常对话练习，完全离线。28 个场景，每个 5 步；20 题水平测试和个人学习计划；84 道专项练习；2 个有声故事。
 
 - **装到安卓手机**：把整个文件夹推到 GitHub 仓库（main 分支）→ Actions → Build APK → 下载 `que-tal-apk`，解压得到 APK。
 - **发布成网页**：仓库 Settings → Pages → Source 选 GitHub Actions，然后在 Actions 里运行 Publish website。之后每次推送都会自动更新。
