@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'app.quetal'
+    compileSdk 34
+    defaultConfig { applicationId 'app.quetal'; minSdk 24; targetSdk 34
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1').toInteger()); versionName '1.0' }
+    // Fixed test key: a new APK installs over the old one and keeps the progress. Not for an app store.
+    signingConfigs { debug { storeFile file('debug.keystore'); storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

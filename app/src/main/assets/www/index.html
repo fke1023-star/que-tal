@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>¿Qué tal? 西语对话街</title>
+<meta name="claude:search" content="A Spanish conversation practice app for children around ten at B1 level, with a Chinese interface; every sentence can show Spanish, Chinese and English separately. The home screen is an illustrated street of twelve colourful buildings; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has daily review and two illustrated audio stories.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-display:swap}
+@font-face{font-family:Nun;src:url(fonts/nunito.woff2);font-weight:200 1000;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#ffd23f,#1c1748);--ink:light-dark(#1d1a3a,#f6f2ff);--card:light-dark(#fff,#2c2566);--soft:light-dark(#5a4a12,#c4bce8);--mute:light-dark(#5b5875,#bdb5e0);--me:light-dark(#1f4fd8,#3f6bf0);--hot:light-dark(#c92a3c,#ff7d88);--ok:light-dark(#0b7a4b,#6fe0a8);--road:light-dark(#3a3560,#0f0c2c);--line:light-dark(#d9d6ea,#4a4290)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nun,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,.es-t{font-family:Lilita,Nun,"PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--me);outline-offset:3px}h1:focus{outline:0}
+.w{max-width:1160px;margin:auto;padding:0 16px}.n{max-width:680px}
+.b{background:var(--card);border-radius:14px;padding:9px 18px;font-weight:800}.b.go{background:var(--me);color:#fff}.b[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;padding-block:26px 30px}
+.top h1{font-size:clamp(44px,9vw,76px)}.top p{margin:6px 0 0;max-width:34em;font-weight:600}
+.street{background:var(--road)}.street .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;background:var(--bg);max-width:1240px;margin:auto}
+.street{background:linear-gradient(var(--bg) calc(100% - 26px),var(--road) 0)}
+.h{display:flex;flex-direction:column;text-align:center;padding:0;border-bottom:26px solid var(--road);position:relative}
+.h .roof{height:18px;margin:0 -1px;background:repeating-linear-gradient(90deg,#b9402b 0 12px,#d9573d 12px 24px);border-radius:5px 5px 0 0}
+.h.f .roof{height:12px;background:light-dark(#fff,#8f86cf);border-radius:0}
+.h .wall{background:var(--c);color:var(--t);padding:14px 10px 0;display:flex;flex-direction:column;gap:10px}
+.win{display:flex;justify-content:center;gap:8px}.win i{width:18px;height:26px;border-radius:9px 9px 2px 2px;background:#0c0a2a8c;border:2px solid #ffffffb0}.win i.on{background:#ffe066;box-shadow:0 0 12px #ffe066}
+.h b{font:400 clamp(18px,2.2vw,23px)/1.1 Lilita,Nun,sans-serif;min-height:2.2em;display:grid;place-items:center}
+.h .shop{background:#fff;color:#1d1a3a;border-radius:10px 10px 0 0;margin:0 4px;padding:0 6px 8px;font-weight:800;font-size:15px;line-height:1.3;overflow:hidden}
+.h .aw{display:block;height:16px;margin:0 -6px 4px;background:repeating-linear-gradient(90deg,var(--a) 0 14px,#fff 14px 28px);border-radius:0 0 8px 8px}
+.h svg{width:72px;height:72px;display:block;margin:auto}.h:hover svg{transform:translateY(-3px)}
+@media(max-width:760px){.street .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.books{background:var(--road);color:#fff;padding:34px 0 44px}.books h2{font-size:32px;margin-bottom:16px}
+.bk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.bk button{background:#fff;color:#1d1a3a;border-radius:16px;display:flex;gap:16px;align-items:center;text-align:left;padding:12px}
+.bk img{width:112px;height:112px;object-fit:cover;border-radius:10px;flex:none}.bk .es-t{font-size:23px;display:block}
+details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;padding-top:10px;font-weight:800}details a{color:#ffd23f}
+</style>
+<main id="home">
+<div class="w top"><div><h1 tabindex="-1">¿Qué tal?</h1><p>走进一栋房子，练一段在西班牙每天都用得上的对话。练完一步，就亮一扇窗。</p></div>
+<div class="row"><button class="b go" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
+<div class="street"><div class="g" id="street"></div></div>
+<div class="books"><div class="w"><h2>Cuentos 听故事</h2><div class="bk" id="books"></div>
+<details><summary>内容来源与许可</summary><p>故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字略有改写（作者见每个故事末尾）。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
+</main>
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--bg)}#bar .w{display:flex;gap:10px;align-items:center;padding-block:10px}#bar .sp{flex:1}
+.hd{display:flex;gap:14px;align-items:center;margin:8px 0 14px}.hd svg{width:76px;height:76px;flex:none}.hd h1{font-size:36px}.hd p{margin:4px 0 0;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:20px}.steps button{background:#0c0a2a;color:#fff;border-radius:22px 22px 5px 5px;padding:12px 2px 8px;font-weight:800;font-size:15px}.steps .on{background:#ffe066;color:#1d1a3a;box-shadow:inset 0 0 0 2px #1d1a3a}.steps [aria-current]{outline:4px solid var(--me);outline-offset:2px}
+.tip{font-weight:700;margin:0 0 14px}
+.m{display:flex;margin:0 0 12px}.m>div{background:var(--card);border-radius:4px 18px 18px 18px;padding:12px 16px;max-width:88%}.m.y{justify-content:flex-end}.m.y>div{background:var(--me);color:#fff;border-radius:18px 4px 18px 18px}
+.m small{display:block;font-size:14px;font-weight:800;opacity:.85}.tri p{margin:0 0 4px}.x-es{font-size:19px;font-weight:700}.x-zh,.x-en{font-size:16px}.lg{display:flex;gap:6px;margin-top:6px}.lg button{min-width:52px;padding:0 10px;border-radius:10px;font-size:14px;font-weight:800;box-shadow:inset 0 0 0 2px var(--line)}.lg [aria-pressed=true]{background:var(--ink);color:var(--card);box-shadow:none}.m.y .lg button{box-shadow:inset 0 0 0 2px #ffffff80}.m.y .lg [aria-pressed=true]{background:#fff;color:#1f4fd8}.pg .lg button{box-shadow:inset 0 0 0 2px var(--ink)}.pg .lg [aria-pressed=true]{color:var(--bg)}.cue p,.ansr p{font-size:21px;font-weight:800}.cue p+p:not(.x-es),.ansr p:not(.x-es){font-size:17px;font-weight:600}.exr{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px;padding:8px 0;border-bottom:2px solid var(--line)}.exr:last-child{border:0}.exr .pl{align-self:start}#bm .tri{background:var(--card);border-radius:14px;padding:12px 16px;margin-top:8px}
+.pl{display:inline-flex;align-items:center;gap:8px;font-weight:800;padding:6px 12px 6px 6px}.pl svg{width:32px;height:32px;flex:none}.pl circle{fill:var(--ink)}.pl path{fill:var(--bg)}.m.y circle{fill:#fff}.m.y .pl path{fill:#1f4fd8}
+.m .pl{padding-left:0;min-height:44px}
+.box{background:var(--card);border-radius:18px;padding:18px;margin-bottom:16px}.box h2{font-size:24px;margin-bottom:8px}
+.op{display:block;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:13px 16px;margin-bottom:10px;font-size:18px;font-weight:700;border:3px solid transparent}.op:hover{border-color:var(--me)}.op.bad{border-color:var(--hot)}.op.good{border-color:var(--ok)}.op small{display:block;font-size:15px;color:var(--hot);font-weight:800;margin-top:4px}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:56px}.tiles button{background:var(--card);border-radius:10px;padding:8px 14px;font-weight:800;font-size:18px;border:2px solid var(--line)}#ans{border-bottom:4px solid var(--ink);padding-bottom:10px;margin-bottom:16px;min-height:66px}#ans .x{border-color:var(--hot);color:var(--hot)}
+.cue{font-size:21px;font-weight:800;margin:0 0 12px}.ansr{font-size:21px;font-weight:800;margin:12px 0 0}
+.rec{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.rec .live{background:var(--hot);color:light-dark(#fff,#1d1a3a)}.box .b:not(.go):not(.live){box-shadow:inset 0 0 0 2px var(--line)}
+.ex{display:grid;gap:4px}.pg img{width:100%;max-height:46vh;object-fit:contain;background:#fff;border-radius:18px;display:block}.pg .pl{margin-top:8px}.pg .x-es{font-size:20px}.end{padding-bottom:60px}
+.msg{font-weight:800;color:var(--ok)}
+</style>
+<div id="app" hidden><div id="bar"><div class="w n"><button class="b" id="back">← 回到街上</button><span class="sp"></span><button class="b" id="slow" aria-pressed="false">慢速</button></div></div><div class="w n end" id="v"></div></div>
+<script src="data.js"></script><script src="art.js"></script><script src="app.js"></script>
+</body></html>
