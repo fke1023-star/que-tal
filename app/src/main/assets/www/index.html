@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>¿Qué tal? 西语对话街</title>
-<meta name="claude:search" content="A Spanish conversation practice app for children around ten at B1 level, with a Chinese interface; every sentence can show Spanish, Chinese and English separately. The home screen is an illustrated street of twelve colourful buildings; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has daily review and two illustrated audio stories.">
+<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately. The home screen is an illustrated street of sixteen colourful buildings; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and two illustrated audio stories.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-@font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-display:swap}
+@font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-weight:400 900;font-display:swap}
 @font-face{font-family:Nun;src:url(fonts/nunito.woff2);font-weight:200 1000;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#ffd23f,#1c1748);--ink:light-dark(#1d1a3a,#f6f2ff);--card:light-dark(#fff,#2c2566);--soft:light-dark(#5a4a12,#c4bce8);--mute:light-dark(#5b5875,#bdb5e0);--me:light-dark(#1f4fd8,#3f6bf0);--hot:light-dark(#c92a3c,#ff7d88);--ok:light-dark(#0b7a4b,#6fe0a8);--road:light-dark(#3a3560,#0f0c2c);--line:light-dark(#d9d6ea,#4a4290)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nun,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
-h1,h2,.es-t{font-family:Lilita,Nun,"PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1,h2,.es-t{font-family:Lilita,Nun,"PingFang SC","Microsoft YaHei",sans-serif;font-weight:800;line-height:1.1;margin:0}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px}
 :focus-visible{outline:3px solid var(--me);outline-offset:3px}h1:focus{outline:0}
 .w{max-width:1160px;margin:auto;padding:0 16px}.n{max-width:680px}
@@ -31,7 +31,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-he
 .win{display:flex;justify-content:center;gap:8px}.win i{width:18px;height:26px;border-radius:9px 9px 2px 2px;background:#0c0a2a8c;border:2px solid #ffffffb0}.win i.on{background:#ffe066;box-shadow:0 0 12px #ffe066}
 .h b{font:400 clamp(18px,2.2vw,23px)/1.1 Lilita,Nun,sans-serif;min-height:2.2em;display:grid;place-items:center}
 .h .shop{background:#fff;color:#1d1a3a;border-radius:10px 10px 0 0;margin:0 4px;padding:0 6px 8px;font-weight:800;font-size:15px;line-height:1.3;overflow:hidden}
-.h .aw{display:block;height:16px;margin:0 -6px 4px;background:repeating-linear-gradient(90deg,var(--a) 0 14px,#fff 14px 28px);border-radius:0 0 8px 8px}
+.h small{display:block;font-size:13px;color:#5b5875}.h .aw{display:block;height:16px;margin:0 -6px 4px;background:repeating-linear-gradient(90deg,var(--a) 0 14px,#fff 14px 28px);border-radius:0 0 8px 8px}
 .h svg{width:72px;height:72px;display:block;margin:auto}.h:hover svg{transform:translateY(-3px)}
 @media(max-width:760px){.street .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .books{background:var(--road);color:#fff;padding:34px 0 44px}.books h2{font-size:32px;margin-bottom:16px}
@@ -41,7 +41,7 @@ details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;pa
 </style>
 <main id="home">
 <div class="w top"><div><h1 tabindex="-1">¿Qué tal?</h1><p>走进一栋房子，练一段在西班牙每天都用得上的对话。练完一步，就亮一扇窗。</p></div>
-<div class="row"><button class="b go" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
+<div class="row"><button class="b go" id="goTest">测测我的水平（20 题）</button><button class="b" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
 <div class="street"><div class="g" id="street"></div></div>
 <div class="books"><div class="w"><h2>Cuentos 听故事</h2><div class="bk" id="books"></div>
 <details><summary>内容来源与许可</summary><p>故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字略有改写（作者见每个故事末尾）。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
@@ -61,6 +61,7 @@ details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;pa
 .cue{font-size:21px;font-weight:800;margin:0 0 12px}.ansr{font-size:21px;font-weight:800;margin:12px 0 0}
 .rec{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.rec .live{background:var(--hot);color:light-dark(#fff,#1d1a3a)}.box .b:not(.go):not(.live){box-shadow:inset 0 0 0 2px var(--line)}
 .ex{display:grid;gap:4px}.pg img{width:100%;max-height:46vh;object-fit:contain;background:#fff;border-radius:18px;display:block}.pg .pl{margin-top:8px}.pg .x-es{font-size:20px}.end{padding-bottom:60px}
+.gap{color:var(--me);white-space:nowrap}.idk{color:var(--mute)}.bar{height:12px;border-radius:9px;background:#0c0a2a40;margin-bottom:16px;overflow:hidden}.bar i{display:block;height:100%;background:var(--me)}.lvl{display:flex;gap:18px;align-items:center;margin:10px 0 18px}.lvl>b{flex:none;font:400 64px/1 Lilita,sans-serif;background:var(--me);color:#fff;border-radius:44px 44px 8px 8px;padding:26px 18px 16px}.lvl h1{font-size:28px}.lvl p{margin:6px 0 0;font-weight:600}.sk{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:2px solid var(--line);font-weight:700}.sk .win i{background:light-dark(#d9d6ea,#151138);border-color:light-dark(#5b5875,#8f86cf)}.sk .win i.on{background:#ffc400}.fine{font-size:15px;margin:14px 0}.task{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;text-align:left;padding:12px 14px;border-radius:12px;box-shadow:inset 0 0 0 2px var(--line);margin-bottom:8px;font-weight:700}.task em{font-style:normal;font-weight:800;flex:none}.task.nx{background:var(--me);color:#fff;box-shadow:none}.task.dn em{color:var(--ok)}.wr{padding:14px 0;border-bottom:2px solid var(--line)}.wr>p{margin:8px 0 0}details.box{font-size:16px;margin-top:0}details.box summary{padding-top:8px}
 .msg{font-weight:800;color:var(--ok)}
 </style>
 <div id="app" hidden><div id="bar"><div class="w n"><button class="b" id="back">← 回到街上</button><span class="sp"></span><button class="b" id="slow" aria-pressed="false">慢速</button></div></div><div class="w n end" id="v"></div></div>

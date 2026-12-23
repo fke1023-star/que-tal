@@ -55,9 +55,10 @@ const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
 function home(){
   $('#street').innerHTML=SCENES.map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
-    return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}</span></span></button>`}).join('');
+    return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('');
   $('#books').innerHTML=STORIES.map(s=>`<button data-go="story-${s.id}"><img src="img/${s.id}-0.jpg" alt=""><span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br>${S.read[s.id]?'读完了，再读一遍':s.lv+'，有配音'}</span></button>`).join('');
-  const n=streak();$('#streak').textContent=n?`连续 ${n} 天`:'今天开始第一天'}
+  const n=streak();$('#streak').textContent=n?`连续 ${n} 天`:'今天开始第一天';
+  const p=S.pl,q=S.tp;$('#goTest').textContent=q?`继续水平测试（第 ${q.length+1} 题）`:p?`我的计划 ${p.lv}（${p.tasks.filter(isDone).length} / ${p.tasks.length}）`:'测测我的水平（20 题）';$('#goTest').dataset.go=q||!p?'test':'plan'}
 const bub=(s,i,show=ES)=>`<div class="m ${i%2?'y':''}"><div><small>${i%2?'你':s.who}</small>${pl(s.id+'-'+i,'听这句')}${tri(L(s.t[i]),show)}</div></div>`;
 const nextBtn=t=>`<button class="b go" data-next>${t}</button>`;
 function scene(){
@@ -110,7 +111,7 @@ function daily(){
   const all=SCENES.filter(s=>S.done[s.id]?.[0]||S.done[s.id]?.[1]).flatMap(s=>[1,3,5,7].map(i=>[s,i])),k=c=>c[0].id+'-'+c[1];
   const due=sh(all.filter(c=>!S.srs[k(c)]||S.srs[k(c)].d<=day())).slice(0,6);let n=0,ok=0;
   const hd='<div class="hd"><div><h1 tabindex="-1">今日快问快答</h1><p>听到一句，马上接一句。</p></div></div>';
-  const open=(m)=>{dropRec();const p=all.length?all[Math.random()*all.length|0][0]:SCENES[0],i=Math.random()*2|0;v.innerHTML=hd+`<p class="tip">${m}</p>`+qbox(p.id+'-q'+i,p.q[i],'<p style="margin:0">今天的聊天题：想到什么说什么，至少三句。</p>')+'<button class="b go" id="dd">聊完了</button>';$('#dd').onclick=()=>{active();location.hash=''}};
+  const open=(m)=>{dropRec();const p=all.length?all[Math.random()*all.length|0][0]:SCENES.find(s=>s.id==='finde'),i=Math.random()*2|0;v.innerHTML=hd+`<p class="tip">${m}</p>`+qbox(p.id+'-q'+i,p.q[i],'<p style="margin:0">今天的聊天题：想到什么说什么，至少三句。</p>')+'<button class="b go" id="dd">聊完了</button>';$('#dd').onclick=()=>{active();location.hash=''}};
   if(!all.length)return open('先去街上听完一段对话，它的句子就会出现在这里。今天先来聊聊：');
   const go=()=>{if(n>=due.length)return open(due.length?`${due.length} 句练完，${ok} 句脱口而出。最后聊一题：`:'今天要复习的都练完了。聊一题吧：');
     dropRec();const [s,i]=due[n];v.innerHTML=hd+`<p class="tip">第 ${n+1} / ${due.length} 句，来自“${s.zh}”</p>${bub(s,i-1,{})}<div class="box"><div class="cue">${tri(L(s.t[i]),cueShow(),['zh','en'],'cue')}</div>${recHtml}<div class="rec"><button class="b" id="rev">看示范</button></div><div id="mod" hidden><div class="ansr">${tri(L(s.t[i]),ES)}</div>${pl(s.id+'-'+i,'听示范')}</div></div><div class="row"><button class="b go" id="y">脱口而出</button><button class="b" id="no">还不熟</button></div>`;
@@ -118,13 +119,63 @@ function daily(){
     const nx=g=>{rate(k(due[n]),g);ok+=g;n++;stop();go()};$('#y').onclick=()=>nx(true);$('#no').onclick=()=>nx(false)};go()}
 function story(s){let i=0;
   const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg"><img src="img/${s.id}-${i}.jpg" alt="">${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}</div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。CC BY，文字略有改写。</p>`:''}`;
-    if(last){S.read[s.id]=1;active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
+    if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
+// ---- placement test, personal plan, targeted drills ----
+const LEV=['A1','A2','B1','B2'],NEED={A1:3,A2:3,B1:4,B2:4};
+const SK={pas:'讲过去的事',subj:'虚拟式',pron:'代词',ser:'ser、estar 和介词',cond:'将来和假设',habla:'对话里怎么说',oido:'听力'};
+const TRAIN={helado:'pron habla',calle:'ser habla',finde:'pas',pantallas:'cond subj',grupo:'subj habla',enfado:'pas habla',restaurante:'habla subj',devolver:'pron',medico:'pas cond',tren:'cond ser',planes:'habla cond',libros:'subj',perdido:'pas pron',mascota:'subj pron',debate:'subj cond',revista:'cond pas'};
+const ABOUT={A1:'刚起步：能打招呼、说自己是谁、点简单的东西。',A2:'能应付熟悉的日常小事，比如买东西、问路、说昨天做了什么。',B1:'能讲经历、说看法、处理日常中的小麻烦。',B2:'能比较自如地讨论、假设和说服别人。'};
+const isDone=x=>x.t==='c'?!!S.done[x.id]?.every(Boolean):!!x.k;
+const tick=(t,id)=>{const x=S.pl?.tasks.find(x=>x.t===t&&x.id===id);if(x){x.k=1;save()}};
+const taskName=x=>x.t==='d'?`专项练习：${SK[x.id.slice(0,-2)]}（${x.id.slice(-2)}）`:x.t==='c'?(s=>`对话：${s.zh}（${s.lv}）`)(SCENES.find(s=>s.id===x.id)):`故事：${STORIES.find(s=>s.id===x.id).zh}`;
+const taskHash=x=>(x.t==='d'?'drill-':x.t==='s'?'story-':'')+x.id;
+function makePlan(a){
+  const by={},sk={};TEST.forEach((q,i)=>{const ok=a[i]===0;by[q.l]=(by[q.l]||0)+ok;const k=sk[q.s]??={r:0,n:0,miss:[]};k.n++;ok?k.r++:k.miss.push(q.l)});
+  // level = highest one passed without failing a lower one
+  let lv='A1';for(const l of LEV){if(by[l]<NEED[l])break;lv=l}
+  const at=LEV.indexOf(lv),up=LEV[Math.min(3,at+1)],cl=l=>LEV[Math.max(1,Math.min(LEV.indexOf(l),LEV.indexOf(up)))];
+  const low=k=>k.miss.length?LEV.indexOf(k.miss[0]):9;
+  const order=Object.keys(sk).sort((x,y)=>low(sk[x])-low(sk[y])||sk[x].r/sk[x].n-sk[y].r/sk[y].n);
+  const weak=order.slice(0,3),want=lv==='A1'?'A2':lv,fresh=s=>S.done[s.id]?.every(Boolean)?1:0;
+  const far=s=>Math.abs(LEV.indexOf(s.lv)-LEV.indexOf(want)),fit=s=>{const i=weak.findIndex(w=>TRAIN[s.id].includes(w));return i<0?3:i};
+  const sc3=[...SCENES].sort((x,y)=>fresh(x)-fresh(y)||far(x)-far(y)||fit(x)-fit(y)).slice(0,3);
+  const tasks=[];weak.forEach((w,i)=>{tasks.push({t:'d',id:w+(sk[w].miss.length?cl(sk[w].miss[0]):up==='A1'?'A2':up)});tasks.push({t:'c',id:sc3[i].id})});
+  if(at>1){const s=STORIES.find(s=>!S.read[s.id])||STORIES[0];tasks.push({t:'s',id:s.id})}
+  return {lv,d:day(),ok:a.filter(x=>x===0).length,by,sk,weak:weak.filter(w=>sk[w].miss.length),tasks,a}}
+const gap=q=>q.q.replace('___','<span class="gap">＿＿＿</span>');
+function test(){
+  const a=S.tp??=[],i=a.length,q=TEST[i];save();
+  v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">水平测试</h1><p>第 ${i+1} / 20 题${i?'':'。不计时，不会就点“我不会”，猜对了反而测不准。'}</p></div></div><div class="bar"><i style="width:${i*5}%"></i></div><div class="box">${q.s==='oido'?pl('test-'+i,'再听一遍'):''}<p class="cue" style="margin:0" lang="${q.q.includes('___')?'es':'zh'}">${gap(q)}</p></div>${sh([0,1,2]).map(k=>`<button class="op" data-k="${k}">${q.o[k]}</button>`).join('')}<button class="op idk" data-k="-1">我不会</button>${i?'<button class="b" id="pv">上一题</button>':''}`;
+  if(q.s==='oido')say('test-'+i);
+  const re=()=>{stop();v.innerHTML='';test();scrollTo(0,0)};
+  $$('.op').forEach(b=>b.onclick=()=>{a.push(+b.dataset.k);if(a.length<20)return re();S.pl=makePlan(a);S.tp=null;active();stop();location.hash='plan'});
+  if(i)$('#pv').onclick=()=>{a.pop();re()}}
+function plan(){const p=S.pl;if(!p){location.hash='test';return}
+  const n=p.tasks.findIndex(x=>!isDone(x)),bad=TEST.map((q,i)=>[q,i]).filter(([,i])=>p.a[i]!==0);
+  v.innerHTML=`<div class="lvl"><b>${p.lv}</b><div><h1 tabindex="-1">大约是 ${p.lv} 水平</h1><p>20 题答对 ${p.ok} 题。${ABOUT[p.lv]}</p></div></div>
+<div class="box"><h2>七项能力</h2>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="win" role="img" aria-label="答对 ${p.sk[k].r} / ${p.sk[k].n}">${Array.from({length:p.sk[k].n},(_,j)=>`<i class="${j<p.sk[k].r?'on':''}"></i>`).join('')}</span></div>`).join('')}<p class="fine">${p.weak.length?`先练：${p.weak.map(w=>SK[w]).join(' · ')}。`:'全部答对！计划里放的是更难的内容。'}</p></div>
+<div class="box"><h2>我的学习计划</h2><p style="margin:0 0 10px">${n<0?'全部完成！隔几个星期再测一次，看看进步。':'按顺序来，一天一两项就够。'}</p>${p.tasks.map((x,i)=>`<button class="task ${isDone(x)?'dn':''} ${i===n?'nx':''}" data-go="${taskHash(x)}"><span>${taskName(x)}</span><em>${isDone(x)?'完成':i===n?'现在做':''}</em></button>`).join('')}</div>
+${bad.length?`<details class="box"><summary>看看错题（${bad.length}）</summary>${bad.map(([q,i])=>`<div class="wr">${pl('test-'+i,'听正确的句子')}${tri([q.es,q.zh,q.en],{es:1,zh:1})}<p>${q.y}</p></div>`).join('')}</details>`:''}
+<details class="box"><summary>全部专项练习</summary>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="row">${LEV.slice(1).map(l=>`<button class="b" data-go="drill-${k+l}">${l}</button>`).join('')}</span></div>`).join('')}</details>
+<p class="fine">这是 20 题的快速估计，只测语法、用法和听力，不测口语和写作，不能代替正式考试。</p><button class="b" id="again">重新测试</button>`;
+  $('#again').onclick=()=>{S.tp=[];save();location.hash='test'}}
+function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)=>[q,i]).filter(([q])=>q.l===l),tot=que.length;let n=0,first=0,again=false;
+  const go=()=>{dropRec();const [q,i,re]=que[n],au=`d${k}-${i}`;let miss=false;
+    v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" style="font-size:30px">${SK[k]}</h1><p>${l} 专项练习，${re?'错题再来一次':`第 ${n+1} / ${tot} 题`}</p></div></div><div class="box">${k==='oido'?pl(au,'再听一遍'):''}<p class="cue" style="margin:0" lang="${q.q.includes('___')?'es':'zh'}">${gap(q)}</p></div><div id="q">${sh([0,1,2]).map(j=>`<button class="op" data-k="${j}">${q.o[j]}</button>`).join('')}</div>`;
+    if(k==='oido')say(au);
+    $$('.op').forEach(b=>b.onclick=()=>{
+      if(b.dataset.k!=='0'){if(!miss)que.push([q,i,1]);miss=true;b.classList.add('bad');b.disabled=true;return}
+      if(!miss&&!re)first++;
+      $('#q').innerHTML=`<div class="box"><p class="msg" style="margin-top:0">${miss?'这个才对。':'对了！'}</p>${pl(au,'听整句')}${tri([q.es,q.zh,q.en],{es:1,zh:1})}<p>${q.y}</p><p style="font-weight:800;margin:12px 0 0">合上眼睛，把整句大声说一遍。</p>${recHtml}</div><button class="b go" id="nx">${n+1<que.length?'下一题':'完成'}</button>`;
+      say(au);$('#nx').onclick=()=>{stop();n++;if(n<que.length){go();scrollTo(0,0)}else end()};$('#q').scrollIntoView({block:'nearest',behavior:'smooth'})})};
+  const end=()=>{dropRec();tick('d',id);active();v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">练完了</h1><p>${SK[k]}（${l}）：第一次就答对 ${first} / ${tot} 题。</p></div></div><div class="row"><button class="b go" data-go="${S.pl?'plan':'test'}">${S.pl?'回到我的计划':'测测我的水平'}</button><button class="b" id="rd">再练一遍</button></div>`;$('#rd').onclick=route;scrollTo(0,0)};
+  go()}
 // ---- routing: #finde-0 … #finde-4, #story-0158, #daily ----
 function route(){stop();dropRec();const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
-  sc=SCENES.find(s=>s.id===m[1]);const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]),on=!!(sc||st||h==='daily');
+  sc=SCENES.find(s=>s.id===m[1]);const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.slice(1).includes(m[2].slice(-2)),on=!!(sc||st||dr||['daily','test','plan'].includes(h));
   $('#home').hidden=on;$('#app').hidden=!on;v.innerHTML='';
-  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st)story(st);else if(on)daily();else home();
+  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st)story(st);else if(dr)drill(m[2]);else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
   scrollTo(0,0);if(on)$('h1',v)?.focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.say)say(d.say);

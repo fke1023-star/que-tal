@@ -1,5 +1,257 @@
 const SCENES=[
 {
+"id": "helado",
+"es": "En la heladería",
+"zh": "买冰淇淋",
+"ic": "1F366",
+"who": "El heladero",
+"goal": "点单、选口味、付钱",
+"t": [
+{
+"es": "¡Hola! ¿Qué te pongo?",
+"zh": "你好！要点什么？",
+"en": "Hi! What can I get you?"
+},
+{
+"es": "Hola. Quería un helado de chocolate, por favor.",
+"zh": "你好。我想要一个巧克力冰淇淋，谢谢。",
+"w": [
+[
+"Hola. Me pongo un helado de chocolate, por favor.",
+"ponerse 是“穿上、戴上”，你可不想把冰淇淋穿在身上！"
+],
+[
+"Hola. Quería una helado de chocolate, por favor.",
+"helado 是阳性：un helado。"
+]
+],
+"en": "Hi. I'd like a chocolate ice cream, please."
+},
+{
+"es": "¿Lo quieres en cucurucho o en tarrina?",
+"zh": "要甜筒还是杯装？",
+"en": "Do you want it in a cone or in a tub?"
+},
+{
+"es": "En cucurucho, y con dos bolas, si puede ser.",
+"zh": "甜筒，要两个球，可以的话。",
+"w": [
+[
+"En cucurucho, y con dos pelotas, si puede ser.",
+"pelota 是玩的球，冰淇淋球叫 bola。"
+],
+[
+"Sí, lo quiero.",
+"他问的是“甜筒还是杯装”，要二选一。"
+]
+],
+"en": "In a cone, and with two scoops, if that's possible."
+},
+{
+"es": "Muy bien. ¿De qué sabor quieres la segunda bola?",
+"zh": "好的。第二个球要什么口味？",
+"en": "Very good. What flavour would you like for the second scoop?"
+},
+{
+"es": "De fresa. ¿Cuánto es todo?",
+"zh": "草莓味。一共多少钱？",
+"w": [
+[
+"De fresa. ¿Cuánto son todo?",
+"todo 是单数，用 es。"
+],
+[
+"A las fresas. ¿Cuánto es todo?",
+"说口味用 de：de fresa。"
+]
+],
+"en": "Strawberry. How much is it altogether?"
+},
+{
+"es": "Son tres euros con veinte.",
+"zh": "三欧元二十分。",
+"en": "It's three euros twenty."
+},
+{
+"es": "Aquí tiene, cinco euros. ¿Me da una servilleta, por favor?",
+"zh": "给您，五欧元。能给我一张餐巾纸吗？",
+"w": [
+[
+"Aquí tiene, cinco euros. ¿Me doy una servilleta, por favor?",
+"请别人给你，主语是对方：¿me da…?"
+],
+[
+"Aquí tiene, tres euros justos. Muchas gracias.",
+"三欧元二十分，钱没给够！"
+]
+],
+"en": "Here you are, five euros. Could you give me a napkin, please?"
+}
+],
+"lv": "A2",
+"e": [
+[
+"Quería…, por favor.",
+"我想要……，谢谢。",
+"I'd like…, please."
+],
+[
+"¿Cuánto es todo?",
+"一共多少钱？",
+"How much is it altogether?"
+],
+[
+"Si puede ser.",
+"可以的话。",
+"If that's possible."
+],
+[
+"Aquí tiene.",
+"给您。",
+"Here you are."
+]
+],
+"q": [
+[
+"¿Cuál es tu helado favorito? ¿Cuándo lo comes?",
+"你最喜欢什么冰淇淋？什么时候吃？",
+"What's your favourite ice cream? When do you eat it?"
+],
+[
+"¿Qué te gusta comprar con tu dinero?",
+"你喜欢用自己的钱买什么？",
+"What do you like to buy with your own money?"
+]
+],
+"note": "¿Qué te pongo? 字面是“我给你放什么？”，西班牙小店里天天能听到。点东西时用 quería 比 quiero 更客气。"
+},
+{
+"id": "calle",
+"es": "Preguntar el camino",
+"zh": "问路",
+"ic": "1F5FA",
+"who": "Un señor",
+"goal": "问路、听懂方向",
+"t": [
+{
+"es": "Hola, ¿te puedo ayudar?",
+"zh": "你好，需要帮忙吗？",
+"en": "Hello, can I help you?"
+},
+{
+"es": "Sí, por favor. ¿Sabe dónde está la estación?",
+"zh": "需要，请问您知道车站在哪儿吗？",
+"w": [
+[
+"Sí, por favor. ¿Sabe dónde es la estación?",
+"说地点在哪儿用 estar：dónde está。"
+],
+[
+"Sí, por favor. ¿Conoce dónde está la estación?",
+"“知道”某个信息用 saber，conocer 是“认识、熟悉”。"
+]
+],
+"en": "Yes, please. Do you know where the station is?"
+},
+{
+"es": "Sí. Sigue todo recto y gira en la segunda calle a la derecha.",
+"zh": "知道。一直往前走，在第二条街右转。",
+"en": "Yes. Go straight on and turn right at the second street."
+},
+{
+"es": "Perdone, ¿puede repetirlo más despacio?",
+"zh": "不好意思，您能再慢点说一遍吗？",
+"w": [
+[
+"Perdone, ¿puede repetirlo más rápido?",
+"没听清的话，应该请他慢一点：más despacio。"
+],
+[
+"Perdone, ¿puede repetirme más despacio?",
+"要重复的是“这句话”，不是“我”：repetirlo。"
+]
+],
+"en": "Excuse me, could you repeat that more slowly?"
+},
+{
+"es": "Claro. Todo recto, y la segunda a la derecha.",
+"zh": "当然。一直走，第二条街右转。",
+"en": "Of course. Straight on, and the second street on the right."
+},
+{
+"es": "Vale. ¿Está lejos o puedo ir andando?",
+"zh": "好的。远吗，还是可以走着去？",
+"w": [
+[
+"Vale. ¿Está largo o puedo ir andando?",
+"largo 是“长”，“远”是 lejos。"
+],
+[
+"Vale. ¿Está lejos o puedo ir andar?",
+"“走着去”是 ir andando。"
+]
+],
+"en": "OK. Is it far or can I walk there?"
+},
+{
+"es": "Está muy cerca, a cinco minutos.",
+"zh": "很近，五分钟。",
+"en": "It's very close, five minutes away."
+},
+{
+"es": "¡Qué bien! Muchas gracias por su ayuda.",
+"zh": "太好了！谢谢您的帮助。",
+"w": [
+[
+"¡Qué bien! Muchas gracias para su ayuda.",
+"感谢的原因用 por：gracias por。"
+],
+[
+"¡Qué lástima! Muchas gracias por su ayuda.",
+"qué lástima 是“真可惜”，很近是好事呀。"
+]
+],
+"en": "Great! Thank you very much for your help."
+}
+],
+"lv": "A2",
+"e": [
+[
+"¿Sabe dónde está…?",
+"您知道……在哪儿吗？",
+"Do you know where… is?"
+],
+[
+"¿Puede repetirlo, por favor?",
+"您能再说一遍吗？",
+"Could you repeat that, please?"
+],
+[
+"Todo recto.",
+"一直往前走。",
+"Straight on."
+],
+[
+"A la derecha. A la izquierda.",
+"往右。往左。",
+"To the right. To the left."
+]
+],
+"q": [
+[
+"¿Cómo vas de tu casa al colegio?",
+"你从家怎么去学校？",
+"How do you get from your home to school?"
+],
+[
+"¿Qué lugares hay cerca de tu casa?",
+"你家附近有什么地方？",
+"What places are there near your home?"
+]
+],
+"note": "没听清时别只说 ¿Qué?，说 Perdone, ¿puede repetirlo? 更有礼貌。derecha 是右边，todo recto 是一直走。"
+},
+{
 "id": "finde",
 "es": "El reencuentro",
 "zh": "聊聊周末",
@@ -88,6 +340,7 @@ const SCENES=[
 "en": "OK, I'll tell you in good time. I'm sure you'll love it!"
 }
 ],
+"lv": "B1",
 "e": [
 [
 "De repente…",
@@ -213,6 +466,7 @@ const SCENES=[
 "en": "Deal! I promise I'll turn it off when you tell me to."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Déjame…, por favor.",
@@ -338,6 +592,7 @@ const SCENES=[
 "en": "On Thursday. We'd better rehearse first, don't you think?"
 }
 ],
+"lv": "B1",
 "e": [
 [
 "¿Y si…?",
@@ -463,6 +718,7 @@ const SCENES=[
 "en": "Yes, and to make it up to you, I'll buy you an ice cream."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Lo siento mucho, de verdad.",
@@ -588,6 +844,7 @@ const SCENES=[
 "en": "Nothing else, thank you. Oh, and the bill when you have a moment."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Perdone, creo que ha habido un error.",
@@ -713,6 +970,7 @@ const SCENES=[
 "en": "In that case, I'd prefer you to give me my money back."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Me gustaría cambiar…",
@@ -838,6 +1096,7 @@ const SCENES=[
 "en": "All right. And what if it keeps hurting?"
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Me duele cuando…",
@@ -963,6 +1222,7 @@ const SCENES=[
 "en": "Perfect. Could you let us know if anything changes?"
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Acabo de perder el tren.",
@@ -1088,6 +1348,7 @@ const SCENES=[
 "en": "Perfect, then let's meet at five at the cinema entrance."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Me encantaría, pero…",
@@ -1213,6 +1474,7 @@ const SCENES=[
 "en": "Yes, I'm looking for a book that has some mystery and isn't too scary."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Trata de…",
@@ -1338,6 +1600,7 @@ const SCENES=[
 "en": "Yes, it's mine! What a relief! Thank you so much."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "¡Menos mal!",
@@ -1463,6 +1726,7 @@ const SCENES=[
 "en": "I don't think they'll escape, they're so slow! Thank you for everything."
 }
 ],
+"lv": "B1",
 "e": [
 [
 "Quería pedirle un favor.",
@@ -1498,6 +1762,258 @@ const SCENES=[
 ]
 ],
 "note": "¿Le importaría…? 字面是“您会介意吗？”，所以对方答应时说的是 No, claro que no（不介意）。对长辈邻居用 usted：le；对朋友说 ¿Te importaría…?"
+},
+{
+"id": "debate",
+"es": "Un debate en clase",
+"zh": "该不该禁手机",
+"ic": "1F4F5",
+"who": "El profesor",
+"goal": "表达看法、反驳、提出方案",
+"t": [
+{
+"es": "Algunos padres quieren que se prohíban los móviles en el recreo. ¿Qué opinas?",
+"zh": "有些家长希望课间禁止用手机。你怎么看？",
+"en": "Some parents want mobile phones to be banned at break time. What do you think?"
+},
+{
+"es": "Me parece exagerado que los prohíban del todo.",
+"zh": "我觉得完全禁止有点过头了。",
+"w": [
+[
+"Me parece exagerado que los prohíben del todo.",
+"me parece + 形容词 + que 后面用虚拟式：prohíban。"
+],
+[
+"Me parezco exagerado que los prohíban del todo.",
+"parecerse 是“长得像”；表达看法是 me parece。"
+]
+],
+"en": "I think banning them completely is over the top."
+},
+{
+"es": "Pero si todos miran la pantalla, nadie juega, ¿no?",
+"zh": "可是如果大家都盯着屏幕，就没人玩了，不是吗？",
+"en": "But if everyone is looking at a screen, nobody plays, do they?"
+},
+{
+"es": "Es cierto, pero si hubiera más juegos, usaríamos menos el móvil.",
+"zh": "确实，不过如果有更多游戏设施，我们就会少用手机。",
+"w": [
+[
+"Es cierto, pero si habría más juegos, usaríamos menos el móvil.",
+"假设句 si 后面用虚拟式过去时：hubiera，不能用条件式。"
+],
+[
+"Es cierto, pero si hubiera más juegos, usáramos menos el móvil.",
+"结果部分用条件式：usaríamos。"
+]
+],
+"en": "That's true, but if there were more games, we'd use our phones less."
+},
+{
+"es": "Interesante. ¿Y qué propones tú?",
+"zh": "有意思。那你有什么建议？",
+"en": "Interesting. And what do you suggest?"
+},
+{
+"es": "Que se permitan dos días a la semana, a no ser que haya un problema.",
+"zh": "每周允许两天，除非出现问题。",
+"w": [
+[
+"Que se permitan dos días a la semana, a no ser que hay un problema.",
+"a no ser que（除非）后面用虚拟式：haya。"
+],
+[
+"Que se permitan dos días a la semana, para que haya un problema.",
+"para que 是“为了让……”，成了故意制造问题！"
+]
+],
+"en": "That they be allowed two days a week, unless there's a problem."
+},
+{
+"es": "No está mal. ¿Crees que los demás estarían de acuerdo?",
+"zh": "不错。你觉得其他人会同意吗？",
+"en": "Not bad. Do you think the others would agree?"
+},
+{
+"es": "Puede que no, pero aunque no les guste, vale la pena probarlo.",
+"zh": "可能不会，不过就算他们不喜欢，也值得试试。",
+"w": [
+[
+"Puede que no, pero aunque no les guste, vale la pena de probarlo.",
+"vale la pena 后面直接接动词原形，不要 de。"
+],
+[
+"Puede que no, pero como no les gusta, vale la pena probarlo.",
+"“因为不喜欢，所以值得试”说不通，要用 aunque（就算）。"
+]
+],
+"en": "Maybe not, but even if they don't like it, it's worth trying."
+}
+],
+"lv": "B2",
+"e": [
+[
+"Me parece exagerado que…",
+"我觉得……太过头了。",
+"I think it's over the top to…"
+],
+[
+"Desde mi punto de vista…",
+"在我看来……",
+"From my point of view…"
+],
+[
+"A no ser que…",
+"除非……",
+"Unless…"
+],
+[
+"Vale la pena probarlo.",
+"值得一试。",
+"It's worth a try."
+]
+],
+"q": [
+[
+"¿Deberían prohibirse los móviles en los colegios? Defiende tu opinión.",
+"学校应该禁止手机吗？为你的观点辩护。",
+"Should mobile phones be banned in schools? Defend your opinion."
+],
+[
+"Si fueras director de tu colegio, ¿qué cambiarías?",
+"如果你是校长，你会改变什么？",
+"If you were the head of your school, what would you change?"
+]
+],
+"note": "辩论的小窍门：先承认对方有道理（Es cierto, pero…），再说自己的看法，听起来更有说服力。假设句型：Si + hubiera…, + 条件式。"
+},
+{
+"id": "revista",
+"es": "La entrevista",
+"zh": "接受校刊采访",
+"ic": "1F4F0",
+"who": "El periodista",
+"goal": "讲经历、说假设、给建议",
+"t": [
+{
+"es": "Enhorabuena por ganar el concurso de ciencias. ¿Te lo esperabas?",
+"zh": "恭喜你赢得科学比赛。你想到过吗？",
+"en": "Congratulations on winning the science competition. Were you expecting it?"
+},
+{
+"es": "¡Para nada! De haberlo sabido, habría preparado un discurso.",
+"zh": "完全没有！早知道的话，我就准备一段发言了。",
+"w": [
+[
+"¡Para nada! De haberlo sabido, había preparado un discurso.",
+"没发生的结果用 habría + 过去分词。"
+],
+[
+"¡Para nada! Sabía perfectamente que iba a ganar.",
+"前面说“完全没想到”，后面又说“早就知道”，矛盾了。"
+]
+],
+"en": "Not at all! If I'd known, I would have prepared a speech."
+},
+{
+"es": "¿Y cómo se te ocurrió la idea?",
+"zh": "你是怎么想到这个点子的？",
+"en": "And how did you come up with the idea?"
+},
+{
+"es": "Se me ocurrió mientras veía a mi abuelo regar las plantas.",
+"zh": "我是在看爷爷浇花的时候想到的。",
+"w": [
+[
+"Me ocurrí mientras veía a mi abuelo regar las plantas.",
+"点子“冒出来”，主语是点子：se me ocurrió。"
+],
+[
+"Se me ocurría mientras vi a mi abuelo regar las plantas.",
+"正好反了：突然想到用 ocurrió，当时的背景用 veía。"
+]
+],
+"en": "It came to me while I was watching my grandfather water the plants."
+},
+{
+"es": "¿Hubo algún momento en que quisieras rendirte?",
+"zh": "有没有哪一刻你想放弃？",
+"en": "Was there a moment when you wanted to give up?"
+},
+{
+"es": "Sí, llevaba semanas trabajando sin resultados, pero no tiré la toalla.",
+"zh": "有，我忙了好几个星期都没有结果，但我没有放弃。",
+"w": [
+[
+"Sí, llevaba semanas trabajar sin resultados, pero no tiré la toalla.",
+"llevar + 时间 + -ndo：trabajando。"
+],
+[
+"Sí, llevaba semanas trabajando sin resultados, y por suerte tiré la toalla.",
+"tirar la toalla 是“放弃”（像拳击手扔毛巾），你可没有放弃！"
+]
+],
+"en": "Yes, I'd been working for weeks without results, but I didn't throw in the towel."
+},
+{
+"es": "¿Qué le dirías a alguien que quiera participar el año que viene?",
+"zh": "你会对明年想参加的人说什么？",
+"en": "What would you say to someone who wants to take part next year?"
+},
+{
+"es": "Le diría que no tuviera miedo a equivocarse.",
+"zh": "我会告诉他，不要害怕犯错。",
+"w": [
+[
+"Le diría que no tiene miedo a equivocarse.",
+"这是说“他不害怕”；劝别人要用虚拟式：que no tuviera。"
+],
+[
+"Le dije que no tuviera miedo el año que viene.",
+"dije 是过去已经说了，这里是假设：diría。"
+]
+],
+"en": "I'd tell them not to be afraid of making mistakes."
+}
+],
+"lv": "B2",
+"e": [
+[
+"De haberlo sabido…",
+"早知道的话……",
+"If I'd known…"
+],
+[
+"Se me ocurrió que…",
+"我突然想到……",
+"It occurred to me that…"
+],
+[
+"No tiré la toalla.",
+"我没有放弃。",
+"I didn't throw in the towel."
+],
+[
+"Yo en tu lugar…",
+"我要是你的话……",
+"If I were you…"
+]
+],
+"q": [
+[
+"Cuenta algo que te costó mucho conseguir.",
+"讲一件你费了很大劲才做到的事。",
+"Tell me about something that was very hard for you to achieve."
+],
+[
+"¿Qué habrías hecho de otra manera este año?",
+"今年有什么事你本来可以换一种做法？",
+"What would you have done differently this year?"
+]
+],
+"note": "De haberlo sabido = Si lo hubiera sabido，意思是“早知道的话”，更简短也更地道。tirar la toalla（扔毛巾）来自拳击，意思是放弃。"
 }
 ];
 const STORIES=[
@@ -1630,3 +2146,1477 @@ const STORIES=[
 ]
 }
 ];
+const TEST=[
+{
+"l": "A1",
+"s": "ser",
+"q": "Hola, ___ Pablo y tengo diez años.",
+"o": [
+"soy",
+"estoy",
+"es"
+],
+"es": "Hola, soy Pablo y tengo diez años.",
+"zh": "你好，我是 Pablo，我十岁。",
+"en": "Hi, I'm Pablo and I'm ten.",
+"y": "介绍自己是谁，用 ser：yo soy。"
+},
+{
+"l": "A1",
+"s": "pron",
+"q": "A mí ___ gusta mucho el chocolate.",
+"o": [
+"me",
+"yo",
+"mi"
+],
+"es": "A mí me gusta mucho el chocolate.",
+"zh": "我很喜欢巧克力。",
+"en": "I like chocolate a lot.",
+"y": "“我喜欢”是固定的 me gusta。"
+},
+{
+"l": "A1",
+"s": "habla",
+"q": "服务员问：«¿Qué quieres beber?» 你回答：",
+"o": [
+"Un zumo, por favor.",
+"Tengo doce años.",
+"Muy bien, ¿y tú?"
+],
+"es": "Un zumo, por favor.",
+"zh": "一杯果汁，谢谢。",
+"en": "A juice, please.",
+"y": "他问你想喝什么，直接说饮料名字加 por favor。"
+},
+{
+"l": "A1",
+"s": "oido",
+"q": "听一听，现在几点？",
+"o": [
+"3:30",
+"2:30",
+"3:15"
+],
+"es": "Son las tres y media.",
+"zh": "现在三点半。",
+"en": "It's half past three.",
+"y": "y media 是“半”。"
+},
+{
+"l": "A2",
+"s": "pas",
+"q": "Ayer ___ al cine con mis primos.",
+"o": [
+"fui",
+"voy",
+"iré"
+],
+"es": "Ayer fui al cine con mis primos.",
+"zh": "昨天我和表兄弟姐妹去看电影了。",
+"en": "Yesterday I went to the cinema with my cousins.",
+"y": "ayer（昨天）要用过去时 fui。"
+},
+{
+"l": "A2",
+"s": "pron",
+"q": "¿Los deberes? Ya ___ he hecho.",
+"o": [
+"los",
+"les",
+"las"
+],
+"es": "¿Los deberes? Ya los he hecho.",
+"zh": "作业？我已经做完了。",
+"en": "Homework? I've already done it.",
+"y": "los deberes 是阳性复数，直接宾语代词用 los。"
+},
+{
+"l": "A2",
+"s": "ser",
+"q": "Mi madre ___ en la cocina ahora.",
+"o": [
+"está",
+"es",
+"hay"
+],
+"es": "Mi madre está en la cocina ahora.",
+"zh": "我妈妈现在在厨房。",
+"en": "My mother is in the kitchen now.",
+"y": "说人或东西在哪里，用 estar。"
+},
+{
+"l": "A2",
+"s": "cond",
+"q": "Mañana ___ a visitar a mis abuelos.",
+"o": [
+"vamos",
+"fuimos",
+"íbamos"
+],
+"es": "Mañana vamos a visitar a mis abuelos.",
+"zh": "明天我们要去看爷爷奶奶。",
+"en": "Tomorrow we're going to visit my grandparents.",
+"y": "ir a + 动词原形表示将要做的事；mañana 不能配过去时。"
+},
+{
+"l": "A2",
+"s": "oido",
+"q": "听一听，火车几点开？",
+"o": [
+"4:45",
+"5:15",
+"5:45"
+],
+"es": "El tren sale a las cinco menos cuarto de la vía dos.",
+"zh": "火车四点四十五分从二号轨道出发。",
+"en": "The train leaves at quarter to five from track two.",
+"y": "las cinco menos cuarto 是差一刻五点。"
+},
+{
+"l": "B1",
+"s": "pas",
+"q": "Cuando llegué a casa, mi hermano ___ la tele.",
+"o": [
+"estaba viendo",
+"ve",
+"ha visto"
+],
+"es": "Cuando llegué a casa, mi hermano estaba viendo la tele.",
+"zh": "我到家时，哥哥正在看电视。",
+"en": "When I got home, my brother was watching TV.",
+"y": "另一件事发生时“正在进行”的背景，用 estaba + -ndo。"
+},
+{
+"l": "B1",
+"s": "subj",
+"q": "No creo que Marta ___ hoy.",
+"o": [
+"venga",
+"viene",
+"vendrá"
+],
+"es": "No creo que Marta venga hoy.",
+"zh": "我觉得 Marta 今天不会来。",
+"en": "I don't think Marta is coming today.",
+"y": "no creo que 后面用虚拟式。"
+},
+{
+"l": "B1",
+"s": "cond",
+"q": "Si ___ tiempo, iremos a la playa.",
+"o": [
+"tenemos",
+"tendremos",
+"tengamos"
+],
+"es": "Si tenemos tiempo, iremos a la playa.",
+"zh": "如果有时间，我们就去海边。",
+"en": "If we have time, we'll go to the beach.",
+"y": "可能发生的条件：si + 现在时，后面用将来时。"
+},
+{
+"l": "B1",
+"s": "pron",
+"q": "¿Le has dado el libro a Ana? Sí, ya ___ he dado.",
+"o": [
+"se lo",
+"le lo",
+"se la"
+],
+"es": "¿Le has dado el libro a Ana? Sí, ya se lo he dado.",
+"zh": "你把书给 Ana 了吗？给了，我已经给她了。",
+"en": "Have you given Ana the book? Yes, I've already given it to her.",
+"y": "le 遇到 lo 要变成 se：se lo；libro 是阳性。"
+},
+{
+"l": "B1",
+"s": "habla",
+"q": "朋友请你去玩，你想去但去不了。最自然的说法是：",
+"o": [
+"Me encantaría, pero hoy no puedo.",
+"No quiero ir a tu casa.",
+"Me encanta, pero hoy no podía."
+],
+"es": "Me encantaría, pero hoy no puedo.",
+"zh": "我很想去，可是今天不行。",
+"en": "I'd love to, but I can't today.",
+"y": "先用 me encantaría 表示很想去，再说原因，既礼貌又自然。"
+},
+{
+"l": "B1",
+"s": "oido",
+"q": "听一听，他们最后做了什么？",
+"o": [
+"在家玩牌",
+"去了游泳池",
+"在雨里散步"
+],
+"es": "Quería ir a la piscina, pero como llovía, al final nos quedamos en casa jugando a las cartas.",
+"zh": "我本来想去游泳池，但是下雨了，最后我们待在家里玩牌。",
+"en": "I wanted to go to the pool, but since it was raining, in the end we stayed at home playing cards.",
+"y": "关键在 al final（最后）：nos quedamos en casa。"
+},
+{
+"l": "B2",
+"s": "pas",
+"q": "Ayer, cuando llegamos al cine, la película ya ___.",
+"o": [
+"había empezado",
+"ha empezado",
+"empieza"
+],
+"es": "Ayer, cuando llegamos al cine, la película ya había empezado.",
+"zh": "昨天我们到电影院时，电影已经开始了。",
+"en": "Yesterday, when we got to the cinema, the film had already started.",
+"y": "比过去还要早的事，用 había + 过去分词。"
+},
+{
+"l": "B2",
+"s": "subj",
+"q": "Me pidió que le ___ a buscar al perro.",
+"o": [
+"ayudara",
+"ayudaría",
+"ayudaba"
+],
+"es": "Me pidió que le ayudara a buscar al perro.",
+"zh": "他请我帮他找狗。",
+"en": "He asked me to help him look for the dog.",
+"y": "pidió 是过去时，后面的虚拟式也用过去：ayudara。"
+},
+{
+"l": "B2",
+"s": "cond",
+"q": "Si lo hubiera sabido, no ___ venido.",
+"o": [
+"habría",
+"había",
+"haya"
+],
+"es": "Si lo hubiera sabido, no habría venido.",
+"zh": "早知道的话，我就不来了。",
+"en": "If I'd known, I wouldn't have come.",
+"y": "过去没有发生的假设：Si hubiera…, habría…"
+},
+{
+"l": "B2",
+"s": "ser",
+"q": "La puerta ya ___ cerrada cuando llegamos.",
+"o": [
+"estaba",
+"era",
+"fue"
+],
+"es": "La puerta ya estaba cerrada cuando llegamos.",
+"zh": "我们到的时候，门已经关着了。",
+"en": "The door was already closed when we arrived.",
+"y": "说动作完成后的状态，用 estar + 过去分词。"
+},
+{
+"l": "B2",
+"s": "habla",
+"q": "朋友说：«Se me pasó llamarte.» 意思是：",
+"o": [
+"他忘了给你打电话",
+"他经过了你家门口",
+"他正在给你打电话"
+],
+"es": "Se me pasó llamarte.",
+"zh": "我忘了给你打电话。",
+"en": "I forgot to call you.",
+"y": "se me pasó + 动词原形，口语里表示“我忘了做……”。"
+}
+];
+const DRILLS={
+"pas": [
+{
+"l": "A2",
+"s": "pas",
+"q": "El verano pasado ___ a Valencia en tren.",
+"o": [
+"fuimos",
+"vamos",
+"iremos"
+],
+"es": "El verano pasado fuimos a Valencia en tren.",
+"zh": "去年夏天我们坐火车去了瓦伦西亚。",
+"en": "Last summer we went to Valencia by train.",
+"y": "el verano pasado 是已经过去的时间，用 fuimos。"
+},
+{
+"l": "A2",
+"s": "pas",
+"q": "Anoche ___ una pizza muy grande.",
+"o": [
+"comí",
+"como",
+"comeré"
+],
+"es": "Anoche comí una pizza muy grande.",
+"zh": "昨晚我吃了一个很大的披萨。",
+"en": "Last night I ate a very big pizza.",
+"y": "anoche（昨晚）配简单过去时。"
+},
+{
+"l": "A2",
+"s": "pas",
+"q": "Hoy yo ___ mis deberes muy rápido.",
+"o": [
+"he hecho",
+"hizo",
+"haciendo"
+],
+"es": "Hoy yo he hecho mis deberes muy rápido.",
+"zh": "今天我很快就做完了作业。",
+"en": "Today I've done my homework very quickly.",
+"y": "今天之内的事，西班牙人常用 he + 过去分词；hacer 的分词是 hecho。"
+},
+{
+"l": "A2",
+"s": "pas",
+"q": "De pequeño, Luis siempre ___ con sus coches.",
+"o": [
+"jugaba",
+"jugará",
+"jugar"
+],
+"es": "De pequeño, Luis siempre jugaba con sus coches.",
+"zh": "Luis 小时候总是玩小汽车。",
+"en": "When he was little, Luis always played with his cars.",
+"y": "小时候的习惯用 -aba / -ía：jugaba。"
+},
+{
+"l": "B1",
+"s": "pas",
+"q": "Estaba durmiendo cuando ___ el teléfono.",
+"o": [
+"sonó",
+"sonaba",
+"suena"
+],
+"es": "Estaba durmiendo cuando sonó el teléfono.",
+"zh": "我正在睡觉，电话突然响了。",
+"en": "I was sleeping when the phone rang.",
+"y": "打断背景的突发事件，用简单过去时 sonó。"
+},
+{
+"l": "B1",
+"s": "pas",
+"q": "Antes ___ en un pueblo, pero ahora vivimos en la ciudad.",
+"o": [
+"vivíamos",
+"vivamos",
+"viviremos"
+],
+"es": "Antes vivíamos en un pueblo, pero ahora vivimos en la ciudad.",
+"zh": "以前我们住在村子里，现在住在城里。",
+"en": "We used to live in a village, but now we live in the city.",
+"y": "antes 说的是以前长期的情况，用 vivíamos。"
+},
+{
+"l": "B1",
+"s": "pas",
+"q": "Todavía no ___ nunca en avión.",
+"o": [
+"he viajado",
+"viajaba",
+"viajaré"
+],
+"es": "Todavía no he viajado nunca en avión.",
+"zh": "我还从没坐过飞机。",
+"en": "I've never travelled by plane yet.",
+"y": "到现在为止的经历，用 he + 过去分词。"
+},
+{
+"l": "B1",
+"s": "pas",
+"q": "Como ___ mucho frío, nos volvimos a casa.",
+"o": [
+"hacía",
+"haga",
+"hará"
+],
+"es": "Como hacía mucho frío, nos volvimos a casa.",
+"zh": "因为天气很冷，我们就回家了。",
+"en": "Since it was very cold, we went back home.",
+"y": "天气是背景，用 hacía；做出的决定用 volvimos。"
+},
+{
+"l": "B2",
+"s": "pas",
+"q": "No tenía hambre porque ya ___.",
+"o": [
+"había comido",
+"he comido",
+"comería"
+],
+"es": "No tenía hambre porque ya había comido.",
+"zh": "我不饿，因为已经吃过了。",
+"en": "I wasn't hungry because I had already eaten.",
+"y": "吃饭发生在“不饿”之前，用 había comido。"
+},
+{
+"l": "B2",
+"s": "pas",
+"q": "Me dijo que ___ al día siguiente.",
+"o": [
+"vendría",
+"vendré",
+"ha venido"
+],
+"es": "Me dijo que vendría al día siguiente.",
+"zh": "他告诉我第二天会来。",
+"en": "He told me he would come the next day.",
+"y": "转述过去说的“将来”，用条件式 vendría。"
+},
+{
+"l": "B2",
+"s": "pas",
+"q": "Mientras yo ___ la mesa, él fregaba los platos.",
+"o": [
+"ponía",
+"puse",
+"he puesto"
+],
+"es": "Mientras yo ponía la mesa, él fregaba los platos.",
+"zh": "我摆餐具的时候，他在洗碗。",
+"en": "While I was laying the table, he was washing the dishes.",
+"y": "两件事同时持续，两边都用 -ía / -aba。"
+},
+{
+"l": "B2",
+"s": "pas",
+"q": "Era la primera vez que ___ el mar.",
+"o": [
+"veía",
+"veré",
+"haya visto"
+],
+"es": "Era la primera vez que veía el mar.",
+"zh": "那是我第一次看到大海。",
+"en": "It was the first time I had seen the sea.",
+"y": "era la primera vez que 后面用 veía 或 había visto。"
+}
+],
+"subj": [
+{
+"l": "A2",
+"s": "subj",
+"q": "Quiero que me ___ al parque.",
+"o": [
+"lleves",
+"llevas",
+"llevar"
+],
+"es": "Quiero que me lleves al parque.",
+"zh": "我想让你带我去公园。",
+"en": "I want you to take me to the park.",
+"y": "想让“别人”做事：querer que + 虚拟式。"
+},
+{
+"l": "A2",
+"s": "subj",
+"q": "¡Que ___ un buen día!",
+"o": [
+"tengas",
+"tienes",
+"tener"
+],
+"es": "¡Que tengas un buen día!",
+"zh": "祝你今天愉快！",
+"en": "Have a nice day!",
+"y": "祝福的话用 que + 虚拟式。"
+},
+{
+"l": "A2",
+"s": "subj",
+"q": "No ___ tarde, por favor.",
+"o": [
+"llegues",
+"llegas",
+"llegar"
+],
+"es": "No llegues tarde, por favor.",
+"zh": "请不要迟到。",
+"en": "Don't be late, please.",
+"y": "否定命令用虚拟式：no llegues。"
+},
+{
+"l": "A2",
+"s": "subj",
+"q": "Quiero ___ al cine contigo.",
+"o": [
+"ir",
+"que voy",
+"vaya"
+],
+"es": "Quiero ir al cine contigo.",
+"zh": "我想和你一起去看电影。",
+"en": "I want to go to the cinema with you.",
+"y": "自己想自己做，直接用动词原形，不要 que。"
+},
+{
+"l": "B1",
+"s": "subj",
+"q": "Es importante que ___ mucha agua.",
+"o": [
+"bebas",
+"bebes",
+"beberás"
+],
+"es": "Es importante que bebas mucha agua.",
+"zh": "多喝水很重要。",
+"en": "It's important that you drink a lot of water.",
+"y": "es importante que 后面用虚拟式。"
+},
+{
+"l": "B1",
+"s": "subj",
+"q": "Cuando ___ mayor, quiero ser piloto.",
+"o": [
+"sea",
+"soy",
+"seré"
+],
+"es": "Cuando sea mayor, quiero ser piloto.",
+"zh": "等我长大了，我想当飞行员。",
+"en": "When I grow up, I want to be a pilot.",
+"y": "将来的“等到……时”，cuando + 虚拟式。"
+},
+{
+"l": "B1",
+"s": "subj",
+"q": "Te lo explico para que lo ___ mejor.",
+"o": [
+"entiendas",
+"entiendes",
+"entender"
+],
+"es": "Te lo explico para que lo entiendas mejor.",
+"zh": "我给你解释，好让你更明白。",
+"en": "I'll explain it to you so that you understand it better.",
+"y": "para que 后面永远用虚拟式。"
+},
+{
+"l": "B1",
+"s": "subj",
+"q": "Me alegro de que ___ aquí.",
+"o": [
+"estés",
+"estás",
+"estar"
+],
+"es": "Me alegro de que estés aquí.",
+"zh": "很高兴你在这里。",
+"en": "I'm glad you're here.",
+"y": "对别人的事表达感情，用虚拟式。"
+},
+{
+"l": "B2",
+"s": "subj",
+"q": "Quería que me ___ la verdad.",
+"o": [
+"dijeras",
+"digas",
+"decías"
+],
+"es": "Quería que me dijeras la verdad.",
+"zh": "我当时想让你告诉我实话。",
+"en": "I wanted you to tell me the truth.",
+"y": "主句是过去时，虚拟式也用过去：dijeras。"
+},
+{
+"l": "B2",
+"s": "subj",
+"q": "Aunque ___ mañana, iremos de excursión.",
+"o": [
+"llueva",
+"llover",
+"llovería"
+],
+"es": "Aunque llueva mañana, iremos de excursión.",
+"zh": "就算明天下雨，我们也去郊游。",
+"en": "Even if it rains tomorrow, we'll go on the trip.",
+"y": "“就算……”还不确定的事，aunque + 虚拟式。"
+},
+{
+"l": "B2",
+"s": "subj",
+"q": "No conozco a nadie que ___ cinco idiomas.",
+"o": [
+"hable",
+"habla",
+"hablará"
+],
+"es": "No conozco a nadie que hable cinco idiomas.",
+"zh": "我不认识会说五种语言的人。",
+"en": "I don't know anyone who speaks five languages.",
+"y": "描述不存在或不确定的人，用虚拟式。"
+},
+{
+"l": "B2",
+"s": "subj",
+"q": "¡Ojalá ___ más vacaciones!",
+"o": [
+"tuviéramos",
+"tenemos",
+"tendríamos"
+],
+"es": "¡Ojalá tuviéramos más vacaciones!",
+"zh": "要是假期再多一点就好了！",
+"en": "If only we had more holidays!",
+"y": "ojalá + tuviéramos 表示很难实现的愿望。"
+}
+],
+"pron": [
+{
+"l": "A2",
+"s": "pron",
+"q": "A mis hermanos ___ gusta el fútbol.",
+"o": [
+"les",
+"los",
+"se"
+],
+"es": "A mis hermanos les gusta el fútbol.",
+"zh": "我的兄弟们喜欢足球。",
+"en": "My brothers like football.",
+"y": "“他们喜欢”是 les gusta。"
+},
+{
+"l": "A2",
+"s": "pron",
+"q": "¿La mochila? No ___ encuentro.",
+"o": [
+"la",
+"lo",
+"le"
+],
+"es": "¿La mochila? No la encuentro.",
+"zh": "书包？我找不到。",
+"en": "My backpack? I can't find it.",
+"y": "mochila 是阴性单数，用 la。"
+},
+{
+"l": "A2",
+"s": "pron",
+"q": "Me ___ las películas de dragones.",
+"o": [
+"gustan",
+"gusta",
+"gusto"
+],
+"es": "Me gustan las películas de dragones.",
+"zh": "我喜欢有龙的电影。",
+"en": "I like films about dragons.",
+"y": "películas 是复数，用 gustan。"
+},
+{
+"l": "A2",
+"s": "pron",
+"q": "Esta tarde ___ llamo por teléfono, ¿vale?",
+"o": [
+"te",
+"tú",
+"ti"
+],
+"es": "Esta tarde te llamo por teléfono, ¿vale?",
+"zh": "今天下午我给你打电话，好吗？",
+"en": "I'll call you this afternoon, OK?",
+"y": "动词前面用 te；ti 只跟在介词后面。"
+},
+{
+"l": "B1",
+"s": "pron",
+"q": "¿Me dejas tu boli? Claro, ___ dejo.",
+"o": [
+"te lo",
+"lo te",
+"te la"
+],
+"es": "¿Me dejas tu boli? Claro, te lo dejo.",
+"zh": "能借我你的圆珠笔吗？当然，借给你。",
+"en": "Will you lend me your pen? Sure, I'll lend it to you.",
+"y": "顺序是“给谁 + 什么”：te lo；boli 是阳性。"
+},
+{
+"l": "B1",
+"s": "pron",
+"q": "Quiero comprar esos zapatos. Quiero ___ hoy.",
+"o": [
+"comprarlos",
+"los comprar",
+"comprarles"
+],
+"es": "Quiero comprar esos zapatos. Quiero comprarlos hoy.",
+"zh": "我想买那双鞋。我想今天就买。",
+"en": "I want to buy those shoes. I want to buy them today.",
+"y": "代词可以连在动词原形后面：comprarlos。"
+},
+{
+"l": "B1",
+"s": "pron",
+"q": "A Lucía ___ duelen los pies.",
+"o": [
+"le",
+"la",
+"se"
+],
+"es": "A Lucía le duelen los pies.",
+"zh": "Lucía 脚疼。",
+"en": "Lucía's feet hurt.",
+"y": "doler 和 gustar 一样：le duelen。"
+},
+{
+"l": "B1",
+"s": "pron",
+"q": "¡Cuidado! El plato quema: no ___ toques.",
+"o": [
+"lo",
+"le",
+"la"
+],
+"es": "¡Cuidado! El plato quema: no lo toques.",
+"zh": "小心！盘子很烫，别碰它。",
+"en": "Careful! The plate is hot: don't touch it.",
+"y": "plato 是阳性；否定命令里代词放在动词前。"
+},
+{
+"l": "B2",
+"s": "pron",
+"q": "Se ___ cayó el vaso de las manos.",
+"o": [
+"me",
+"yo",
+"mi"
+],
+"es": "Se me cayó el vaso de las manos.",
+"zh": "杯子从我手里掉了下去。",
+"en": "The glass slipped out of my hands.",
+"y": "se me cayó 表示“不小心掉了”，不是故意的。"
+},
+{
+"l": "B2",
+"s": "pron",
+"q": "A Pedro el regalo ___ di ayer.",
+"o": [
+"se lo",
+"le lo",
+"lo le"
+],
+"es": "A Pedro el regalo se lo di ayer.",
+"zh": "那个礼物我昨天给 Pedro 了。",
+"en": "I gave Pedro the present yesterday.",
+"y": "le + lo 要变成 se lo。"
+},
+{
+"l": "B2",
+"s": "pron",
+"q": "Lo ___ más me gusta es leer.",
+"o": [
+"que",
+"cual",
+"quien"
+],
+"es": "Lo que más me gusta es leer.",
+"zh": "我最喜欢的事是读书。",
+"en": "What I like most is reading.",
+"y": "“……的事”是 lo que。"
+},
+{
+"l": "B2",
+"s": "pron",
+"q": "Ese es el chico con ___ juego al bádminton.",
+"o": [
+"el que",
+"que él",
+"cual"
+],
+"es": "Ese es el chico con el que juego al bádminton.",
+"zh": "那就是和我一起打羽毛球的男孩。",
+"en": "That's the boy I play badminton with.",
+"y": "介词 con 后面用 el que 或 quien。"
+}
+],
+"ser": [
+{
+"l": "A2",
+"s": "ser",
+"q": "La sopa ___ muy caliente. ¡Cuidado!",
+"o": [
+"está",
+"es",
+"hay"
+],
+"es": "La sopa está muy caliente. ¡Cuidado!",
+"zh": "汤很烫，小心！",
+"en": "The soup is very hot. Careful!",
+"y": "现在的状态用 estar。"
+},
+{
+"l": "A2",
+"s": "ser",
+"q": "Mi profesora ___ muy simpática.",
+"o": [
+"es",
+"está",
+"tiene"
+],
+"es": "Mi profesora es muy simpática.",
+"zh": "我的老师人很好。",
+"en": "My teacher is very nice.",
+"y": "人的性格用 ser。"
+},
+{
+"l": "A2",
+"s": "ser",
+"q": "En mi calle ___ dos parques.",
+"o": [
+"hay",
+"están",
+"son"
+],
+"es": "En mi calle hay dos parques.",
+"zh": "我家那条街有两个公园。",
+"en": "There are two parks on my street.",
+"y": "“有”某样东西，用 hay。"
+},
+{
+"l": "A2",
+"s": "ser",
+"q": "Voy al colegio ___ autobús.",
+"o": [
+"en",
+"con",
+"por"
+],
+"es": "Voy al colegio en autobús.",
+"zh": "我坐公交车去学校。",
+"en": "I go to school by bus.",
+"y": "坐交通工具用 en。"
+},
+{
+"l": "B1",
+"s": "ser",
+"q": "Este regalo es ___ mi abuela.",
+"o": [
+"para",
+"por",
+"a"
+],
+"es": "Este regalo es para mi abuela.",
+"zh": "这个礼物是给奶奶的。",
+"en": "This present is for my grandmother.",
+"y": "“给谁的”用 para。"
+},
+{
+"l": "B1",
+"s": "ser",
+"q": "Gracias ___ invitarme a tu fiesta.",
+"o": [
+"por",
+"para",
+"de"
+],
+"es": "Gracias por invitarme a tu fiesta.",
+"zh": "谢谢你请我参加派对。",
+"en": "Thank you for inviting me to your party.",
+"y": "感谢的原因用 por。"
+},
+{
+"l": "B1",
+"s": "ser",
+"q": "El concierto ___ en el teatro del colegio.",
+"o": [
+"es",
+"está",
+"hay"
+],
+"es": "El concierto es en el teatro del colegio.",
+"zh": "音乐会在学校剧场举行。",
+"en": "The concert is in the school theatre.",
+"y": "活动“在哪儿举行”用 ser，这是个特别的例外！"
+},
+{
+"l": "B1",
+"s": "ser",
+"q": "¿Estáis ___? Nos vamos ya.",
+"o": [
+"listos",
+"listo",
+"inteligentes"
+],
+"es": "¿Estáis listos? Nos vamos ya.",
+"zh": "你们准备好了吗？我们要走了。",
+"en": "Are you ready? We're leaving now.",
+"y": "estar listo 是“准备好了”，ser listo 是“聪明”。"
+},
+{
+"l": "B2",
+"s": "ser",
+"q": "El puente ___ construido hace cien años.",
+"o": [
+"fue",
+"estuvo",
+"estaba"
+],
+"es": "El puente fue construido hace cien años.",
+"zh": "这座桥是一百年前建的。",
+"en": "The bridge was built a hundred years ago.",
+"y": "被动的动作用 ser + 过去分词。"
+},
+{
+"l": "B2",
+"s": "ser",
+"q": "Caminamos ___ el bosque durante dos horas.",
+"o": [
+"por",
+"para",
+"a"
+],
+"es": "Caminamos por el bosque durante dos horas.",
+"zh": "我们在森林里走了两个小时。",
+"en": "We walked through the forest for two hours.",
+"y": "在一个地方穿行，用 por。"
+},
+{
+"l": "B2",
+"s": "ser",
+"q": "___ ser tan joven, sabe muchísimo.",
+"o": [
+"Para",
+"Por",
+"A"
+],
+"es": "Para ser tan joven, sabe muchísimo.",
+"zh": "他年纪这么小，懂得真多。",
+"en": "For someone so young, he knows a lot.",
+"y": "para ser… 表示“就……来说”。"
+},
+{
+"l": "B2",
+"s": "ser",
+"q": "Los trabajos ya ___ corregidos.",
+"o": [
+"están",
+"son",
+"hay"
+],
+"es": "Los trabajos ya están corregidos.",
+"zh": "作业已经批改好了。",
+"en": "The assignments are already marked.",
+"y": "已经完成的结果，用 estar + 过去分词。"
+}
+],
+"cond": [
+{
+"l": "A2",
+"s": "cond",
+"q": "El sábado que viene ___ a jugar al tenis.",
+"o": [
+"voy",
+"fui",
+"vaya"
+],
+"es": "El sábado que viene voy a jugar al tenis.",
+"zh": "下星期六我要去打网球。",
+"en": "Next Saturday I'm going to play tennis.",
+"y": "ir a + 动词原形表示计划。"
+},
+{
+"l": "A2",
+"s": "cond",
+"q": "Si llueve, ___ en casa.",
+"o": [
+"nos quedamos",
+"nos quedábamos",
+"nos quedáramos"
+],
+"es": "Si llueve, nos quedamos en casa.",
+"zh": "如果下雨，我们就待在家里。",
+"en": "If it rains, we stay at home.",
+"y": "si + 现在时，后面也可以用现在时。"
+},
+{
+"l": "A2",
+"s": "cond",
+"q": "Creo que mañana ___ sol.",
+"o": [
+"hará",
+"hizo",
+"hacer"
+],
+"es": "Creo que mañana hará sol.",
+"zh": "我觉得明天会出太阳。",
+"en": "I think it will be sunny tomorrow.",
+"y": "说预测用将来时：hará sol。"
+},
+{
+"l": "A2",
+"s": "cond",
+"q": "¿Te ___ venir conmigo?",
+"o": [
+"gustaría",
+"gustas",
+"gustar"
+],
+"es": "¿Te gustaría venir conmigo?",
+"zh": "你想和我一起去吗？",
+"en": "Would you like to come with me?",
+"y": "有礼貌的邀请：¿te gustaría…?"
+},
+{
+"l": "B1",
+"s": "cond",
+"q": "Si estudias un poco cada día, ___ el examen.",
+"o": [
+"aprobarás",
+"aprobabas",
+"aprobaras"
+],
+"es": "Si estudias un poco cada día, aprobarás el examen.",
+"zh": "如果你每天学一点，就会通过考试。",
+"en": "If you study a little every day, you'll pass the exam.",
+"y": "si + 现在时，结果用将来时。"
+},
+{
+"l": "B1",
+"s": "cond",
+"q": "Yo en tu lugar ___ con ella.",
+"o": [
+"hablaría",
+"hable",
+"hablé"
+],
+"es": "Yo en tu lugar hablaría con ella.",
+"zh": "我要是你，就会和她谈谈。",
+"en": "If I were you, I'd talk to her.",
+"y": "给建议用条件式：hablaría。"
+},
+{
+"l": "B1",
+"s": "cond",
+"q": "¿___ abrir la ventana, por favor?",
+"o": [
+"Podrías",
+"Pudiste",
+"Puedas"
+],
+"es": "¿Podrías abrir la ventana, por favor?",
+"zh": "你能开一下窗吗？",
+"en": "Could you open the window, please?",
+"y": "客气的请求用 podrías。"
+},
+{
+"l": "B1",
+"s": "cond",
+"q": "Si no te das prisa, ___ el autobús.",
+"o": [
+"perderás",
+"perdías",
+"perdieras"
+],
+"es": "Si no te das prisa, perderás el autobús.",
+"zh": "你再不快点，就赶不上公交车了。",
+"en": "If you don't hurry, you'll miss the bus.",
+"y": "警告也是条件句：si + 现在时，+ 将来时。"
+},
+{
+"l": "B2",
+"s": "cond",
+"q": "Si ___ alas, volaría a tu casa.",
+"o": [
+"tuviera",
+"tengo",
+"tendría"
+],
+"es": "Si tuviera alas, volaría a tu casa.",
+"zh": "如果我有翅膀，就飞到你家去。",
+"en": "If I had wings, I'd fly to your house.",
+"y": "不真实的假设：si + tuviera，结果用条件式。"
+},
+{
+"l": "B2",
+"s": "cond",
+"q": "Si hubieras venido, te ___ divertido.",
+"o": [
+"habrías",
+"habías",
+"hayas"
+],
+"es": "Si hubieras venido, te habrías divertido.",
+"zh": "你要是来了，一定会玩得很开心。",
+"en": "If you had come, you would have had fun.",
+"y": "过去没有发生的事：Si hubieras…, habrías…"
+},
+{
+"l": "B2",
+"s": "cond",
+"q": "¿Qué ___ si te tocara la lotería?",
+"o": [
+"harías",
+"harás",
+"hiciste"
+],
+"es": "¿Qué harías si te tocara la lotería?",
+"zh": "如果你中了彩票，会做什么？",
+"en": "What would you do if you won the lottery?",
+"y": "tocara 是不真实的假设，问句用条件式 harías。"
+},
+{
+"l": "B2",
+"s": "cond",
+"q": "Llévate el paraguas por si ___.",
+"o": [
+"llueve",
+"lloverá",
+"llover"
+],
+"es": "Llévate el paraguas por si llueve.",
+"zh": "带上雨伞，以防下雨。",
+"en": "Take the umbrella in case it rains.",
+"y": "por si（以防）后面用现在时。"
+}
+],
+"habla": [
+{
+"l": "A2",
+"s": "habla",
+"q": "你不小心踩了别人的脚，说：",
+"o": [
+"¡Perdón! ¿Estás bien?",
+"¡De nada!",
+"¡Salud!"
+],
+"es": "¡Perdón! ¿Estás bien?",
+"zh": "对不起！你没事吧？",
+"en": "Sorry! Are you OK?",
+"y": "道歉用 perdón 或 lo siento；salud 是别人打喷嚏时说的。"
+},
+{
+"l": "A2",
+"s": "habla",
+"q": "朋友说：«¿Quedamos a las cinco?» 你同意：",
+"o": [
+"Vale, nos vemos allí.",
+"Son las cinco.",
+"Tengo cinco."
+],
+"es": "Vale, nos vemos allí.",
+"zh": "好，到时候见。",
+"en": "OK, see you there.",
+"y": "vale 就是“好的”。"
+},
+{
+"l": "A2",
+"s": "habla",
+"q": "你没听懂老师的话，说：",
+"o": [
+"Perdón, no lo he entendido.",
+"No me gusta.",
+"No, gracias."
+],
+"es": "Perdón, no lo he entendido.",
+"zh": "不好意思，我没听懂。",
+"en": "Sorry, I didn't understand that.",
+"y": "直接说没听懂，老师会很乐意再讲一遍。"
+},
+{
+"l": "A2",
+"s": "habla",
+"q": "同学明天有考试，你对他说：",
+"o": [
+"¡Mucha suerte!",
+"¡Buen provecho!",
+"¡Felicidades!"
+],
+"es": "¡Mucha suerte!",
+"zh": "祝你好运！",
+"en": "Good luck!",
+"y": "buen provecho 是吃饭时说的，felicidades 是祝贺。"
+},
+{
+"l": "B1",
+"s": "habla",
+"q": "朋友说他的狗丢了，你说：",
+"o": [
+"¡Qué pena! ¿Puedo ayudarte a buscarlo?",
+"¡Qué guay! ¿Y cómo se llama?",
+"Me da igual."
+],
+"es": "¡Qué pena! ¿Puedo ayudarte a buscarlo?",
+"zh": "太遗憾了！我可以帮你找吗？",
+"en": "What a shame! Can I help you look for him?",
+"y": "先表示同情，再主动帮忙。"
+},
+{
+"l": "B1",
+"s": "habla",
+"q": "你不同意朋友的看法，礼貌地说：",
+"o": [
+"Ya, pero yo lo veo de otra manera.",
+"Estás loco.",
+"Sí, exactamente."
+],
+"es": "Ya, pero yo lo veo de otra manera.",
+"zh": "嗯，不过我的看法不一样。",
+"en": "Right, but I see it differently.",
+"y": "ya, pero… 先表示听到了，再说不同意见。"
+},
+{
+"l": "B1",
+"s": "habla",
+"q": "你想打断大人说话，先说：",
+"o": [
+"Perdona que te interrumpa, pero…",
+"¡Cállate un momento!",
+"¿Qué haces aquí?"
+],
+"es": "Perdona que te interrumpa, pero es importante.",
+"zh": "抱歉打断你，不过这很重要。",
+"en": "Sorry to interrupt you, but it's important.",
+"y": "perdona que + 虚拟式，是打断别人的礼貌说法。"
+},
+{
+"l": "B1",
+"s": "habla",
+"q": "朋友一直犹豫选哪部电影，你都可以，说：",
+"o": [
+"Me da igual, elige tú.",
+"No me gusta nada.",
+"Me da miedo, elige tú."
+],
+"es": "Me da igual, elige tú.",
+"zh": "我都行，你选吧。",
+"en": "I don't mind, you choose.",
+"y": "me da igual 是“我无所谓”，me da miedo 是“我害怕”。"
+},
+{
+"l": "B2",
+"s": "habla",
+"q": "«Está lloviendo a cántaros» 的意思是：",
+"o": [
+"下着倾盆大雨",
+"只下了几滴雨",
+"雨刚刚停了"
+],
+"es": "Está lloviendo a cántaros.",
+"zh": "正下着倾盆大雨。",
+"en": "It's pouring with rain.",
+"y": "cántaro 是大水罐，雨像从水罐里倒出来一样。"
+},
+{
+"l": "B2",
+"s": "habla",
+"q": "«Me has pillado» 的意思是：",
+"o": [
+"被你发现了",
+"你帮了我",
+"你弄疼我了"
+],
+"es": "Me has pillado.",
+"zh": "被你发现了。",
+"en": "You've caught me.",
+"y": "pillar 是“抓住”，做小动作被看到时就这么说。"
+},
+{
+"l": "B2",
+"s": "habla",
+"q": "«Se me hace la boca agua» 是在说：",
+"o": [
+"看起来太好吃了",
+"我口渴得不行",
+"我不想说话"
+],
+"es": "Se me hace la boca agua.",
+"zh": "我都流口水了。",
+"en": "My mouth is watering.",
+"y": "字面是“嘴里变成水”，就是馋得流口水。"
+},
+{
+"l": "B2",
+"s": "habla",
+"q": "朋友说 «No te cortes»，他想让你：",
+"o": [
+"别不好意思",
+"别受伤",
+"别剪头发"
+],
+"es": "No te cortes, coge otro trozo.",
+"zh": "别不好意思，再拿一块。",
+"en": "Don't be shy, have another piece.",
+"y": "cortarse 在口语里是“害羞、不好意思”。"
+}
+],
+"oido": [
+{
+"l": "A2",
+"s": "oido",
+"q": "听一听，他想买什么？",
+"o": [
+"两公斤苹果",
+"两公斤橙子",
+"十二个苹果"
+],
+"es": "Quería dos kilos de manzanas, por favor.",
+"zh": "我想要两公斤苹果。",
+"en": "I'd like two kilos of apples, please.",
+"y": "dos kilos 是两公斤，manzanas 是苹果。"
+},
+{
+"l": "A2",
+"s": "oido",
+"q": "听一听，图书馆在哪儿？",
+"o": [
+"银行对面",
+"银行旁边",
+"银行后面"
+],
+"es": "La biblioteca está enfrente del banco.",
+"zh": "图书馆在银行对面。",
+"en": "The library is opposite the bank.",
+"y": "enfrente de 是“对面”，al lado de 才是“旁边”。"
+},
+{
+"l": "A2",
+"s": "oido",
+"q": "听一听，生日是哪天？",
+"o": [
+"6 月 15 日",
+"7 月 15 日",
+"6 月 5 日"
+],
+"es": "Mi cumpleaños es el quince de junio.",
+"zh": "我的生日是六月十五日。",
+"en": "My birthday is on the fifteenth of June.",
+"y": "junio 是六月，julio 是七月，很容易听混。"
+},
+{
+"l": "A2",
+"s": "oido",
+"q": "听一听，她为什么不去？",
+"o": [
+"要学习",
+"生病了",
+"没有钱"
+],
+"es": "No puedo ir al parque porque tengo que estudiar.",
+"zh": "我不能去公园，因为得学习。",
+"en": "I can't go to the park because I have to study.",
+"y": "注意 porque 后面的原因。"
+},
+{
+"l": "B1",
+"s": "oido",
+"q": "听一听，谁做的蛋糕？",
+"o": [
+"奶奶",
+"妈妈",
+"他自己"
+],
+"es": "Mi madre quería comprar la tarta, pero al final la hizo mi abuela.",
+"zh": "妈妈本来想买蛋糕，最后是奶奶做的。",
+"en": "My mother wanted to buy the cake, but in the end my grandmother made it.",
+"y": "quería 只是想过，al final 后面才是真正发生的事。"
+},
+{
+"l": "B1",
+"s": "oido",
+"q": "听一听，应该先做什么？",
+"o": [
+"洗手",
+"摆餐具",
+"叫爸爸"
+],
+"es": "Antes de poner la mesa, lávate las manos y luego llama a papá.",
+"zh": "摆餐具之前先洗手，然后叫爸爸。",
+"en": "Before laying the table, wash your hands and then call Dad.",
+"y": "antes de 是“在……之前”，所以洗手最先。"
+},
+{
+"l": "B1",
+"s": "oido",
+"q": "听一听，他觉得电影怎么样？",
+"o": [
+"开头无聊，结尾很好",
+"一直很无聊",
+"开头好，结尾差"
+],
+"es": "La película empieza un poco aburrida, pero el final me encantó.",
+"zh": "电影开头有点无聊，但结尾我特别喜欢。",
+"en": "The film starts off a bit boring, but I loved the ending.",
+"y": "听到 pero，后面往往才是重点。"
+},
+{
+"l": "B1",
+"s": "oido",
+"q": "听一听，几点见面？",
+"o": [
+"六点半",
+"六点",
+"七点"
+],
+"es": "Habíamos quedado a las seis, pero mejor nos vemos media hora más tarde.",
+"zh": "我们本来约了六点，不过还是晚半小时见吧。",
+"en": "We'd arranged to meet at six, but let's meet half an hour later instead.",
+"y": "六点再加 media hora，就是六点半。"
+},
+{
+"l": "B2",
+"s": "oido",
+"q": "听一听，他真的去了海边吗？",
+"o": [
+"没去",
+"去了一天",
+"正在路上"
+],
+"es": "Si no hubiera estado enfermo, habría ido a la playa con vosotros.",
+"zh": "要不是生病，我就和你们去海边了。",
+"en": "If I hadn't been ill, I would have gone to the beach with you.",
+"y": "si hubiera… habría… 说的是没有发生的事。"
+},
+{
+"l": "B2",
+"s": "oido",
+"q": "听一听，说话的人什么态度？",
+"o": [
+"不太相信",
+"非常高兴",
+"很生气"
+],
+"es": "Dice que ha terminado todo en diez minutos, pero me extraña.",
+"zh": "他说十分钟就全做完了，可我觉得奇怪。",
+"en": "He says he finished everything in ten minutes, but I find that odd.",
+"y": "me extraña 是“我觉得奇怪、不太信”。"
+},
+{
+"l": "B2",
+"s": "oido",
+"q": "听一听，会议怎么了？",
+"o": [
+"推迟到星期四",
+"取消了",
+"提前到星期二"
+],
+"es": "La reunión del martes se ha aplazado hasta el jueves.",
+"zh": "星期二的会议推迟到了星期四。",
+"en": "Tuesday's meeting has been postponed until Thursday.",
+"y": "aplazar 是推迟，cancelar 才是取消。"
+},
+{
+"l": "B2",
+"s": "oido",
+"q": "听一听，谁没有来？",
+"o": [
+"只有 Marta",
+"所有人",
+"除了 Marta 的所有人"
+],
+"es": "Vinieron todos menos Marta, que se había quedado dormida.",
+"zh": "除了 Marta 大家都来了，她睡过头了。",
+"en": "Everyone came except Marta, who had overslept.",
+"y": "menos 在这里是“除了”。"
+}
+]
+};
