@@ -8193,8 +8193,8 @@ const SCENES=[
 {
 "id": "consejozaa",
 "b": "consejo",
-"es": "Un amigo con un problema",
-"zh": "给朋友出主意",
+"es": "Un amigo triste",
+"zh": "安慰难过的朋友",
 "ic": "1F91D",
 "who": "Pablo",
 "goal": "说心情",
@@ -8320,8 +8320,8 @@ const SCENES=[
 {
 "id": "partidozaa",
 "b": "partido",
-"es": "Hablar del partido",
-"zh": "聊昨晚的球赛",
+"es": "Hablar de fútbol",
+"zh": "聊足球",
 "ic": "1F3DF",
 "who": "Pablo",
 "goal": "说喜欢的运动",
@@ -8447,8 +8447,8 @@ const SCENES=[
 {
 "id": "juegozaa",
 "b": "juego",
-"es": "Jugar en línea",
-"zh": "联机打游戏",
+"es": "Un juego nuevo",
+"zh": "一起玩新游戏",
 "ic": "1F579",
 "who": "Pablo",
 "goal": "一起玩游戏",
@@ -8701,8 +8701,8 @@ const SCENES=[
 {
 "id": "enfadozaa",
 "b": "enfado",
-"es": "El malentendido",
-"zh": "误会与和好",
+"es": "Lo siento",
+"zh": "对不起，没关系",
 "ic": "1F494",
 "who": "Pablo",
 "goal": "说对不起",
@@ -8829,7 +8829,7 @@ const SCENES=[
 "id": "planeszaa",
 "b": "planes",
 "es": "Cambio de planes",
-"zh": "改约时间",
+"zh": "约朋友去公园",
 "ic": "1F4F1",
 "who": "Pablo",
 "goal": "约时间",
@@ -9083,9 +9083,9 @@ const SCENES=[
 "id": "cinezaa",
 "b": "cine",
 "es": "En la cola del cine",
-"zh": "选电影",
+"zh": "买电影票",
 "ic": "1F3A5",
-"who": "Pablo",
+"who": "El taquillero",
 "goal": "买电影票",
 "lv": "A1",
 "t": [
@@ -9844,10 +9844,10 @@ const SCENES=[
 {
 "id": "fotoszaa",
 "b": "fotos",
-"es": "Hacer una foto",
-"zh": "请人拍照",
+"es": "La foto de familia",
+"zh": "看照片，说家人",
 "ic": "1F4F7",
-"who": "Un turista",
+"who": "Pablo",
 "goal": "拍照、说家人",
 "lv": "A1",
 "t": [
@@ -10353,7 +10353,7 @@ const SCENES=[
 "id": "churroszaa",
 "b": "churros",
 "es": "Chocolate con churros",
-"zh": "替大家点单",
+"zh": "吃热巧克力和油条",
 "ic": "2615",
 "who": "El camarero",
 "goal": "点早餐",
@@ -10480,7 +10480,7 @@ const SCENES=[
 "id": "restaurantezaa",
 "b": "restaurante",
 "es": "En el restaurante",
-"zh": "菜上错了",
+"zh": "在餐厅点菜",
 "ic": "1F37D",
 "who": "El camarero",
 "goal": "说要什么、不要什么",
@@ -10733,10 +10733,10 @@ const SCENES=[
 {
 "id": "pizzazaa",
 "b": "pizza",
-"es": "Pedir una pizza",
-"zh": "打电话点披萨",
+"es": "Pizza con amigos",
+"zh": "一起吃披萨",
 "ic": "1F355",
-"who": "El empleado",
+"who": "Pablo",
 "goal": "说披萨上有什么",
 "lv": "A1",
 "t": [
@@ -11623,7 +11623,7 @@ const SCENES=[
 "id": "delegadozaa",
 "b": "delegado",
 "es": "Elegir delegado",
-"zh": "竞选班长",
+"zh": "选班长",
 "ic": "1F5F3",
 "who": "Pablo",
 "goal": "说自己擅长什么",
@@ -11750,7 +11750,7 @@ const SCENES=[
 "id": "debatezaa",
 "b": "debate",
 "es": "Un debate en clase",
-"zh": "该不该禁手机",
+"zh": "课堂上聊手机",
 "ic": "1F4F5",
 "who": "El profesor",
 "goal": "说同意不同意",
@@ -12638,8 +12638,8 @@ const SCENES=[
 {
 "id": "perrozaa",
 "b": "perro",
-"es": "¡Quiero un perro!",
-"zh": "说服家人养狗",
+"es": "El perro",
+"zh": "聊聊小狗",
 "ic": "1F415",
 "who": "Papá",
 "goal": "说宠物",
@@ -13147,7 +13147,7 @@ const SCENES=[
 "id": "metrozaa",
 "b": "metro",
 "es": "En el metro de Madrid",
-"zh": "坐地铁换乘",
+"zh": "坐地铁",
 "ic": "1F687",
 "who": "El empleado",
 "goal": "问站名和方向",
@@ -13274,7 +13274,7 @@ const SCENES=[
 "id": "trenzaa",
 "b": "tren",
 "es": "La estación",
-"zh": "错过火车",
+"zh": "买火车票",
 "ic": "1F686",
 "who": "El empleado",
 "goal": "买火车票",
@@ -14290,7 +14290,7 @@ const SCENES=[
 "id": "medicozaa",
 "b": "medico",
 "es": "En el médico",
-"zh": "讲讲怎么受伤的",
+"zh": "告诉医生哪里疼",
 "ic": "1FA79",
 "who": "El médico",
 "goal": "告诉医生哪里疼",
@@ -14416,8 +14416,8 @@ const SCENES=[
 {
 "id": "libroszaa",
 "b": "libros",
-"es": "Recomendar un libro",
-"zh": "推荐一本书",
+"es": "En la biblioteca",
+"zh": "借一本书",
 "ic": "1F409",
 "who": "El bibliotecario",
 "goal": "借书",
@@ -14925,7 +14925,7 @@ const SCENES=[
 "id": "correoszaa",
 "b": "correos",
 "es": "En Correos",
-"zh": "寄明信片",
+"zh": "寄信",
 "ic": "2709",
 "who": "El empleado",
 "goal": "寄卡片",
@@ -15051,8 +15051,8 @@ const SCENES=[
 {
 "id": "cumplezaa",
 "b": "cumple",
-"es": "Preparar una fiesta sorpresa",
-"zh": "准备惊喜派对",
+"es": "El cumpleaños",
+"zh": "过生日",
 "ic": "1F382",
 "who": "Pablo",
 "goal": "祝生日快乐",
@@ -16190,6 +16190,7880 @@ const SCENES=[
 ]
 ],
 "note": "我做 hago，你做 haces，他做 hace，我们做 hacemos。"
+},
+{
+"id": "llamadazab",
+"b": "llamada",
+"es": "La videollamada",
+"zh": "和老朋友视频",
+"ic": "1F4BB",
+"who": "Pablo",
+"goal": "说近况、约见面",
+"lv": "A2",
+"t": [
+{
+"es": "¡Hola! ¿Qué tal estás? ¡Cuánto tiempo!",
+"zh": "你好！你怎么样？好久不见！",
+"en": "Hi! How are you? It's been ages!"
+},
+{
+"es": "Muy bien. Ahora vivo en otra ciudad.",
+"zh": "很好。我现在住在另一个城市。",
+"en": "Very well. I live in another city now.",
+"w": [
+[
+"Muy bien. Ahora vive en otra ciudad.",
+"“我住”是 vivo。"
+],
+[
+"Muy bien. Ahora vivo en otro ciudad.",
+"ciudad 是阴性：otra。"
+]
+]
+},
+{
+"es": "¿Y te gusta tu nuevo colegio?",
+"zh": "你喜欢新学校吗？",
+"en": "And do you like your new school?"
+},
+{
+"es": "Sí, pero mis amigos de antes son más divertidos.",
+"zh": "喜欢，不过以前的朋友更有趣。",
+"en": "Yes, but my old friends are more fun.",
+"w": [
+[
+"Sí, pero mis amigos de antes son muy más divertidos.",
+"“更”只用 más。"
+],
+[
+"Sí, pero mis amigos de antes son más divertido.",
+"amigos 是复数：divertidos。"
+]
+]
+},
+{
+"es": "¡Gracias! ¿Vas a venir en verano?",
+"zh": "谢谢！你夏天要来吗？",
+"en": "Thanks! Are you going to come in the summer?"
+},
+{
+"es": "Sí, voy a ir en julio con mis padres.",
+"zh": "要，我七月和爸妈一起去。",
+"en": "Yes, I'm going to go in July with my parents.",
+"w": [
+[
+"Sí, voy ir en julio con mis padres.",
+"“打算做”是 voy a + 动词原形。"
+],
+[
+"Sí, fui en julio con mis padres.",
+"fui 是已经去过了。"
+]
+]
+},
+{
+"es": "¡Qué bien! Te voy a enseñar mi perro.",
+"zh": "太好了！我给你看我的狗。",
+"en": "Great! I'm going to show you my dog."
+},
+{
+"es": "¡Genial! Tengo muchas ganas de verte.",
+"zh": "太棒了！我很想见你。",
+"en": "Brilliant! I can't wait to see you.",
+"w": [
+[
+"¡Genial! Tengo muchas ganas de verme.",
+"想见“你”：verte。"
+],
+[
+"¡Genial! Soy muchas ganas de verte.",
+"固定说法：tener ganas de。"
+]
+]
+}
+],
+"e": [
+[
+"Ahora vivo en…",
+"我现在住在……",
+"I live in … now."
+],
+[
+"Voy a ir en julio.",
+"我打算七月去。",
+"I'm going to go in July."
+],
+[
+"Tengo muchas ganas.",
+"我很期待。",
+"I can't wait."
+],
+[
+"¡Cuánto tiempo!",
+"好久不见！",
+"It's been ages!"
+]
+],
+"q": [
+[
+"¿Qué vas a hacer este verano?",
+"今年夏天你打算做什么？",
+"What are you going to do this summer?"
+],
+[
+"¿Cómo es tu colegio? ¿Qué te gusta de él?",
+"你的学校怎么样？你喜欢它的什么？",
+"What's your school like? What do you like about it?"
+]
+],
+"note": "“打算做某事”：voy a, vas a, va a, vamos a… + 动词原形。"
+},
+{
+"id": "consejozab",
+"b": "consejo",
+"es": "Un amigo con un problema",
+"zh": "给朋友出主意",
+"ic": "1F91D",
+"who": "Pablo",
+"goal": "安慰朋友",
+"lv": "A2",
+"t": [
+{
+"es": "Estoy triste. He sacado un tres en Matemáticas.",
+"zh": "我很难过。我数学只得了三分。",
+"en": "I'm sad. I got a three in maths."
+},
+{
+"es": "Vaya, qué pena. ¿Has estudiado mucho?",
+"zh": "哎呀，真可惜。你有好好复习吗？",
+"en": "Oh, what a shame. Did you study a lot?",
+"w": [
+[
+"Vaya, qué pena. ¿Has estudiar mucho?",
+"has 后面用过去分词：estudiado。"
+],
+[
+"Vaya, qué pena. ¿He estudiado mucho?",
+"问“你”用 has。"
+]
+]
+},
+{
+"es": "No mucho. Estos ejercicios son muy difíciles.",
+"zh": "不太多。这些题很难。",
+"en": "Not much. These exercises are very hard."
+},
+{
+"es": "Si quieres, te ayudo esta tarde.",
+"zh": "你愿意的话，我今天下午帮你。",
+"en": "If you want, I'll help you this afternoon.",
+"w": [
+[
+"Si quieres, me ayudo esta tarde.",
+"帮“你”：te ayudo。"
+],
+[
+"Sí quieres, te ayudo esta tarde.",
+"“如果”是 si，没有重音。"
+]
+]
+},
+{
+"es": "¿De verdad? ¿No tienes fútbol?",
+"zh": "真的吗？你不用踢球吗？",
+"en": "Really? Don't you have football?"
+},
+{
+"es": "Hoy no. Puedo ir a tu casa a las cinco.",
+"zh": "今天不用。我可以五点去你家。",
+"en": "Not today. I can go to your house at five.",
+"w": [
+[
+"Hoy no. Puedo voy a tu casa a las cinco.",
+"puedo 后面用动词原形：ir。"
+],
+[
+"Hoy no. Puedo ir a tu casa en las cinco.",
+"几点用 a las。"
+]
+]
+},
+{
+"es": "¡Muchas gracias! Eres genial.",
+"zh": "太谢谢了！你真棒。",
+"en": "Thank you so much! You're great."
+},
+{
+"es": "No es nada. Los amigos se ayudan.",
+"zh": "没什么。朋友就该互相帮助。",
+"en": "It's nothing. Friends help each other.",
+"w": [
+[
+"No es nada. Los amigos se ayuda.",
+"amigos 是复数：se ayudan。"
+],
+[
+"No es nada. Los amigos me ayudan.",
+"“互相”用 se。"
+]
+]
+}
+],
+"e": [
+[
+"¡Qué pena!",
+"真可惜！",
+"What a shame!"
+],
+[
+"Si quieres, te ayudo.",
+"你愿意的话我帮你。",
+"If you want, I'll help you."
+],
+[
+"No es nada.",
+"没什么。",
+"It's nothing."
+],
+[
+"¿De verdad?",
+"真的吗？",
+"Really?"
+]
+],
+"q": [
+[
+"¿En qué asignatura necesitas ayuda?",
+"你哪门课需要帮助？",
+"Which subject do you need help with?"
+],
+[
+"¿A quién has ayudado esta semana?",
+"这个星期你帮助了谁？",
+"Who have you helped this week?"
+]
+],
+"note": "西班牙学校的分数从零到十，五分才及格。所以 un tres 是不及格。"
+},
+{
+"id": "partidozab",
+"b": "partido",
+"es": "Hablar del partido",
+"zh": "聊昨晚的球赛",
+"ic": "1F3DF",
+"who": "Pablo",
+"goal": "说昨天的比赛",
+"lv": "A2",
+"t": [
+{
+"es": "¿Viste el partido ayer?",
+"zh": "昨天的比赛你看了吗？",
+"en": "Did you watch the match yesterday?"
+},
+{
+"es": "Sí, lo vi con mi padre.",
+"zh": "看了，我和爸爸一起看的。",
+"en": "Yes, I watched it with my dad.",
+"w": [
+[
+"Sí, la vi con mi padre.",
+"partido 是阳性：lo。"
+],
+[
+"Sí, lo veo con mi padre.",
+"昨天的事：vi。"
+]
+]
+},
+{
+"es": "¿Quién ganó? Yo me dormí.",
+"zh": "谁赢了？我睡着了。",
+"en": "Who won? I fell asleep."
+},
+{
+"es": "Ganó el Madrid, dos a uno.",
+"zh": "马德里队赢了，二比一。",
+"en": "Madrid won, two one.",
+"w": [
+[
+"Ganó el Madrid, dos y uno.",
+"比分用 a：dos a uno。"
+],
+[
+"Gana el Madrid ayer, dos a uno.",
+"昨天：ganó。"
+]
+]
+},
+{
+"es": "¿Fue un buen partido?",
+"zh": "比赛好看吗？",
+"en": "Was it a good match?"
+},
+{
+"es": "Sí, muy emocionante. El segundo gol fue increíble.",
+"zh": "好看，很刺激。第二个球太精彩了。",
+"en": "Yes, very exciting. The second goal was amazing.",
+"w": [
+[
+"Sí, muy emocionante. El segunda gol fue increíble.",
+"gol 是阳性：segundo。"
+],
+[
+"Sí, muy emocionante. El dos gol fue increíble.",
+"“第二个”是 segundo。"
+]
+]
+},
+{
+"es": "¡Qué rabia! ¿Cuándo juegan otra vez?",
+"zh": "真气人！他们什么时候再比？",
+"en": "How annoying! When do they play again?"
+},
+{
+"es": "El domingo a las ocho. ¿Lo vemos juntos?",
+"zh": "星期天八点。我们一起看吧？",
+"en": "On Sunday at eight. Shall we watch it together?",
+"w": [
+[
+"En domingo a las ocho. ¿Lo vemos juntos?",
+"说星期几用 el。"
+],
+[
+"El domingo a las ocho. ¿Lo vimos juntos?",
+"还没看呢：vemos。"
+]
+]
+}
+],
+"e": [
+[
+"¿Quién ganó?",
+"谁赢了？",
+"Who won?"
+],
+[
+"Dos a uno.",
+"二比一。",
+"Two one."
+],
+[
+"Fue increíble.",
+"太精彩了。",
+"It was amazing."
+],
+[
+"¿Lo vemos juntos?",
+"我们一起看吧？",
+"Shall we watch it together?"
+]
+],
+"q": [
+[
+"¿Qué viste ayer en la tele?",
+"你昨天看了什么电视？",
+"What did you watch on TV yesterday?"
+],
+[
+"¿Prefieres ver o jugar? ¿Por qué?",
+"你喜欢看还是玩？为什么？",
+"Do you prefer watching or playing? Why?"
+]
+],
+"note": "比分用 a：dos a uno。平局说 empate：Empataron a cero（零比零平）。"
+},
+{
+"id": "juegozab",
+"b": "juego",
+"es": "Un juego de mesa",
+"zh": "玩桌游",
+"ic": "1F579",
+"who": "Pablo",
+"goal": "教别人规则",
+"lv": "A2",
+"t": [
+{
+"es": "¿Cómo se juega a esto?",
+"zh": "这个怎么玩？",
+"en": "How do you play this?"
+},
+{
+"es": "Es fácil. Tiras el dado y mueves tu ficha.",
+"zh": "很简单。掷骰子，然后走你的棋子。",
+"en": "It's easy. You roll the dice and move your counter.",
+"w": [
+[
+"Es fácil. Tiras el dedo y mueves tu ficha.",
+"dedo 是手指，骰子是 dado！"
+],
+[
+"Es fácil. Tiras el dado y mueves tu fecha.",
+"fecha 是日期，棋子是 ficha。"
+]
+]
+},
+{
+"es": "¿Y si saco un seis?",
+"zh": "要是掷到六呢？",
+"en": "And if I get a six?"
+},
+{
+"es": "Si sacas un seis, tiras otra vez.",
+"zh": "掷到六就再掷一次。",
+"en": "If you get a six, you roll again.",
+"w": [
+[
+"Si sacas un seis, tiras otra veces.",
+"“再一次”是 otra vez。"
+],
+[
+"Si sacarás un seis, tiras otra vez.",
+"si 后面用现在时：sacas。"
+]
+]
+},
+{
+"es": "¡Un seis! ¡Toma!",
+"zh": "六！耶！",
+"en": "A six! Yes!"
+},
+{
+"es": "¡Qué suerte tienes! Yo siempre saco un uno.",
+"zh": "你运气真好！我总是掷到一。",
+"en": "You're so lucky! I always get a one.",
+"w": [
+[
+"¡Qué suerte eres! Yo siempre saco un uno.",
+"“运气好”用 tener。"
+],
+[
+"¡Qué suerte tienes! Yo nunca saco un uno siempre.",
+"nunca 和 siempre 不能一起用。"
+]
+]
+},
+{
+"es": "He llegado a la meta. ¡He ganado!",
+"zh": "我到终点了。我赢了！",
+"en": "I've reached the finish. I've won!"
+},
+{
+"es": "¡Oh, no! Quiero la revancha.",
+"zh": "哦不！我要再比一次。",
+"en": "Oh no! I want a rematch.",
+"w": [
+[
+"¡Oh, no! Quiero la venganza.",
+"venganza 是“报仇”，太严重了。"
+],
+[
+"¡Oh, no! Quieres la revancha.",
+"“我想要”是 quiero。"
+]
+]
+}
+],
+"e": [
+[
+"Tiras el dado.",
+"掷骰子。",
+"You roll the dice."
+],
+[
+"¡Qué suerte!",
+"运气真好！",
+"What luck!"
+],
+[
+"Me toca.",
+"轮到我了。",
+"It's my turn."
+],
+[
+"Quiero la revancha.",
+"我要再比一次。",
+"I want a rematch."
+]
+],
+"q": [
+[
+"Explica un juego de mesa muy fácil.",
+"讲讲一个很简单的桌游。",
+"Explain a very easy board game."
+],
+[
+"¿Con quién jugaste la última vez? ¿Quién ganó?",
+"上次你和谁玩？谁赢了？",
+"Who did you play with last time? Who won?"
+]
+],
+"note": "掷到几点用 sacar：he sacado un seis。考试得几分也用 sacar：he sacado un diez。"
+},
+{
+"id": "findezab",
+"b": "finde",
+"es": "El reencuentro",
+"zh": "聊聊周末",
+"ic": "1F6B2",
+"who": "Pablo",
+"goal": "说上个周末",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué hiciste el sábado?",
+"zh": "你星期六做了什么？",
+"en": "What did you do on Saturday?"
+},
+{
+"es": "Fui a la playa con mis primos.",
+"zh": "我和表兄弟姐妹去了海边。",
+"en": "I went to the beach with my cousins.",
+"w": [
+[
+"Voy a la playa con mis primos.",
+"已经过去了：fui。"
+],
+[
+"Fui a la playa con mi primos.",
+"primos 是复数：mis。"
+]
+]
+},
+{
+"es": "¡Qué suerte! ¿Hizo buen tiempo?",
+"zh": "真幸运！天气好吗？",
+"en": "Lucky you! Was the weather good?"
+},
+{
+"es": "Sí, hizo mucho sol y nos bañamos.",
+"zh": "好，太阳很大，我们下水游泳了。",
+"en": "Yes, it was very sunny and we went swimming.",
+"w": [
+[
+"Sí, fue mucho sol y nos bañamos.",
+"天气用 hacer：hizo sol。"
+],
+[
+"Sí, hizo muy sol y nos bañamos.",
+"名词前用 mucho。"
+]
+]
+},
+{
+"es": "¿Y qué comisteis?",
+"zh": "你们吃了什么？",
+"en": "And what did you eat?"
+},
+{
+"es": "Comimos bocadillos y sandía.",
+"zh": "我们吃了三明治和西瓜。",
+"en": "We ate sandwiches and watermelon.",
+"w": [
+[
+"Comieron bocadillos y sandía.",
+"“我们吃了”是 comimos。"
+],
+[
+"Comemos bocadillos y sandía ayer.",
+"过去的事：comimos。"
+]
+]
+},
+{
+"es": "Yo me quedé en casa. ¡Qué aburrido!",
+"zh": "我待在家里。好无聊！",
+"en": "I stayed at home. So boring!"
+},
+{
+"es": "El próximo sábado puedes venir con nosotros.",
+"zh": "下个星期六你可以和我们一起来。",
+"en": "Next Saturday you can come with us.",
+"w": [
+[
+"El próximo sábado puedes viniste con nosotros.",
+"puedes 后面用原形：venir。"
+],
+[
+"El próximo sábado puedes venir con nos.",
+"“和我们”是 con nosotros。"
+]
+]
+}
+],
+"e": [
+[
+"Fui a…",
+"我去了……",
+"I went to…"
+],
+[
+"Hizo mucho sol.",
+"太阳很大。",
+"It was very sunny."
+],
+[
+"Me quedé en casa.",
+"我待在家里。",
+"I stayed at home."
+],
+[
+"Puedes venir con nosotros.",
+"你可以和我们一起来。",
+"You can come with us."
+]
+],
+"q": [
+[
+"¿Qué hiciste el sábado pasado?",
+"上个星期六你做了什么？",
+"What did you do last Saturday?"
+],
+[
+"¿Qué tiempo hizo ayer?",
+"昨天天气怎么样？",
+"What was the weather like yesterday?"
+]
+],
+"note": "最常用的过去时：fui 我去了，hice 我做了，comí 我吃了，vi 我看了。"
+},
+{
+"id": "enfadozab",
+"b": "enfado",
+"es": "El malentendido",
+"zh": "误会与和好",
+"ic": "1F494",
+"who": "Pablo",
+"goal": "解释并道歉",
+"lv": "A2",
+"t": [
+{
+"es": "¿Por qué no viniste ayer?",
+"zh": "你昨天为什么没来？",
+"en": "Why didn't you come yesterday?"
+},
+{
+"es": "Lo siento. Tuve que ir al dentista.",
+"zh": "对不起。我得去看牙医。",
+"en": "I'm sorry. I had to go to the dentist.",
+"w": [
+[
+"Lo siento. Tuve ir al dentista.",
+"“必须”是 tener que：tuve que ir。"
+],
+[
+"Lo siento. Tengo que ir al dentista ayer.",
+"昨天：tuve que。"
+]
+]
+},
+{
+"es": "Te esperé media hora.",
+"zh": "我等了你半小时。",
+"en": "I waited half an hour for you."
+},
+{
+"es": "Es verdad. Olvidé llamarte. Perdona.",
+"zh": "是我不对，忘了给你打电话。对不起。",
+"en": "You're right. I forgot to call you. Sorry.",
+"w": [
+[
+"Es verdad. Olvidé llamarme. Perdona.",
+"给“你”打电话：llamarte。"
+],
+[
+"Es verdad. Olvidé de llamarte. Perdona.",
+"olvidar 直接接动词，不要 de。"
+]
+]
+},
+{
+"es": "Bueno, no pasa nada. ¿Te duele la boca?",
+"zh": "好吧，没关系。你嘴疼吗？",
+"en": "Well, never mind. Does your mouth hurt?"
+},
+{
+"es": "Un poco. No puedo comer chuches.",
+"zh": "有一点。我不能吃糖。",
+"en": "A bit. I can't eat sweets.",
+"w": [
+[
+"Un poco. No puedo comer coches.",
+"coches 是汽车，糖是 chuches！"
+],
+[
+"Un poco. No puedo como chuches.",
+"puedo 后面用原形：comer。"
+]
+]
+},
+{
+"es": "¡Pobre! ¿Jugamos hoy?",
+"zh": "真可怜！今天玩吗？",
+"en": "Poor you! Shall we play today?"
+},
+{
+"es": "Sí, y hoy no llego tarde.",
+"zh": "玩，今天我不会迟到。",
+"en": "Yes, and today I won't be late.",
+"w": [
+[
+"Sí, y hoy no llego tardes.",
+"“迟到”是 llegar tarde，不变。"
+],
+[
+"Sí, y hoy no llevo tarde.",
+"llevar 是“带”，“到”是 llegar。"
+]
+]
+}
+],
+"e": [
+[
+"Tuve que…",
+"我（当时）得……",
+"I had to…"
+],
+[
+"Olvidé llamarte.",
+"我忘了给你打电话。",
+"I forgot to call you."
+],
+[
+"Perdona.",
+"对不起。",
+"Sorry."
+],
+[
+"Llego tarde.",
+"我迟到了。",
+"I'm late."
+]
+],
+"q": [
+[
+"¿Llegas tarde a veces? ¿Por qué?",
+"你有时候迟到吗？为什么？",
+"Are you sometimes late? Why?"
+],
+[
+"¿Qué tuviste que hacer ayer?",
+"昨天你必须做什么？",
+"What did you have to do yesterday?"
+]
+],
+"note": "tengo que 是“我得……”，过去说 tuve que：Tuve que ir al dentista。"
+},
+{
+"id": "planeszab",
+"b": "planes",
+"es": "Cambio de planes",
+"zh": "改约时间",
+"ic": "1F4F1",
+"who": "Pablo",
+"goal": "改时间",
+"lv": "A2",
+"t": [
+{
+"es": "¿Quedamos mañana en el parque?",
+"zh": "我们明天在公园见吗？",
+"en": "Shall we meet at the park tomorrow?"
+},
+{
+"es": "Mañana no puedo, tengo clase de piano.",
+"zh": "明天不行，我有钢琴课。",
+"en": "I can't tomorrow, I have a piano lesson.",
+"w": [
+[
+"Mañana no puedo, soy clase de piano.",
+"“有课”用 tengo。"
+],
+[
+"Mañana no puedo, tengo clase en piano.",
+"“钢琴课”是 clase de piano。"
+]
+]
+},
+{
+"es": "¿A qué hora terminas?",
+"zh": "你几点结束？",
+"en": "What time do you finish?"
+},
+{
+"es": "A las seis. Es un poco tarde.",
+"zh": "六点。有点晚了。",
+"en": "At six. It's a bit late.",
+"w": [
+[
+"A las seis. Es una poco tarde.",
+"固定说 un poco。"
+],
+[
+"A las seis. Está un poco tarde.",
+"说时间早晚用 es。"
+]
+]
+},
+{
+"es": "¿Y el jueves?",
+"zh": "那星期四呢？",
+"en": "And Thursday?"
+},
+{
+"es": "El jueves es mejor. No tengo nada.",
+"zh": "星期四更好。我什么事也没有。",
+"en": "Thursday is better. I've got nothing on.",
+"w": [
+[
+"El jueves es más bueno. No tengo nada.",
+"“更好”是 mejor。"
+],
+[
+"El jueves es mejor. No tengo algo.",
+"否定句用 nada。"
+]
+]
+},
+{
+"es": "Vale, el jueves a las cinco y media.",
+"zh": "好，星期四五点半。",
+"en": "OK, Thursday at half past five."
+},
+{
+"es": "Perfecto. Llevo yo la pelota.",
+"zh": "太好了。我来带球。",
+"en": "Perfect. I'll bring the ball.",
+"w": [
+[
+"Perfecto. Llevo yo el pelota.",
+"pelota 是阴性：la。"
+],
+[
+"Perfecto. Lleva yo la pelota.",
+"“我带”是 llevo。"
+]
+]
+}
+],
+"e": [
+[
+"Mañana no puedo.",
+"我明天不行。",
+"I can't tomorrow."
+],
+[
+"El jueves es mejor.",
+"星期四更好。",
+"Thursday is better."
+],
+[
+"A las cinco y media.",
+"五点半。",
+"At half past five."
+],
+[
+"Llevo yo la pelota.",
+"我来带球。",
+"I'll bring the ball."
+]
+],
+"q": [
+[
+"¿Qué actividades tienes durante la semana?",
+"这个星期你有哪些活动？",
+"What activities do you have during the week?"
+],
+[
+"Queda con un amigo: di el día, la hora y el lugar.",
+"约一个朋友：说出日期、时间和地点。",
+"Arrange to meet a friend: say the day, the time and the place."
+]
+],
+"note": "“好”变“更好”：bueno → mejor。“坏”变“更坏”：malo → peor。"
+},
+{
+"id": "palabrazab",
+"b": "palabra",
+"es": "No me sale la palabra",
+"zh": "忘了词怎么说",
+"ic": "1F4AD",
+"who": "Pablo",
+"goal": "描述不会说的东西",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué necesitas?",
+"zh": "你需要什么？",
+"en": "What do you need?"
+},
+{
+"es": "Necesito una cosa para cortar papel.",
+"zh": "我需要一个剪纸用的东西。",
+"en": "I need a thing for cutting paper.",
+"w": [
+[
+"Necesito una cosa por cortar papel.",
+"用途用 para。"
+],
+[
+"Necesito un cosa para cortar papel.",
+"cosa 是阴性：una。"
+]
+]
+},
+{
+"es": "¡Ah, unas tijeras!",
+"zh": "哦，剪刀！",
+"en": "Oh, scissors!"
+},
+{
+"es": "¡Eso! No sabía la palabra.",
+"zh": "对！我不知道这个词。",
+"en": "That's it! I didn't know the word.",
+"w": [
+[
+"¡Eso! No conocía a la palabra.",
+"a 只用在人前面。"
+],
+[
+"¡Eso! No sabe la palabra.",
+"“我（刚才）不知道”是 no sabía。"
+]
+]
+},
+{
+"es": "¿Y cómo es lo otro?",
+"zh": "另一样是什么样的？",
+"en": "And what's the other thing like?"
+},
+{
+"es": "Es blanco, pequeño y borra el lápiz.",
+"zh": "白色的，小小的，能擦掉铅笔字。",
+"en": "It's white, small, and rubs out pencil.",
+"w": [
+[
+"Es blanco, pequeño y barre el lápiz.",
+"barrer 是扫地，“擦掉”是 borrar。"
+],
+[
+"Es blanca, pequeño y borra el lápiz.",
+"前后要一致：blanco, pequeño。"
+]
+]
+},
+{
+"es": "Una goma. Hablas muy bien.",
+"zh": "橡皮。你说得很好。",
+"en": "A rubber. You speak very well."
+},
+{
+"es": "Gracias. Estoy aprendiendo mucho.",
+"zh": "谢谢。我正在学很多东西。",
+"en": "Thank you. I'm learning a lot.",
+"w": [
+[
+"Gracias. Estoy aprender mucho.",
+"estoy + -ndo：aprendiendo。"
+],
+[
+"Gracias. Soy aprendiendo mucho.",
+"“正在”用 estoy。"
+]
+]
+}
+],
+"e": [
+[
+"Es una cosa para…",
+"是用来……的东西。",
+"It's a thing for…"
+],
+[
+"No sé la palabra.",
+"我不知道这个词。",
+"I don't know the word."
+],
+[
+"Es pequeño y blanco.",
+"又小又白。",
+"It's small and white."
+],
+[
+"¿Cómo se escribe?",
+"怎么写？",
+"How do you spell it?"
+]
+],
+"q": [
+[
+"Describe tres cosas de tu mochila sin decir el nombre.",
+"描述书包里的三样东西，不说名字。",
+"Describe three things in your backpack without saying their names."
+],
+[
+"¿Qué palabra nueva has aprendido hoy?",
+"你今天学了哪个新词？",
+"What new word have you learned today?"
+]
+],
+"note": "不会说的时候，先说 una cosa para…（用来……的东西），再说颜色和大小。"
+},
+{
+"id": "cinezab",
+"b": "cine",
+"es": "En la cola del cine",
+"zh": "选电影",
+"ic": "1F3A5",
+"who": "Pablo",
+"goal": "选电影",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué película quieres ver?",
+"zh": "你想看哪部电影？",
+"en": "Which film do you want to see?"
+},
+{
+"es": "La de animales. Dicen que es muy buena.",
+"zh": "动物那部。听说很好看。",
+"en": "The animal one. They say it's very good.",
+"w": [
+[
+"El de animales. Dicen que es muy bueno.",
+"película 是阴性：la… buena。"
+],
+[
+"La de animales. Dice que es muy buena.",
+"“大家说”是 dicen。"
+]
+]
+},
+{
+"es": "Empieza a las seis y dura dos horas.",
+"zh": "六点开始，两个小时。",
+"en": "It starts at six and lasts two hours."
+},
+{
+"es": "Entonces terminamos a las ocho. ¡Perfecto!",
+"zh": "那我们八点结束。正好！",
+"en": "Then we finish at eight. Perfect!",
+"w": [
+[
+"Entonces terminamos a la ocho. ¡Perfecto!",
+"八点：a las ocho。"
+],
+[
+"Entonces termina nosotros a las ocho. ¡Perfecto!",
+"“我们”是 terminamos。"
+]
+]
+},
+{
+"es": "¿Compramos palomitas?",
+"zh": "买爆米花吗？",
+"en": "Shall we buy popcorn?"
+},
+{
+"es": "Sí, y yo quiero también un refresco.",
+"zh": "买，我还想要一杯汽水。",
+"en": "Yes, and I want a soft drink too.",
+"w": [
+[
+"Sí, y yo quiero tampoco un refresco.",
+"“也”是 también。"
+],
+[
+"Sí, y yo quiero también una refresco.",
+"refresco 是阳性：un。"
+]
+]
+},
+{
+"es": "¡Chis! Ya empieza.",
+"zh": "嘘，开始了。",
+"en": "Shh, it's starting."
+},
+{
+"es": "No veo nada. ¿Cambiamos de sitio?",
+"zh": "我什么都看不到。换个位子好吗？",
+"en": "I can't see anything. Shall we change seats?",
+"w": [
+[
+"No veo algo. ¿Cambiamos de sitio?",
+"否定句用 nada。"
+],
+[
+"No veo nada. ¿Cambiamos en sitio?",
+"“换位子”是 cambiar de sitio。"
+]
+]
+}
+],
+"e": [
+[
+"¿Qué película quieres ver?",
+"你想看哪部电影？",
+"Which film do you want to see?"
+],
+[
+"Empieza a las seis.",
+"六点开始。",
+"It starts at six."
+],
+[
+"No veo nada.",
+"我什么都看不到。",
+"I can't see anything."
+],
+[
+"Dura dos horas.",
+"有两个小时。",
+"It lasts two hours."
+]
+],
+"q": [
+[
+"¿Cuál es la última película que has visto?",
+"你最近看的一部电影是什么？",
+"What's the last film you've seen?"
+],
+[
+"¿Qué te gusta comer en el cine?",
+"你在电影院喜欢吃什么？",
+"What do you like to eat at the cinema?"
+]
+],
+"note": "开始 empezar → empieza，结束 terminar → termina，持续 durar → dura。"
+},
+{
+"id": "piscinazab",
+"b": "piscina",
+"es": "En la piscina",
+"zh": "去游泳池",
+"ic": "1F3CA",
+"who": "Pablo",
+"goal": "说规则",
+"lv": "A2",
+"t": [
+{
+"es": "¡Hola! ¿Entramos en el agua?",
+"zh": "你好！我们下水吗？",
+"en": "Hi! Shall we get in the water?"
+},
+{
+"es": "Primero tenemos que ducharnos.",
+"zh": "我们得先冲澡。",
+"en": "First we have to shower.",
+"w": [
+[
+"Primero tenemos ducharnos.",
+"“必须”是 tener que。"
+],
+[
+"Primero tenemos que ducharse.",
+"“我们”自己冲澡：ducharnos。"
+]
+]
+},
+{
+"es": "Es verdad. ¿Has traído el gorro?",
+"zh": "对。你带泳帽了吗？",
+"en": "That's right. Have you brought your cap?"
+},
+{
+"es": "Sí, lo tengo en la bolsa.",
+"zh": "带了，在袋子里。",
+"en": "Yes, I've got it in my bag.",
+"w": [
+[
+"Sí, la tengo en la bolsa.",
+"gorro 是阳性：lo。"
+],
+[
+"Sí, tengo lo en la bolsa.",
+"代词放在动词前面。"
+]
+]
+},
+{
+"es": "¡Vamos a correr hasta el agua!",
+"zh": "我们跑到水边吧！",
+"en": "Let's run to the water!"
+},
+{
+"es": "No se puede correr. Está prohibido.",
+"zh": "不能跑。这是禁止的。",
+"en": "You can't run. It's not allowed.",
+"w": [
+[
+"No se puede corre. Está prohibido.",
+"puede 后面用原形：correr。"
+],
+[
+"No se puede correr. Está permitido.",
+"permitido 是“允许的”，意思反了。"
+]
+]
+},
+{
+"es": "Tienes razón. ¿Nadamos diez minutos?",
+"zh": "你说得对。我们游十分钟？",
+"en": "You're right. Shall we swim for ten minutes?"
+},
+{
+"es": "Vale. Yo nado más rápido que tú.",
+"zh": "好。我游得比你快。",
+"en": "OK. I swim faster than you.",
+"w": [
+[
+"Vale. Yo nado más rápido de tú.",
+"“比”用 que。"
+],
+[
+"Vale. Yo nado más rápido que ti.",
+"que 后面用 tú。"
+]
+]
+}
+],
+"e": [
+[
+"Está prohibido.",
+"禁止。",
+"It's not allowed."
+],
+[
+"No se puede correr.",
+"不能跑。",
+"You can't run."
+],
+[
+"Más rápido que tú.",
+"比你快。",
+"Faster than you."
+],
+[
+"Tenemos que…",
+"我们得……",
+"We have to…"
+]
+],
+"q": [
+[
+"¿Qué está prohibido en tu colegio?",
+"你们学校禁止什么？",
+"What's not allowed at your school?"
+],
+[
+"¿Qué haces mejor que tus amigos?",
+"你什么比朋友做得好？",
+"What do you do better than your friends?"
+]
+],
+"note": "比较：más… que（比……更），menos… que（不如……），tan… como（和……一样）。"
+},
+{
+"id": "museozab",
+"b": "museo",
+"es": "En el museo",
+"zh": "参观博物馆",
+"ic": "1F5BC",
+"who": "El guía",
+"goal": "问展品",
+"lv": "A2",
+"t": [
+{
+"es": "Este vestido es del siglo quince.",
+"zh": "这条裙子是十五世纪的。",
+"en": "This dress is from the fifteenth century."
+},
+{
+"es": "¡Qué antiguo! ¿Quién lo llevó?",
+"zh": "好古老！谁穿过它？",
+"en": "It's so old! Who wore it?",
+"w": [
+[
+"¡Qué antiguo! ¿Quién la llevó?",
+"vestido 是阳性：lo。"
+],
+[
+"¡Qué antiguo! ¿Quién lo lleva hace siglos?",
+"过去的事：llevó。"
+]
+]
+},
+{
+"es": "Una reina. Vivió en este palacio.",
+"zh": "一位王后。她住在这座宫殿里。",
+"en": "A queen. She lived in this palace."
+},
+{
+"es": "¿Y era joven?",
+"zh": "她年轻吗？",
+"en": "And was she young?",
+"w": [
+[
+"¿Y es joven?",
+"说以前的人：era。"
+],
+[
+"¿Y era jóvenes?",
+"一个人：joven。"
+]
+]
+},
+{
+"es": "Sí, se casó con quince años.",
+"zh": "对，她十五岁就结婚了。",
+"en": "Yes, she got married at fifteen."
+},
+{
+"es": "¡Solo tenía cuatro años más que yo!",
+"zh": "她只比我大四岁！",
+"en": "She was only four years older than me!",
+"w": [
+[
+"¡Solo era cuatro años más que yo!",
+"年龄用 tener：tenía。"
+],
+[
+"¡Solo tenía cuatro años más que mí!",
+"que 后面用 yo。"
+]
+]
+},
+{
+"es": "La siguiente sala es la de los caballeros.",
+"zh": "下一个厅是骑士厅。",
+"en": "The next room is the one with the knights."
+},
+{
+"es": "¡Me encantan las espadas! ¿Vamos?",
+"zh": "我最喜欢剑了！走吧？",
+"en": "I love swords! Shall we go?",
+"w": [
+[
+"¡Me encanta las espadas! ¿Vamos?",
+"espadas 是复数：encantan。"
+],
+[
+"¡Me encantan las espaldas! ¿Vamos?",
+"espaldas 是后背，剑是 espadas！"
+]
+]
+}
+],
+"e": [
+[
+"¿De qué siglo es?",
+"是哪个世纪的？",
+"What century is it from?"
+],
+[
+"Es muy antiguo.",
+"很古老。",
+"It's very old."
+],
+[
+"Vivió aquí.",
+"他（她）住在这里。",
+"He (she) lived here."
+],
+[
+"¿Vamos a la siguiente sala?",
+"去下一个厅吗？",
+"Shall we go to the next room?"
+]
+],
+"q": [
+[
+"¿Has ido a un museo este año? ¿Qué viste?",
+"你今年去过博物馆吗？看到了什么？",
+"Have you been to a museum this year? What did you see?"
+],
+[
+"¿Qué museo te gusta más: de arte, de ciencia o de animales?",
+"你最喜欢哪种博物馆：艺术、科学还是动物？",
+"Which museum do you like most: art, science or animals?"
+]
+],
+"note": "siglo 是“世纪”：el siglo quince 十五世纪。antiguo 是“古老的”，viejo 是“旧的、老的”。"
+},
+{
+"id": "atraccioneszab",
+"b": "atracciones",
+"es": "El parque de atracciones",
+"zh": "去游乐园玩",
+"ic": "1F3A2",
+"who": "Pablo",
+"goal": "选项目、比较",
+"lv": "A2",
+"t": [
+{
+"es": "¿A dónde vamos primero?",
+"zh": "我们先去哪儿？",
+"en": "Where shall we go first?"
+},
+{
+"es": "A los coches de choque. Son mis favoritos.",
+"zh": "去玩碰碰车。我最喜欢了。",
+"en": "To the dodgems. They're my favourite.",
+"w": [
+[
+"A los coches de chocolate. Son mis favoritos.",
+"碰碰车是 coches de choque！"
+],
+[
+"A los coches de choque. Son mi favoritos.",
+"复数：mis favoritos。"
+]
+]
+},
+{
+"es": "Hay mucha cola. ¿Esperamos?",
+"zh": "队很长。我们等吗？",
+"en": "There's a long queue. Shall we wait?"
+},
+{
+"es": "Sí, solo son quince minutos.",
+"zh": "等，只要十五分钟。",
+"en": "Yes, it's only fifteen minutes.",
+"w": [
+[
+"Sí, solo es quince minutos.",
+"十五分钟是复数：son。"
+],
+[
+"Sí, sola son quince minutos.",
+"“只”是 solo，不变。"
+]
+]
+},
+{
+"es": "¿Te gustó la noria?",
+"zh": "你喜欢摩天轮吗？",
+"en": "Did you like the big wheel?"
+},
+{
+"es": "Sí, pero la montaña rusa me gustó más.",
+"zh": "喜欢，不过我更喜欢过山车。",
+"en": "Yes, but I liked the roller coaster more.",
+"w": [
+[
+"Sí, pero la montaña rusa me gusté más.",
+"说过山车让我喜欢：gustó。"
+],
+[
+"Sí, pero la montaña rusa me gustó muy.",
+"“更”是 más。"
+]
+]
+},
+{
+"es": "Uf, qué cansancio. ¿Nos sentamos?",
+"zh": "唉，好累。坐一下？",
+"en": "Phew, I'm tired. Shall we sit down?"
+},
+{
+"es": "Vale. Voy a comprar agua para los dos.",
+"zh": "好。我去给我们俩买水。",
+"en": "OK. I'm going to buy water for both of us.",
+"w": [
+[
+"Vale. Voy comprar agua para los dos.",
+"“去做”是 voy a comprar。"
+],
+[
+"Vale. Voy a compré agua para los dos.",
+"voy a 后面用原形。"
+]
+]
+}
+],
+"e": [
+[
+"Hay mucha cola.",
+"队很长。",
+"There's a long queue."
+],
+[
+"Me gustó más.",
+"我更喜欢（那个）。",
+"I liked it more."
+],
+[
+"Estoy cansado. Estoy cansada.",
+"我累了。（男孩／女孩）",
+"I'm tired."
+],
+[
+"¿Esperamos?",
+"我们等吗？",
+"Shall we wait?"
+]
+],
+"q": [
+[
+"¿Qué te gusta más: la noria o la montaña rusa?",
+"你更喜欢摩天轮还是过山车？",
+"Which do you like more: the big wheel or the roller coaster?"
+],
+[
+"Cuenta un día divertido con tu familia.",
+"讲讲和家人一起的开心一天。",
+"Tell me about a fun day with your family."
+]
+],
+"note": "过去说喜欢：me gustó（一个），me gustaron（多个）。"
+},
+{
+"id": "acampadazab",
+"b": "acampada",
+"es": "De acampada",
+"zh": "去露营",
+"ic": "26FA",
+"who": "Pablo",
+"goal": "分配任务",
+"lv": "A2",
+"t": [
+{
+"es": "Ya hemos llegado. ¿Qué hacemos primero?",
+"zh": "我们到了。先做什么？",
+"en": "We're here. What shall we do first?"
+},
+{
+"es": "Tú pones la tienda y yo busco agua.",
+"zh": "你搭帐篷，我去找水。",
+"en": "You put up the tent and I'll look for water.",
+"w": [
+[
+"Tú pone la tienda y yo busco agua.",
+"“你”是 pones。"
+],
+[
+"Tú pones la tienda y yo busca agua.",
+"“我”是 busco。"
+]
+]
+},
+{
+"es": "¿Dónde has puesto la comida?",
+"zh": "你把吃的放哪儿了？",
+"en": "Where have you put the food?"
+},
+{
+"es": "La he dejado dentro del coche.",
+"zh": "我放在车里了。",
+"en": "I left it in the car.",
+"w": [
+[
+"Lo he dejado dentro del coche.",
+"comida 是阴性：la。"
+],
+[
+"La he dejar dentro del coche.",
+"he 后面用过去分词：dejado。"
+]
+]
+},
+{
+"es": "¿Has oído eso? ¡Hay un animal!",
+"zh": "你听到了吗？有动物！",
+"en": "Did you hear that? There's an animal!"
+},
+{
+"es": "No te preocupes, es solo una rana.",
+"zh": "别担心，只是一只青蛙。",
+"en": "Don't worry, it's only a frog.",
+"w": [
+[
+"No te preocupas, es solo una rana.",
+"“别担心”是 no te preocupes。"
+],
+[
+"No te preocupes, es solo un rana.",
+"rana 是阴性：una。"
+]
+]
+},
+{
+"es": "Mañana quiero ver salir el sol.",
+"zh": "明天我想看日出。",
+"en": "Tomorrow I want to see the sunrise."
+},
+{
+"es": "Entonces tenemos que levantarnos a las seis.",
+"zh": "那我们得六点起床。",
+"en": "Then we have to get up at six.",
+"w": [
+[
+"Entonces tenemos que levantarse a las seis.",
+"“我们”起床：levantarnos。"
+],
+[
+"Entonces tenemos levantarnos a las seis.",
+"少了 que。"
+]
+]
+}
+],
+"e": [
+[
+"Ya hemos llegado.",
+"我们到了。",
+"We're here."
+],
+[
+"No te preocupes.",
+"别担心。",
+"Don't worry."
+],
+[
+"Tenemos que levantarnos.",
+"我们得起床。",
+"We have to get up."
+],
+[
+"Dentro del coche.",
+"在车里。",
+"In the car."
+]
+],
+"q": [
+[
+"¿Has dormido alguna vez en una tienda?",
+"你在帐篷里睡过吗？",
+"Have you ever slept in a tent?"
+],
+[
+"¿A qué hora te levantas los sábados?",
+"星期六你几点起床？",
+"What time do you get up on Saturdays?"
+]
+],
+"note": "自己做的事带小代词：me levanto, te levantas, se levanta, nos levantamos。"
+},
+{
+"id": "patineszab",
+"b": "patines",
+"es": "Aprender a patinar",
+"zh": "学滑旱冰",
+"ic": "1F6FC",
+"who": "Pablo",
+"goal": "说受伤和鼓励",
+"lv": "A2",
+"t": [
+{
+"es": "¡Cuidado! ¿Te has caído?",
+"zh": "小心！你摔了？",
+"en": "Careful! Did you fall?"
+},
+{
+"es": "Sí, pero no me he hecho daño.",
+"zh": "摔了，但没受伤。",
+"en": "Yes, but I didn't hurt myself.",
+"w": [
+[
+"Sí, pero no he me hecho daño.",
+"me 放在 he 前面。"
+],
+[
+"Sí, pero no me he hacido daño.",
+"hacer 的分词是 hecho。"
+]
+]
+},
+{
+"es": "Llevas casco, ¡muy bien!",
+"zh": "你戴了头盔，很好！",
+"en": "You're wearing a helmet, well done!"
+},
+{
+"es": "Sí, mi madre siempre me lo dice.",
+"zh": "对，妈妈总是提醒我。",
+"en": "Yes, my mum always tells me to.",
+"w": [
+[
+"Sí, mi madre siempre lo me dice.",
+"顺序是 me lo。"
+],
+[
+"Sí, mi madre nunca me lo dice.",
+"nunca 是“从不”，意思反了。"
+]
+]
+},
+{
+"es": "¿Quieres descansar un poco?",
+"zh": "想休息一下吗？",
+"en": "Do you want to rest a bit?"
+},
+{
+"es": "No, quiero intentarlo otra vez.",
+"zh": "不，我想再试一次。",
+"en": "No, I want to try again.",
+"w": [
+[
+"No, quiero intento otra vez.",
+"quiero 后面用原形。"
+],
+[
+"No, quiero intentarlo otro vez.",
+"vez 是阴性：otra。"
+]
+]
+},
+{
+"es": "¡Muy bien! ¡Ya lo haces mejor!",
+"zh": "很好！你已经做得更好了！",
+"en": "Very good! You're already doing better!"
+},
+{
+"es": "Es que hoy tengo un buen profesor.",
+"zh": "因为今天我有个好老师。",
+"en": "It's because I have a good teacher today.",
+"w": [
+[
+"Es que hoy tengo un bueno profesor.",
+"阳性名词前用 buen。"
+],
+[
+"Es que hoy soy un buen profesor.",
+"“我有”是 tengo。"
+]
+]
+}
+],
+"e": [
+[
+"Me he caído.",
+"我摔倒了。",
+"I fell over."
+],
+[
+"No me he hecho daño.",
+"我没受伤。",
+"I didn't hurt myself."
+],
+[
+"Quiero intentarlo otra vez.",
+"我想再试一次。",
+"I want to try again."
+],
+[
+"Lo haces muy bien.",
+"你做得很好。",
+"You're doing very well."
+]
+],
+"q": [
+[
+"¿Te has caído alguna vez de la bici?",
+"你从自行车上摔下来过吗？",
+"Have you ever fallen off your bike?"
+],
+[
+"¿Quién te enseñó a nadar o a montar en bici?",
+"谁教你游泳或骑车的？",
+"Who taught you to swim or ride a bike?"
+]
+],
+"note": "滑旱冰、骑车一定要戴头盔（casco）。hacerse daño 是“弄伤自己”。"
+},
+{
+"id": "fotoszab",
+"b": "fotos",
+"es": "Las fotos del viaje",
+"zh": "看旅行照片",
+"ic": "1F4F7",
+"who": "Pablo",
+"goal": "描述照片",
+"lv": "A2",
+"t": [
+{
+"es": "¿Me enseñas las fotos del viaje?",
+"zh": "给我看看旅行的照片好吗？",
+"en": "Will you show me the photos of the trip?"
+},
+{
+"es": "Claro. En esta estamos en la montaña.",
+"zh": "当然。这张我们在山上。",
+"en": "Of course. In this one we're in the mountains.",
+"w": [
+[
+"Claro. En este estamos en la montaña.",
+"foto 是阴性：esta。"
+],
+[
+"Claro. En esta somos en la montaña.",
+"在哪里用 estamos。"
+]
+]
+},
+{
+"es": "¿Quién es la chica del sombrero?",
+"zh": "戴帽子的女孩是谁？",
+"en": "Who's the girl with the hat?"
+},
+{
+"es": "Es mi prima. Es mayor que yo.",
+"zh": "是我表姐。她比我大。",
+"en": "She's my cousin. She's older than me.",
+"w": [
+[
+"Es mi prima. Es más mayor de yo.",
+"“比我大”：mayor que yo。"
+],
+[
+"Es mi primo. Es mayor que yo.",
+"女孩：prima。"
+]
+]
+},
+{
+"es": "¡Tú tienes los ojos cerrados!",
+"zh": "你的眼睛是闭着的！",
+"en": "Your eyes are closed!"
+},
+{
+"es": "Es que había mucho sol.",
+"zh": "因为太阳太大了。",
+"en": "It's because it was very sunny.",
+"w": [
+[
+"Es que había mucha sol.",
+"sol 是阳性：mucho。"
+],
+[
+"Es que hay mucho sol.",
+"当时的情况：había。"
+]
+]
+},
+{
+"es": "Esta es la mejor foto.",
+"zh": "这张最好。",
+"en": "This is the best photo."
+},
+{
+"es": "Sí, todos estamos riendo.",
+"zh": "对，大家都在笑。",
+"en": "Yes, we're all laughing.",
+"w": [
+[
+"Sí, todos estamos reír.",
+"estamos + -ndo：riendo。"
+],
+[
+"Sí, todos estamos río.",
+"río 是河，“在笑”是 riendo。"
+]
+]
+}
+],
+"e": [
+[
+"Es mayor que yo.",
+"他（她）比我大。",
+"He (she) is older than me."
+],
+[
+"La chica del sombrero.",
+"戴帽子的女孩。",
+"The girl with the hat."
+],
+[
+"En esta foto…",
+"在这张照片里……",
+"In this photo…"
+],
+[
+"Tienes los ojos cerrados.",
+"你的眼睛闭着。",
+"Your eyes are closed."
+]
+],
+"q": [
+[
+"Describe a una persona de tu familia.",
+"描述一位家人。",
+"Describe someone in your family."
+],
+[
+"¿Eres mayor o menor que tus primos?",
+"你比表（堂）兄弟姐妹大还是小？",
+"Are you older or younger than your cousins?"
+]
+],
+"note": "mayor 年纪大，menor 年纪小：Mi hermana es menor que yo。"
+},
+{
+"id": "escapezab",
+"b": "escape",
+"es": "La sala de escape",
+"zh": "玩密室逃脱",
+"ic": "1F50D",
+"who": "Pablo",
+"goal": "找线索",
+"lv": "A2",
+"t": [
+{
+"es": "Aquí hay una caja cerrada.",
+"zh": "这里有个锁着的箱子。",
+"en": "There's a locked box here."
+},
+{
+"es": "Necesitamos una llave. ¿Has mirado en la mesa?",
+"zh": "我们需要钥匙。你看过桌子上吗？",
+"en": "We need a key. Have you looked on the table?",
+"w": [
+[
+"Necesitamos una llave. ¿Has mirar en la mesa?",
+"has 后面用分词：mirado。"
+],
+[
+"Necesitamos una lluvia. ¿Has mirado en la mesa?",
+"lluvia 是雨，钥匙是 llave。"
+]
+]
+},
+{
+"es": "Sí, y no hay nada.",
+"zh": "看过了，什么都没有。",
+"en": "Yes, and there's nothing."
+},
+{
+"es": "Mira debajo de la alfombra.",
+"zh": "看看地毯下面。",
+"en": "Look under the carpet.",
+"w": [
+[
+"Mira debajo la alfombra.",
+"“在……下面”是 debajo de。"
+],
+[
+"Miras debajo de la alfombra.",
+"叫人做事：mira。"
+]
+]
+},
+{
+"es": "¡He encontrado un papel!",
+"zh": "我找到一张纸！",
+"en": "I've found a piece of paper!"
+},
+{
+"es": "Dice: «Busca donde hace frío». ¡La nevera!",
+"zh": "上面写着：“去冷的地方找。”冰箱！",
+"en": "It says: “Look where it's cold.” The fridge!",
+"w": [
+[
+"Dice: «Busca donde hace frío». ¡La nieve!",
+"nieve 是雪，冰箱是 nevera。"
+],
+[
+"Digo: «Busca donde hace frío». ¡La nevera!",
+"纸上写着：dice。"
+]
+]
+},
+{
+"es": "¡Sí! ¡Aquí está la llave!",
+"zh": "对！钥匙在这儿！",
+"en": "Yes! Here's the key!"
+},
+{
+"es": "Ábrela rápido, faltan dos minutos.",
+"zh": "快打开，还剩两分钟。",
+"en": "Open it quickly, there are two minutes left.",
+"w": [
+[
+"Ábrelo rápido, faltan dos minutos.",
+"caja 是阴性：ábrela。"
+],
+[
+"Ábrela rápido, falta dos minutos.",
+"两分钟：faltan。"
+]
+]
+}
+],
+"e": [
+[
+"¿Has mirado aquí?",
+"你看过这里吗？",
+"Have you looked here?"
+],
+[
+"Debajo de la alfombra.",
+"在地毯下面。",
+"Under the carpet."
+],
+[
+"¡He encontrado algo!",
+"我找到东西了！",
+"I've found something!"
+],
+[
+"Faltan dos minutos.",
+"还剩两分钟。",
+"There are two minutes left."
+]
+],
+"q": [
+[
+"¿Qué has perdido y luego has encontrado?",
+"你丢过什么又找到了？",
+"What have you lost and then found?"
+],
+[
+"Esconde una cosa y di dónde está con pistas.",
+"藏一样东西，用线索说出它在哪里。",
+"Hide something and say where it is using clues."
+]
+],
+"note": "位置：encima de 在上面，debajo de 在下面，detrás de 在后面，delante de 在前面。"
+},
+{
+"id": "retirozab",
+"b": "retiro",
+"es": "Una tarde en el Retiro",
+"zh": "公园里玩什么",
+"ic": "1F6F6",
+"who": "Pablo",
+"goal": "选活动",
+"lv": "A2",
+"t": [
+{
+"es": "Hace muy buen tiempo. ¿Qué hacemos?",
+"zh": "天气真好。我们做什么？",
+"en": "The weather's lovely. What shall we do?"
+},
+{
+"es": "Podemos dar de comer a los patos.",
+"zh": "我们可以喂鸭子。",
+"en": "We can feed the ducks.",
+"w": [
+[
+"Podemos comer a los patos.",
+"这是“我们可以吃鸭子”！"
+],
+[
+"Podemos dar de comer a los platos.",
+"platos 是盘子，鸭子是 patos。"
+]
+]
+},
+{
+"es": "No, está prohibido. ¿Alquilamos bicis?",
+"zh": "不行，那是禁止的。我们租自行车？",
+"en": "No, it's not allowed. Shall we hire bikes?"
+},
+{
+"es": "¿Cuánto cuesta una hora?",
+"zh": "一个小时多少钱？",
+"en": "How much is an hour?",
+"w": [
+[
+"¿Cuánto cuestan una hora?",
+"一小时：cuesta。"
+],
+[
+"¿Cuánta cuesta una hora?",
+"问价钱用 cuánto。"
+]
+]
+},
+{
+"es": "Cinco euros. Tengo diez.",
+"zh": "五欧元。我有十欧元。",
+"en": "Five euros. I have ten."
+},
+{
+"es": "¡Qué bien! Yo te invito al helado.",
+"zh": "太好了！那我请你吃冰淇淋。",
+"en": "Great! Then I'll buy you an ice cream.",
+"w": [
+[
+"¡Qué bien! Yo me invito al helado.",
+"请“你”：te invito。"
+],
+[
+"¡Qué bien! Yo te invito el helado.",
+"invitar a：al helado。"
+]
+]
+},
+{
+"es": "¡Trato hecho! ¿Vamos por allí?",
+"zh": "成交！我们走那边？",
+"en": "Deal! Shall we go that way?"
+},
+{
+"es": "Sí, por el camino del lago.",
+"zh": "好，走湖边那条路。",
+"en": "Yes, along the path by the lake.",
+"w": [
+[
+"Sí, por el camino de el lago.",
+"de + el = del。"
+],
+[
+"Sí, por la camino del lago.",
+"camino 是阳性：el。"
+]
+]
+}
+],
+"e": [
+[
+"Hace buen tiempo.",
+"天气很好。",
+"The weather's nice."
+],
+[
+"Podemos…",
+"我们可以……",
+"We can…"
+],
+[
+"Te invito.",
+"我请你。",
+"It's on me."
+],
+[
+"¿Vamos por allí?",
+"我们走那边？",
+"Shall we go that way?"
+]
+],
+"q": [
+[
+"¿Qué se puede hacer en tu parque?",
+"在你们那儿的公园可以做什么？",
+"What can you do in your park?"
+],
+[
+"¿Qué haces cuando hace buen tiempo?",
+"天气好的时候你做什么？",
+"What do you do when the weather's nice?"
+]
+],
+"note": "天气：hace buen tiempo 天气好，hace mal tiempo 天气不好，hace viento 刮风。"
+},
+{
+"id": "menuzab",
+"b": "menu",
+"es": "El menú del día",
+"zh": "餐厅点餐",
+"ic": "1F958",
+"who": "El camarero",
+"goal": "问菜、说喜好",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué van a tomar de primero?",
+"zh": "第一道菜要什么？",
+"en": "What will you have to start?"
+},
+{
+"es": "Para mí, sopa de pollo.",
+"zh": "我要鸡汤。",
+"en": "For me, chicken soup.",
+"w": [
+[
+"Para yo, sopa de pollo.",
+"para 后面用 mí。"
+],
+[
+"Para mí, sopa en pollo.",
+"鸡汤是 sopa de pollo。"
+]
+]
+},
+{
+"es": "¿Y de segundo?",
+"zh": "第二道呢？",
+"en": "And for the main course?"
+},
+{
+"es": "¿El pescado lleva salsa?",
+"zh": "鱼里有酱汁吗？",
+"en": "Does the fish come with sauce?",
+"w": [
+[
+"¿El pescado lleva saltar?",
+"saltar 是跳，酱汁是 salsa。"
+],
+[
+"¿El pescado llevo salsa?",
+"鱼“它有”：lleva。"
+]
+]
+},
+{
+"es": "Sí, salsa de tomate.",
+"zh": "有，番茄酱汁。",
+"en": "Yes, tomato sauce."
+},
+{
+"es": "Muy bien. Me gusta más que la carne.",
+"zh": "很好。我喜欢它胜过肉。",
+"en": "Very good. I like it more than meat.",
+"w": [
+[
+"Muy bien. Me gusta más de la carne.",
+"“比”用 que。"
+],
+[
+"Muy bien. Me gusta más que la cárcel.",
+"cárcel 是监狱，肉是 carne！"
+]
+]
+},
+{
+"es": "¿Algo más?",
+"zh": "还要别的吗？",
+"en": "Anything else?"
+},
+{
+"es": "¿Puede traer un poco más de pan?",
+"zh": "能再拿点面包吗？",
+"en": "Could you bring a bit more bread?",
+"w": [
+[
+"¿Puede trae un poco más de pan?",
+"puede 后面用原形：traer。"
+],
+[
+"¿Puedo traer un poco más de pan?",
+"请服务员拿：puede。"
+]
+]
+}
+],
+"e": [
+[
+"Para mí, sopa.",
+"我要汤。",
+"For me, soup."
+],
+[
+"¿Qué lleva?",
+"里面有什么？",
+"What's in it?"
+],
+[
+"Un poco más de pan.",
+"再来一点面包。",
+"A bit more bread."
+],
+[
+"¿Puede traer…?",
+"能拿……来吗？",
+"Could you bring…?"
+]
+],
+"q": [
+[
+"¿Qué comiste ayer?",
+"你昨天吃了什么？",
+"What did you eat yesterday?"
+],
+[
+"¿Qué te gusta más: la carne o el pescado?",
+"你更喜欢肉还是鱼？",
+"Which do you like more: meat or fish?"
+]
+],
+"note": "para mí 是“给我、我要”。对服务员客气一点：¿Puede…?"
+},
+{
+"id": "churroszab",
+"b": "churros",
+"es": "Chocolate con churros",
+"zh": "替大家点单",
+"ic": "2615",
+"who": "El camarero",
+"goal": "给几个人点单",
+"lv": "A2",
+"t": [
+{
+"es": "Buenos días. ¿Qué os pongo?",
+"zh": "早上好。你们要点什么？",
+"en": "Good morning. What can I get you?"
+},
+{
+"es": "Tres chocolates y una docena de churros.",
+"zh": "三杯热巧克力和一打油条。",
+"en": "Three hot chocolates and a dozen churros.",
+"w": [
+[
+"Tres chocolates y una doce de churros.",
+"“一打”是 docena。"
+],
+[
+"Tres chocolate y una docena de churros.",
+"三杯：chocolates。"
+]
+]
+},
+{
+"es": "¿Los chocolates, grandes o pequeños?",
+"zh": "巧克力要大杯还是小杯？",
+"en": "Large or small hot chocolates?"
+},
+{
+"es": "Dos grandes y uno pequeño.",
+"zh": "两大一小。",
+"en": "Two large and one small.",
+"w": [
+[
+"Dos grande y uno pequeño.",
+"两杯：grandes。"
+],
+[
+"Dos grandes y uno pequeños.",
+"一杯：pequeño。"
+]
+]
+},
+{
+"es": "Enseguida. ¿Os sentáis dentro?",
+"zh": "马上来。你们坐里面吗？",
+"en": "Right away. Are you sitting inside?"
+},
+{
+"es": "No, fuera. Hoy hace sol.",
+"zh": "不，外面。今天有太阳。",
+"en": "No, outside. It's sunny today.",
+"w": [
+[
+"No, dentro. Hoy hace sol.",
+"dentro 是里面，外面是 fuera。"
+],
+[
+"No, fuera. Hoy está sol.",
+"天气用 hace。"
+]
+]
+},
+{
+"es": "Son doce euros.",
+"zh": "十二欧元。",
+"en": "That's twelve euros."
+},
+{
+"es": "Aquí tiene veinte. ¿Me da el cambio?",
+"zh": "给您二十。请找我零钱？",
+"en": "Here's twenty. Can I have the change?",
+"w": [
+[
+"Aquí tiene veinte. ¿Me das el cambio usted?",
+"对 usted：da。"
+],
+[
+"Aquí tiene veinte. ¿Te da el cambio?",
+"给“我”：me da。"
+]
+]
+}
+],
+"e": [
+[
+"Una docena de churros.",
+"一打油条。",
+"A dozen churros."
+],
+[
+"Dos grandes y uno pequeño.",
+"两大一小。",
+"Two large and one small."
+],
+[
+"Dentro. Fuera.",
+"里面。外面。",
+"Inside. Outside."
+],
+[
+"El cambio.",
+"零钱。",
+"The change."
+]
+],
+"q": [
+[
+"¿Dónde te gusta desayunar los domingos?",
+"星期天你喜欢在哪儿吃早餐？",
+"Where do you like to have breakfast on Sundays?"
+],
+[
+"Pide el desayuno para toda tu familia.",
+"给全家点一份早餐。",
+"Order breakfast for your whole family."
+]
+],
+"note": "os 是“给你们”：¿Qué os pongo? 是店员问好几个人要什么。"
+},
+{
+"id": "restaurantezab",
+"b": "restaurante",
+"es": "En el restaurante",
+"zh": "汤是凉的",
+"ic": "1F37D",
+"who": "El camarero",
+"goal": "说哪里不对",
+"lv": "A2",
+"t": [
+{
+"es": "¿Todo bien?",
+"zh": "一切都好吗？",
+"en": "Is everything all right?"
+},
+{
+"es": "Perdone, la sopa está fría.",
+"zh": "不好意思，汤是凉的。",
+"en": "Excuse me, the soup is cold.",
+"w": [
+[
+"Perdone, la sopa es fría.",
+"现在的状态用 está。"
+],
+[
+"Perdone, la sopa está frío.",
+"sopa 是阴性：fría。"
+]
+]
+},
+{
+"es": "Lo siento. La caliento ahora mismo.",
+"zh": "对不起，我马上热一下。",
+"en": "I'm sorry. I'll heat it up right now."
+},
+{
+"es": "Gracias. También necesito una cuchara.",
+"zh": "谢谢。我还需要一把勺子。",
+"en": "Thank you. I also need a spoon.",
+"w": [
+[
+"Gracias. También necesito una cucaracha.",
+"cucaracha 是蟑螂！勺子是 cuchara。"
+],
+[
+"Gracias. También necesito un cuchara.",
+"cuchara 是阴性：una。"
+]
+]
+},
+{
+"es": "Aquí tienes. ¿Quieres postre?",
+"zh": "给你。要甜点吗？",
+"en": "Here you are. Would you like dessert?"
+},
+{
+"es": "¿Qué hay de postre?",
+"zh": "甜点有什么？",
+"en": "What is there for dessert?",
+"w": [
+[
+"¿Qué está de postre?",
+"问“有什么”用 hay。"
+],
+[
+"¿Qué hay de poste?",
+"poste 是柱子，甜点是 postre。"
+]
+]
+},
+{
+"es": "Fruta, flan o tarta de queso.",
+"zh": "水果、布丁或奶酪蛋糕。",
+"en": "Fruit, crème caramel or cheesecake."
+},
+{
+"es": "La tarta de queso, por favor. Es la más rica.",
+"zh": "奶酪蛋糕，谢谢。它最好吃。",
+"en": "The cheesecake, please. It's the tastiest.",
+"w": [
+[
+"La tarta de queso, por favor. Es la muy rica.",
+"“最”是 la más。"
+],
+[
+"La tarta de queso, por favor. Es el más rico.",
+"tarta 是阴性：la más rica。"
+]
+]
+}
+],
+"e": [
+[
+"La sopa está fría.",
+"汤是凉的。",
+"The soup is cold."
+],
+[
+"Necesito una cuchara.",
+"我需要一把勺子。",
+"I need a spoon."
+],
+[
+"¿Qué hay de postre?",
+"甜点有什么？",
+"What is there for dessert?"
+],
+[
+"Es la más rica.",
+"这个最好吃。",
+"It's the tastiest."
+]
+],
+"q": [
+[
+"¿Cuál es el mejor restaurante de tu ciudad?",
+"你们城市最好的餐厅是哪家？",
+"What's the best restaurant in your city?"
+],
+[
+"¿Qué postre te gusta más?",
+"你最喜欢什么甜点？",
+"Which dessert do you like most?"
+]
+],
+"note": "餐具：cuchara 勺子，tenedor 叉子，cuchillo 刀，vaso 杯子，plato 盘子。"
+},
+{
+"id": "pizzazab",
+"b": "pizza",
+"es": "Pedir una pizza",
+"zh": "打电话点披萨",
+"ic": "1F355",
+"who": "El empleado",
+"goal": "点外卖",
+"lv": "A2",
+"t": [
+{
+"es": "Hola, ¿qué pizza quieres?",
+"zh": "你好，要哪种披萨？",
+"en": "Hello, which pizza do you want?"
+},
+{
+"es": "Una grande con jamón y piña.",
+"zh": "一个大的，火腿菠萝的。",
+"en": "A large one with ham and pineapple.",
+"w": [
+[
+"Una grande con jamón y pena.",
+"pena 是遗憾，菠萝是 piña。"
+],
+[
+"Un grande con jamón y piña.",
+"pizza 是阴性：una。"
+]
+]
+},
+{
+"es": "¿Dónde vives?",
+"zh": "你住在哪儿？",
+"en": "Where do you live?"
+},
+{
+"es": "En la calle Mayor, número doce.",
+"zh": "市长街十二号。",
+"en": "At number twelve, Mayor Street.",
+"w": [
+[
+"En el calle Mayor, número doce.",
+"calle 是阴性：la。"
+],
+[
+"A la calle Mayor, número doce.",
+"“住在”用 en。"
+]
+]
+},
+{
+"es": "¿Qué piso?",
+"zh": "几楼？",
+"en": "What floor?"
+},
+{
+"es": "El segundo. Hay ascensor.",
+"zh": "二楼。有电梯。",
+"en": "The second. There's a lift.",
+"w": [
+[
+"El dos. Hay ascensor.",
+"楼层用 segundo。"
+],
+[
+"El segundo. Está ascensor.",
+"“有”用 hay。"
+]
+]
+},
+{
+"es": "Llegamos en treinta minutos.",
+"zh": "我们三十分钟到。",
+"en": "We'll be there in thirty minutes."
+},
+{
+"es": "Muy bien. Voy a poner la mesa.",
+"zh": "很好。我去摆餐具。",
+"en": "Very good. I'm going to lay the table.",
+"w": [
+[
+"Muy bien. Voy a ponerme la mesa.",
+"ponerse 是“穿上”！"
+],
+[
+"Muy bien. Voy a pongo la mesa.",
+"voy a 后面用原形。"
+]
+]
+}
+],
+"e": [
+[
+"Una pizza grande.",
+"一个大披萨。",
+"A large pizza."
+],
+[
+"El segundo piso.",
+"二楼。",
+"The second floor."
+],
+[
+"Hay ascensor.",
+"有电梯。",
+"There's a lift."
+],
+[
+"Voy a poner la mesa.",
+"我去摆餐具。",
+"I'm going to lay the table."
+]
+],
+"q": [
+[
+"¿En qué piso vives?",
+"你住几楼？",
+"What floor do you live on?"
+],
+[
+"¿Qué pides cuando no cocináis en casa?",
+"家里不做饭时你点什么？",
+"What do you order when you don't cook at home?"
+]
+],
+"note": "西班牙的“一楼”叫 planta baja，primero 是我们说的二楼。所以 segundo 要多爬一层！"
+},
+{
+"id": "frutazab",
+"b": "fruta",
+"es": "En la frutería",
+"zh": "在水果店",
+"ic": "1F34E",
+"who": "El frutero",
+"goal": "说数量和价钱",
+"lv": "A2",
+"t": [
+{
+"es": "Buenos días. ¿Qué te pongo?",
+"zh": "早上好。要点什么？",
+"en": "Good morning. What can I get you?"
+},
+{
+"es": "Un kilo de naranjas y medio de uvas.",
+"zh": "一公斤橙子，半公斤葡萄。",
+"en": "A kilo of oranges and half a kilo of grapes.",
+"w": [
+[
+"Un kilo de naranjas y media de uvas.",
+"kilo 是阳性：medio。"
+],
+[
+"Un kilo naranjas y medio de uvas.",
+"数量后面要加 de。"
+]
+]
+},
+{
+"es": "¿Estas naranjas?",
+"zh": "这些橙子？",
+"en": "These oranges?"
+},
+{
+"es": "No, aquellas. Son más grandes.",
+"zh": "不，那些。那些更大。",
+"en": "No, those. They're bigger.",
+"w": [
+[
+"No, aquellos. Son más grandes.",
+"naranjas 是阴性：aquellas。"
+],
+[
+"No, aquellas. Es más grande.",
+"复数：son más grandes。"
+]
+]
+},
+{
+"es": "¿Quieres probar una cereza?",
+"zh": "想尝颗樱桃吗？",
+"en": "Do you want to try a cherry?"
+},
+{
+"es": "¡Sí! Está muy dulce. Póngame también.",
+"zh": "想！很甜。也给我来点。",
+"en": "Yes! It's very sweet. I'll have some too.",
+"w": [
+[
+"¡Sí! Es muy dulce ahora. Póngame también.",
+"尝到的味道用 está。"
+],
+[
+"¡Sí! Está muy dulce. Póngase también.",
+"póngase 是“您穿上”。"
+]
+]
+},
+{
+"es": "En total, seis euros.",
+"zh": "一共六欧元。",
+"en": "Six euros in total."
+},
+{
+"es": "Mi madre me ha dado diez.",
+"zh": "妈妈给了我十欧元。",
+"en": "My mum gave me ten.",
+"w": [
+[
+"Mi madre me ha dar diez.",
+"ha 后面用分词：dado。"
+],
+[
+"Mi madre te ha dado diez.",
+"给“我”：me。"
+]
+]
+}
+],
+"e": [
+[
+"Un kilo de naranjas.",
+"一公斤橙子。",
+"A kilo of oranges."
+],
+[
+"Medio kilo.",
+"半公斤。",
+"Half a kilo."
+],
+[
+"Está muy dulce.",
+"很甜。",
+"It's very sweet."
+],
+[
+"¿Cuánto es en total?",
+"一共多少钱？",
+"How much is it in total?"
+]
+],
+"q": [
+[
+"¿Qué fruta compráis en tu casa?",
+"你们家买什么水果？",
+"What fruit do you buy at home?"
+],
+[
+"¿Qué fruta es más dulce: la uva o el limón?",
+"葡萄和柠檬哪个更甜？",
+"Which fruit is sweeter: grapes or lemons?"
+]
+],
+"note": "这个 este，那个 ese，远处那个 aquel。复数阴性：estas, esas, aquellas。"
+},
+{
+"id": "tortillazab",
+"b": "tortilla",
+"es": "Hacer una tortilla",
+"zh": "学做土豆蛋饼",
+"ic": "1F95A",
+"who": "El abuelo",
+"goal": "跟着做菜",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has lavado las patatas?",
+"zh": "土豆洗了吗？",
+"en": "Have you washed the potatoes?"
+},
+{
+"es": "Sí, ya están limpias.",
+"zh": "洗了，已经干净了。",
+"en": "Yes, they're clean now.",
+"w": [
+[
+"Sí, ya están limpios.",
+"patatas 是阴性：limpias。"
+],
+[
+"Sí, ya son limpias.",
+"结果状态用 están。"
+]
+]
+},
+{
+"es": "Ahora hay que cortarlas.",
+"zh": "现在要把它们切开。",
+"en": "Now you have to cut them."
+},
+{
+"es": "¿Me ayudas? El cuchillo es muy grande.",
+"zh": "你能帮我吗？刀太大了。",
+"en": "Can you help me? The knife is very big.",
+"w": [
+[
+"¿Me ayudas? El cuchara es muy grande.",
+"cuchara 是勺子，刀是 cuchillo。"
+],
+[
+"¿Te ayudas? El cuchillo es muy grande.",
+"帮“我”：me。"
+]
+]
+},
+{
+"es": "Claro. Tú mezcla los huevos.",
+"zh": "当然。你来搅鸡蛋。",
+"en": "Of course. You mix the eggs."
+},
+{
+"es": "¿Cuánta sal pongo?",
+"zh": "放多少盐？",
+"en": "How much salt do I put in?",
+"w": [
+[
+"¿Cuánto sal pongo?",
+"sal 是阴性：cuánta。"
+],
+[
+"¿Cuántas sal pongo?",
+"盐不可数：cuánta。"
+]
+]
+},
+{
+"es": "Un poco. ¡Ya huele bien!",
+"zh": "一点点。已经很香了！",
+"en": "A little. It smells good already!"
+},
+{
+"es": "¡Es la primera tortilla que hago!",
+"zh": "这是我做的第一个蛋饼！",
+"en": "It's the first omelette I've made!",
+"w": [
+[
+"¡Es el primer tortilla que hago!",
+"tortilla 是阴性：la primera。"
+],
+[
+"¡Es la primera tortilla que hace!",
+"“我做”是 hago。"
+]
+]
+}
+],
+"e": [
+[
+"Hay que cortarlas.",
+"要把它们切开。",
+"You have to cut them."
+],
+[
+"¿Cuánta sal pongo?",
+"放多少盐？",
+"How much salt do I put in?"
+],
+[
+"Un poco de sal.",
+"一点盐。",
+"A little salt."
+],
+[
+"¡Huele bien!",
+"好香！",
+"It smells good!"
+]
+],
+"q": [
+[
+"¿Qué sabes cocinar?",
+"你会做什么菜？",
+"What can you cook?"
+],
+[
+"¿Ayudas en la cocina? ¿Qué haces?",
+"你在厨房帮忙吗？做什么？",
+"Do you help in the kitchen? What do you do?"
+]
+],
+"note": "hay que + 动词原形：大家都“得做”的事。用刀和热油一定要有大人在旁边。"
+},
+{
+"id": "bocadillozab",
+"b": "bocadillo",
+"es": "La merienda",
+"zh": "放学买点心",
+"ic": "1F96A",
+"who": "El dependiente",
+"goal": "选馅料",
+"lv": "A2",
+"t": [
+{
+"es": "¿De qué quieres el bocadillo?",
+"zh": "你想要什么三明治？",
+"en": "What would you like in your sandwich?"
+},
+{
+"es": "De queso, tomate y lechuga.",
+"zh": "奶酪、番茄和生菜。",
+"en": "Cheese, tomato and lettuce.",
+"w": [
+[
+"Con de queso, tomate y lechuga.",
+"说馅料只用 de。"
+],
+[
+"De quiso, tomate y lechuga.",
+"quiso 是“他想要”，奶酪是 queso。"
+]
+]
+},
+{
+"es": "¿El pan, caliente o frío?",
+"zh": "面包要热的还是凉的？",
+"en": "Hot or cold bread?"
+},
+{
+"es": "Caliente, si es posible.",
+"zh": "热的，可以的话。",
+"en": "Hot, if possible.",
+"w": [
+[
+"Calienta, si es posible.",
+"形容词是 caliente。"
+],
+[
+"Caliente, si está posible.",
+"固定说 si es posible。"
+]
+]
+},
+{
+"es": "¿Has merendado ya?",
+"zh": "你已经吃过点心了吗？",
+"en": "Have you had your snack yet?"
+},
+{
+"es": "No, todavía no. Tengo un hambre…",
+"zh": "没有，还没呢。我饿坏了……",
+"en": "No, not yet. I'm so hungry…",
+"w": [
+[
+"No, ya no. Tengo un hambre…",
+"“还没”是 todavía no。"
+],
+[
+"No, todavía sí. Tengo un hambre…",
+"“还没”是 todavía no。"
+]
+]
+},
+{
+"es": "¿Lo quieres entero o cortado?",
+"zh": "要整个还是切开？",
+"en": "Do you want it whole or cut?"
+},
+{
+"es": "Cortado en dos, por favor.",
+"zh": "切成两块，谢谢。",
+"en": "Cut in two, please.",
+"w": [
+[
+"Cortada en dos, por favor.",
+"bocadillo 是阳性：cortado。"
+],
+[
+"Contado en dos, por favor.",
+"contado 是“讲过的、数过的”。"
+]
+]
+}
+],
+"e": [
+[
+"Todavía no.",
+"还没有。",
+"Not yet."
+],
+[
+"Ya.",
+"已经。",
+"Already."
+],
+[
+"Cortado en dos.",
+"切成两块。",
+"Cut in two."
+],
+[
+"Si es posible.",
+"可以的话。",
+"If possible."
+]
+],
+"q": [
+[
+"¿A qué hora meriendas? ¿Qué comes?",
+"你几点吃点心？吃什么？",
+"What time do you have your snack? What do you eat?"
+],
+[
+"Explica cómo haces tu bocadillo favorito.",
+"讲讲你怎么做最喜欢的三明治。",
+"Explain how you make your favourite sandwich."
+]
+],
+"note": "ya 是“已经”，todavía no 是“还没”。¿Has comido ya? — No, todavía no."
+},
+{
+"id": "vueltazab",
+"b": "vuelta",
+"es": "De vuelta al cole",
+"zh": "第一天认识同学",
+"ic": "1F3EB",
+"who": "Pablo",
+"goal": "第一天认识同学",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. Eres de la clase nueva, ¿verdad?",
+"zh": "你好。你是新来的，对吧？",
+"en": "Hello. You're new in the class, right?"
+},
+{
+"es": "Sí, he llegado esta semana.",
+"zh": "对，我这个星期刚来。",
+"en": "Yes, I arrived this week.",
+"w": [
+[
+"Sí, he llegar esta semana.",
+"he 后面用分词：llegado。"
+],
+[
+"Sí, he llevado esta semana.",
+"llevado 是“带过”，“到了”是 llegado。"
+]
+]
+},
+{
+"es": "¿Y cómo hablas español tan bien?",
+"zh": "你西班牙语怎么说得这么好？",
+"en": "And how come you speak Spanish so well?"
+},
+{
+"es": "Porque viví en Madrid hace años.",
+"zh": "因为我几年前住在马德里。",
+"en": "Because I lived in Madrid years ago.",
+"w": [
+[
+"Porque vivo en Madrid hace años.",
+"过去的事：viví。"
+],
+[
+"Porque vivió en Madrid hace años.",
+"“我住过”是 viví。"
+]
+]
+},
+{
+"es": "¡Qué guay! ¿Dónde te sientas?",
+"zh": "真酷！你坐哪儿？",
+"en": "Cool! Where do you sit?"
+},
+{
+"es": "Al lado de la ventana.",
+"zh": "窗户旁边。",
+"en": "Next to the window.",
+"w": [
+[
+"Al lado la ventana.",
+"“在……旁边”是 al lado de。"
+],
+[
+"A lado de la ventana.",
+"固定说 al lado de。"
+]
+]
+},
+{
+"es": "Yo me siento detrás de ti.",
+"zh": "我坐在你后面。",
+"en": "I sit behind you."
+},
+{
+"es": "¿Me puedes decir dónde está el comedor?",
+"zh": "你能告诉我食堂在哪儿吗？",
+"en": "Can you tell me where the canteen is?",
+"w": [
+[
+"¿Me puedes dices dónde está el comedor?",
+"puedes 后面用原形：decir。"
+],
+[
+"¿Me puedes decir dónde está el corredor?",
+"corredor 是走廊，食堂是 comedor。"
+]
+]
+}
+],
+"e": [
+[
+"He llegado esta semana.",
+"我这个星期刚来。",
+"I arrived this week."
+],
+[
+"Viví en Madrid.",
+"我在马德里住过。",
+"I lived in Madrid."
+],
+[
+"Al lado de la ventana.",
+"在窗户旁边。",
+"Next to the window."
+],
+[
+"¿Me puedes decir…?",
+"你能告诉我……吗？",
+"Can you tell me…?"
+]
+],
+"q": [
+[
+"¿Quién se sienta a tu lado en clase?",
+"上课谁坐在你旁边？",
+"Who sits next to you in class?"
+],
+[
+"¿En qué lugares has vivido?",
+"你在哪些地方住过？",
+"What places have you lived in?"
+]
+],
+"note": "hace años 是“几年前”。he + 分词 说最近发生的事，viví 说很久以前的事。"
+},
+{
+"id": "examenzab",
+"b": "examen",
+"es": "Antes del examen",
+"zh": "考试前问同学",
+"ic": "1F4DD",
+"who": "Pablo",
+"goal": "互相提问",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has hecho los ejercicios de Lengua?",
+"zh": "语文练习你做了吗？",
+"en": "Have you done the language exercises?"
+},
+{
+"es": "Sí, pero el tres es muy difícil.",
+"zh": "做了，不过第三题很难。",
+"en": "Yes, but number three is very hard.",
+"w": [
+[
+"Sí, pero la tres es muy difícil.",
+"ejercicio 是阳性：el。"
+],
+[
+"Sí, pero el tres está muy difícil.",
+"题目难不难用 es。"
+]
+]
+},
+{
+"es": "Yo tampoco lo entiendo.",
+"zh": "我也不懂。",
+"en": "I don't understand it either."
+},
+{
+"es": "¿Preguntamos a la profesora?",
+"zh": "我们问老师吧？",
+"en": "Shall we ask the teacher?",
+"w": [
+[
+"¿Preguntamos la profesora?",
+"“问某人”要加 a。"
+],
+[
+"¿Pedimos a la profesora?",
+"提问用 preguntar。"
+]
+]
+},
+{
+"es": "Buena idea. ¿Qué entra en el examen?",
+"zh": "好主意。考试考什么？",
+"en": "Good idea. What's in the exam?"
+},
+{
+"es": "Los temas uno, dos y tres.",
+"zh": "第一、二、三单元。",
+"en": "Units one, two and three.",
+"w": [
+[
+"Las temas uno, dos y tres.",
+"tema 是阳性：los temas。"
+],
+[
+"Los tomates uno, dos y tres.",
+"tomates 是番茄，单元是 temas！"
+]
+]
+},
+{
+"es": "¡Uf! Voy a estudiar toda la tarde.",
+"zh": "唉！我要学一整个下午。",
+"en": "Phew! I'm going to study all afternoon."
+},
+{
+"es": "Yo también. ¡Mucha suerte!",
+"zh": "我也是。祝你好运！",
+"en": "Me too. Good luck!",
+"w": [
+[
+"Yo también. ¡Mucho suerte!",
+"suerte 是阴性：mucha。"
+],
+[
+"Yo tampoco. ¡Mucha suerte!",
+"“也要”用 también。"
+]
+]
+}
+],
+"e": [
+[
+"No lo entiendo.",
+"我不懂。",
+"I don't understand it."
+],
+[
+"Yo tampoco.",
+"我也不（懂）。",
+"Me neither."
+],
+[
+"Voy a estudiar.",
+"我要去学习。",
+"I'm going to study."
+],
+[
+"¡Mucha suerte!",
+"祝你好运！",
+"Good luck!"
+]
+],
+"q": [
+[
+"¿Qué asignatura es más difícil para ti?",
+"哪门课对你来说更难？",
+"Which subject is harder for you?"
+],
+[
+"¿Cuándo es tu próximo examen?",
+"你下次考试是什么时候？",
+"When is your next exam?"
+]
+],
+"note": "对方说“是”，你也是：Yo también。对方说“不”，你也不：Yo tampoco。"
+},
+{
+"id": "excursionzab",
+"b": "excursion",
+"es": "La excursión del cole",
+"zh": "聊聊动物园",
+"ic": "1F68C",
+"who": "El profesor",
+"goal": "说看到了什么",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué tal la excursión al zoo?",
+"zh": "动物园好玩吗？",
+"en": "How was the trip to the zoo?"
+},
+{
+"es": "¡Muy bien! Vimos leones y monos.",
+"zh": "很好玩！我们看到了狮子和猴子。",
+"en": "Great! We saw lions and monkeys.",
+"w": [
+[
+"¡Muy bien! Vemos leones y monos.",
+"已经看过了：vimos。"
+],
+[
+"¡Muy bien! Vimos leones y manos.",
+"manos 是手，猴子是 monos。"
+]
+]
+},
+{
+"es": "¿Cuál te gustó más?",
+"zh": "你最喜欢哪个？",
+"en": "Which did you like most?"
+},
+{
+"es": "El mono pequeño. Me robó la gorra.",
+"zh": "小猴子。它偷了我的帽子。",
+"en": "The little monkey. It stole my cap.",
+"w": [
+[
+"El mono pequeño. Me robé la gorra.",
+"猴子偷的：robó。"
+],
+[
+"El mono pequeño. Te robó la gorra.",
+"“我的”帽子：me robó。"
+]
+]
+},
+{
+"es": "¡Ja, ja! ¿Y qué hiciste?",
+"zh": "哈哈！那你怎么办？",
+"en": "Ha, ha! And what did you do?"
+},
+{
+"es": "Le di un plátano y me la devolvió.",
+"zh": "我给了它一根香蕉，它就还给我了。",
+"en": "I gave it a banana and it gave it back to me.",
+"w": [
+[
+"Le di un plátano y me lo devolvió.",
+"gorra 是阴性：la。"
+],
+[
+"Lo di un plátano y me la devolvió.",
+"“给它”用 le。"
+]
+]
+},
+{
+"es": "¡Qué listo! ¿Hiciste fotos?",
+"zh": "真聪明！你拍照了吗？",
+"en": "So clever! Did you take photos?"
+},
+{
+"es": "Sí, muchas. Mañana te las enseño.",
+"zh": "拍了很多。明天给你看。",
+"en": "Yes, lots. I'll show you tomorrow.",
+"w": [
+[
+"Sí, muchas. Mañana te los enseño.",
+"fotos 是阴性：las。"
+],
+[
+"Sí, muchas. Ayer te las enseño.",
+"还没给他看：mañana。"
+]
+]
+}
+],
+"e": [
+[
+"Vimos leones.",
+"我们看到了狮子。",
+"We saw lions."
+],
+[
+"¿Cuál te gustó más?",
+"你最喜欢哪个？",
+"Which did you like most?"
+],
+[
+"Te las enseño mañana.",
+"明天给你看。",
+"I'll show you tomorrow."
+],
+[
+"¡Qué listo!",
+"真聪明！",
+"So clever!"
+]
+],
+"q": [
+[
+"¿Cuál fue tu última excursión? ¿Qué viste?",
+"你上次出游去了哪儿？看到了什么？",
+"What was your last trip? What did you see?"
+],
+[
+"¿Qué animal del zoo te gusta más y por qué?",
+"动物园里你最喜欢什么动物？为什么？",
+"Which zoo animal do you like most, and why?"
+]
+],
+"note": "la foto 是 la fotografía 的缩写，虽然以 o 结尾，却是阴性。"
+},
+{
+"id": "grupozab",
+"b": "grupo",
+"es": "El trabajo en grupo",
+"zh": "小组作业",
+"ic": "1F30B",
+"who": "Pablo",
+"goal": "分任务",
+"lv": "A2",
+"t": [
+{
+"es": "Tenemos que hacer un cartel.",
+"zh": "我们得做一张海报。",
+"en": "We have to make a poster."
+},
+{
+"es": "Yo puedo escribir el título.",
+"zh": "我可以写标题。",
+"en": "I can write the title.",
+"w": [
+[
+"Yo puedo escribo el título.",
+"puedo 后面用原形。"
+],
+[
+"Yo puede escribir el título.",
+"“我能”是 puedo。"
+]
+]
+},
+{
+"es": "Vale. ¿Quién pega las fotos?",
+"zh": "好。谁贴照片？",
+"en": "OK. Who's sticking on the photos?"
+},
+{
+"es": "Tú, porque eres más cuidadoso que yo.",
+"zh": "你来，因为你比我细心。",
+"en": "You, because you're more careful than me.",
+"w": [
+[
+"Tú, porque eres más cuidadoso de yo.",
+"“比”用 que。"
+],
+[
+"Tú, porque estás más cuidadoso que yo.",
+"性格用 eres。"
+]
+]
+},
+{
+"es": "¿Tienes pegamento?",
+"zh": "你有胶水吗？",
+"en": "Do you have glue?"
+},
+{
+"es": "Sí, pero está casi vacío.",
+"zh": "有，不过快用完了。",
+"en": "Yes, but it's almost empty.",
+"w": [
+[
+"Sí, pero es casi vacío.",
+"状态用 está。"
+],
+[
+"Sí, pero está casi vacía.",
+"pegamento 是阳性：vacío。"
+]
+]
+},
+{
+"es": "No importa. ¿Terminamos hoy?",
+"zh": "没关系。今天做完吗？",
+"en": "Never mind. Shall we finish today?"
+},
+{
+"es": "Sí, así mañana podemos jugar.",
+"zh": "好，这样明天就可以玩了。",
+"en": "Yes, then we can play tomorrow.",
+"w": [
+[
+"Sí, así mañana podemos jugamos.",
+"podemos 后面用原形。"
+],
+[
+"Sí, así ayer podemos jugar.",
+"是明天：mañana。"
+]
+]
+}
+],
+"e": [
+[
+"Yo puedo escribir.",
+"我可以写。",
+"I can write."
+],
+[
+"¿Quién hace esto?",
+"谁做这个？",
+"Who's doing this?"
+],
+[
+"No importa.",
+"没关系。",
+"Never mind."
+],
+[
+"Está casi vacío.",
+"快用完了。",
+"It's almost empty."
+]
+],
+"q": [
+[
+"¿Qué haces mejor: escribir, dibujar o hablar?",
+"你更擅长写、画还是说？",
+"What are you best at: writing, drawing or talking?"
+],
+[
+"Cuenta un trabajo de clase que te gustó.",
+"讲一个你喜欢的课堂作业。",
+"Tell me about a school project you liked."
+]
+],
+"note": "poder + 动词原形：puedo escribir, puedes pegar, podemos jugar。"
+},
+{
+"id": "delegadozab",
+"b": "delegado",
+"es": "Elegir delegado",
+"zh": "竞选班长",
+"ic": "1F5F3",
+"who": "Pablo",
+"goal": "说自己的想法",
+"lv": "A2",
+"t": [
+{
+"es": "¿Por qué quieres ser delegado?",
+"zh": "你为什么想当班长？",
+"en": "Why do you want to be class rep?"
+},
+{
+"es": "Porque quiero mejorar el recreo.",
+"zh": "因为我想改善课间。",
+"en": "Because I want to improve break time.",
+"w": [
+[
+"Porque quiero mejor el recreo.",
+"动词是 mejorar。"
+],
+[
+"Porque quiero mejoro el recreo.",
+"quiero 后面用原形。"
+]
+]
+},
+{
+"es": "¿Cómo?",
+"zh": "怎么改？",
+"en": "How?"
+},
+{
+"es": "Voy a pedir más pelotas y más juegos.",
+"zh": "我要申请更多的球和游戏。",
+"en": "I'm going to ask for more balls and more games.",
+"w": [
+[
+"Voy a preguntar más pelotas y más juegos.",
+"“要东西”是 pedir。"
+],
+[
+"Voy a perder más pelotas y más juegos.",
+"perder 是“弄丢”！"
+]
+]
+},
+{
+"es": "Me gusta. ¿Y qué más?",
+"zh": "我喜欢。还有呢？",
+"en": "I like it. And what else?"
+},
+{
+"es": "Voy a escuchar a todos los compañeros.",
+"zh": "我会听每个同学的意见。",
+"en": "I'm going to listen to all my classmates.",
+"w": [
+[
+"Voy a escuchar todos los compañeros.",
+"听“人”要加 a。"
+],
+[
+"Voy a escucho a todos los compañeros.",
+"voy a 后面用原形。"
+]
+]
+},
+{
+"es": "Muy bien. Tienes mi voto.",
+"zh": "很好。我投你一票。",
+"en": "Very good. You have my vote."
+},
+{
+"es": "¡Gracias! Voy a trabajar mucho.",
+"zh": "谢谢！我会很努力的。",
+"en": "Thank you! I'm going to work hard.",
+"w": [
+[
+"¡Gracias! Voy a trabajar muy.",
+"动词后面用 mucho。"
+],
+[
+"¡Gracias! Voy trabajar mucho.",
+"少了 a：voy a。"
+]
+]
+}
+],
+"e": [
+[
+"Porque quiero…",
+"因为我想……",
+"Because I want to…"
+],
+[
+"Voy a pedir…",
+"我要申请……",
+"I'm going to ask for…"
+],
+[
+"¿Y qué más?",
+"还有呢？",
+"And what else?"
+],
+[
+"Tienes mi voto.",
+"我投你。",
+"You have my vote."
+]
+],
+"q": [
+[
+"¿Qué quieres cambiar en tu colegio?",
+"你想改变学校的什么？",
+"What do you want to change at your school?"
+],
+[
+"¿Quién es el delegado o la delegada de tu clase?",
+"你们班的班长是谁？",
+"Who's the class rep in your class?"
+]
+],
+"note": "女生说 ser delegada。听音乐是 escuchar música，听某个人是 escuchar a alguien。"
+},
+{
+"id": "debatezab",
+"b": "debate",
+"es": "¿Libro o tableta?",
+"zh": "书好还是平板好",
+"ic": "1F4F5",
+"who": "El profesor",
+"goal": "说喜欢哪一个",
+"lv": "A2",
+"t": [
+{
+"es": "¿Es mejor el libro o la tableta?",
+"zh": "书好还是平板好？",
+"en": "Which is better, a book or a tablet?"
+},
+{
+"es": "Para mí, el libro es mejor.",
+"zh": "我觉得书更好。",
+"en": "For me, a book is better.",
+"w": [
+[
+"Para mí, el libro es más bueno.",
+"“更好”是 mejor。"
+],
+[
+"Para yo, el libro es mejor.",
+"para 后面用 mí。"
+]
+]
+},
+{
+"es": "¿Por qué lo piensas?",
+"zh": "你为什么这么想？",
+"en": "Why do you think so?"
+},
+{
+"es": "Porque no necesita batería.",
+"zh": "因为它不需要电。",
+"en": "Because it doesn't need a battery.",
+"w": [
+[
+"Porque no necesito batería.",
+"书“它需要”：necesita。"
+],
+[
+"Porque no necesita bañera.",
+"bañera 是浴缸，电池是 batería！"
+]
+]
+},
+{
+"es": "Pero la tableta pesa menos.",
+"zh": "可是平板更轻。",
+"en": "But a tablet weighs less."
+},
+{
+"es": "Es verdad, pero también es más cara.",
+"zh": "对，但也更贵。",
+"en": "That's true, but it's also more expensive.",
+"w": [
+[
+"Es verdad, pero también es muy más cara.",
+"“更”只用 más。"
+],
+[
+"Es verdad, pero también es más caro.",
+"tableta 是阴性：cara。"
+]
+]
+},
+{
+"es": "Las dos cosas son útiles.",
+"zh": "两样都有用。",
+"en": "Both things are useful."
+},
+{
+"es": "Sí, estoy de acuerdo.",
+"zh": "对，我同意。",
+"en": "Yes, I agree.",
+"w": [
+[
+"Sí, soy de acuerdo.",
+"固定说法用 estar：estoy de acuerdo。"
+],
+[
+"Sí, estoy del acuerdo.",
+"固定说 de acuerdo。"
+]
+]
+}
+],
+"e": [
+[
+"Para mí, es mejor…",
+"我觉得……更好。",
+"For me, … is better."
+],
+[
+"Estoy de acuerdo.",
+"我同意。",
+"I agree."
+],
+[
+"No estoy de acuerdo.",
+"我不同意。",
+"I don't agree."
+],
+[
+"Es más caro.",
+"更贵。",
+"It's more expensive."
+]
+],
+"q": [
+[
+"¿Qué es mejor: el verano o el invierno?",
+"夏天好还是冬天好？",
+"Which is better: summer or winter?"
+],
+[
+"¿Es mejor vivir en una casa o en un piso?",
+"住独栋房好还是公寓好？",
+"Is it better to live in a house or a flat?"
+]
+],
+"note": "表达看法的三种开头：Para mí…, Creo que…, Pienso que…"
+},
+{
+"id": "revistazab",
+"b": "revista",
+"es": "La entrevista",
+"zh": "接受校刊采访",
+"ic": "1F4F0",
+"who": "El periodista",
+"goal": "谈自己的爱好",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. ¿Cuándo empezaste a tocar el piano?",
+"zh": "你好。你什么时候开始弹钢琴的？",
+"en": "Hello. When did you start playing the piano?"
+},
+{
+"es": "Empecé con siete años.",
+"zh": "我七岁开始的。",
+"en": "I started when I was seven.",
+"w": [
+[
+"Empezó con siete años.",
+"“我开始”是 empecé。"
+],
+[
+"Empecé en siete años.",
+"“几岁的时候”用 con 或 a los。"
+]
+]
+},
+{
+"es": "¿Cuántas horas tocas?",
+"zh": "你弹几个小时？",
+"en": "How many hours do you play?"
+},
+{
+"es": "Toco una hora cada día.",
+"zh": "我每天弹一小时。",
+"en": "I play one hour every day.",
+"w": [
+[
+"Juego una hora cada día.",
+"弹乐器用 tocar。"
+],
+[
+"Toco una hora cada días.",
+"cada 后面用单数：día。"
+]
+]
+},
+{
+"es": "¿Has dado conciertos?",
+"zh": "你开过音乐会吗？",
+"en": "Have you given concerts?"
+},
+{
+"es": "Sí, toqué en el colegio en Navidad.",
+"zh": "开过，圣诞节在学校弹过。",
+"en": "Yes, I played at school at Christmas.",
+"w": [
+[
+"Sí, tocó en el colegio en Navidad.",
+"“我弹了”是 toqué。"
+],
+[
+"Sí, toco en el colegio la Navidad pasada.",
+"过去的事：toqué。"
+]
+]
+},
+{
+"es": "¿Y qué quieres ser de mayor?",
+"zh": "你长大想做什么？",
+"en": "And what do you want to be when you grow up?"
+},
+{
+"es": "Quiero ser músico o cocinero.",
+"zh": "我想当音乐家或厨师。",
+"en": "I want to be a musician or a cook.",
+"w": [
+[
+"Quiero estar músico o cocinero.",
+"说职业用 ser。"
+],
+[
+"Quiero ser música o cocina.",
+"música 是音乐，cocina 是厨房。"
+]
+]
+}
+],
+"e": [
+[
+"Empecé con siete años.",
+"我七岁开始的。",
+"I started when I was seven."
+],
+[
+"Cada día.",
+"每天。",
+"Every day."
+],
+[
+"De mayor quiero ser…",
+"长大我想当……",
+"When I grow up I want to be…"
+],
+[
+"Toco el piano.",
+"我弹钢琴。",
+"I play the piano."
+]
+],
+"q": [
+[
+"¿Qué aficiones tienes? ¿Cuándo empezaste?",
+"你有什么爱好？什么时候开始的？",
+"What hobbies do you have? When did you start?"
+],
+[
+"¿Qué quieres ser de mayor? ¿Por qué?",
+"你长大想当什么？为什么？",
+"What do you want to be when you grow up? Why?"
+]
+],
+"note": "玩球和游戏用 jugar a，弹乐器用 tocar：juego al tenis, toco el piano。"
+},
+{
+"id": "teatrozab",
+"b": "teatro",
+"es": "La obra de teatro",
+"zh": "学校演出",
+"ic": "1F39F",
+"who": "El director",
+"goal": "准备演出",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué papel tienes en la obra?",
+"zh": "你在剧里演什么？",
+"en": "What part do you have in the play?"
+},
+{
+"es": "Soy el lobo. Es el papel más divertido.",
+"zh": "我演狼。这是最好玩的角色。",
+"en": "I'm the wolf. It's the most fun part.",
+"w": [
+[
+"Soy el lobo. Es la papel más divertida.",
+"papel 是阳性：el。"
+],
+[
+"Soy el globo. Es el papel más divertido.",
+"globo 是气球，狼是 lobo！"
+]
+]
+},
+{
+"es": "¿Te sabes el texto?",
+"zh": "台词会背了吗？",
+"en": "Do you know your lines?"
+},
+{
+"es": "Casi todo. Lo practico cada noche.",
+"zh": "差不多了。我每天晚上练。",
+"en": "Almost all of it. I practise it every night.",
+"w": [
+[
+"Casi todo. La practico cada noche.",
+"texto 是阳性：lo。"
+],
+[
+"Casi todo. Lo practico cada noches.",
+"cada 后面用单数。"
+]
+]
+},
+{
+"es": "¿Quién va a venir a verte?",
+"zh": "谁会来看你？",
+"en": "Who's going to come and see you?"
+},
+{
+"es": "Toda mi familia. ¡Qué nervios!",
+"zh": "全家人。好紧张！",
+"en": "My whole family. I'm so nervous!",
+"w": [
+[
+"Todo mi familia. ¡Qué nervios!",
+"familia 是阴性：toda。"
+],
+[
+"Toda mi familia. ¡Qué nieves!",
+"nieves 是雪，紧张是 nervios。"
+]
+]
+},
+{
+"es": "Calma, lo vas a hacer genial.",
+"zh": "别紧张，你会演得很棒的。",
+"en": "Relax, you're going to be great."
+},
+{
+"es": "Gracias. ¿Me ayudas con la máscara?",
+"zh": "谢谢。能帮我戴面具吗？",
+"en": "Thank you. Can you help me with the mask?",
+"w": [
+[
+"Gracias. ¿Me ayudas con la mascota?",
+"mascota 是宠物，面具是 máscara。"
+],
+[
+"Gracias. ¿Me ayudas con el máscara?",
+"máscara 是阴性：la。"
+]
+]
+}
+],
+"e": [
+[
+"Soy el lobo.",
+"我演狼。",
+"I'm the wolf."
+],
+[
+"¡Qué nervios!",
+"好紧张！",
+"I'm so nervous!"
+],
+[
+"Lo practico cada noche.",
+"我每天晚上练。",
+"I practise it every night."
+],
+[
+"Lo vas a hacer genial.",
+"你会做得很棒。",
+"You're going to be great."
+]
+],
+"q": [
+[
+"¿Te pones nervioso cuando hablas en público?",
+"当众说话你会紧张吗？",
+"Do you get nervous when you speak in public?"
+],
+[
+"¿Qué personaje de cuento quieres ser?",
+"你想演哪个童话人物？",
+"Which fairy-tale character do you want to be?"
+]
+],
+"note": "el papel 有两个意思：“纸”和“角色”。"
+},
+{
+"id": "cenazab",
+"b": "cena",
+"es": "Cena en casa de un amigo",
+"zh": "去朋友家吃饭",
+"ic": "1F373",
+"who": "El padre de Pablo",
+"goal": "做客吃饭",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has probado el gazpacho alguna vez?",
+"zh": "你尝过西班牙冷汤吗？",
+"en": "Have you ever tried gazpacho?"
+},
+{
+"es": "No, nunca. ¿Qué es?",
+"zh": "没有，从来没有。是什么？",
+"en": "No, never. What is it?",
+"w": [
+[
+"No, siempre. ¿Qué es?",
+"“从来没有”是 nunca。"
+],
+[
+"No, nunca. ¿Quién es?",
+"问东西用 qué。"
+]
+]
+},
+{
+"es": "Es una sopa fría de tomate.",
+"zh": "是一种番茄冷汤。",
+"en": "It's a cold tomato soup."
+},
+{
+"es": "¡Qué curioso! En mi casa la sopa es caliente.",
+"zh": "真有意思！我家的汤是热的。",
+"en": "How interesting! At home soup is hot.",
+"w": [
+[
+"¡Qué curioso! En mi casa la sopa es calor.",
+"形容词是 caliente。"
+],
+[
+"¡Qué curiosa! En mi casa el sopa es caliente.",
+"sopa 是阴性：la。"
+]
+]
+},
+{
+"es": "Pruébalo. ¿Te gusta?",
+"zh": "尝尝。喜欢吗？",
+"en": "Try it. Do you like it?"
+},
+{
+"es": "Sí, está más bueno que el zumo de tomate.",
+"zh": "喜欢，比番茄汁好喝。",
+"en": "Yes, it's nicer than tomato juice.",
+"w": [
+[
+"Sí, está más bueno de el zumo de tomate.",
+"“比”用 que。"
+],
+[
+"Sí, es más buena que el zumo de tomate.",
+"说味道用 está bueno。"
+]
+]
+},
+{
+"es": "¿Quieres un poco más?",
+"zh": "再来一点吗？",
+"en": "Do you want a bit more?"
+},
+{
+"es": "No, gracias. Ya he comido mucho.",
+"zh": "不用，谢谢。我已经吃了很多了。",
+"en": "No, thank you. I've already eaten a lot.",
+"w": [
+[
+"No, gracias. Ya he comida mucho.",
+"he 后面的分词不变：comido。"
+],
+[
+"No, gracias. Ya he comido muy.",
+"动词后面用 mucho。"
+]
+]
+}
+],
+"e": [
+[
+"¿Has probado…?",
+"你尝过……吗？",
+"Have you tried…?"
+],
+[
+"Nunca.",
+"从来没有。",
+"Never."
+],
+[
+"Está muy bueno.",
+"很好吃。",
+"It's very nice."
+],
+[
+"Ya he comido mucho.",
+"我已经吃了很多了。",
+"I've already eaten a lot."
+]
+],
+"q": [
+[
+"¿Qué comida rara has probado?",
+"你尝过什么奇怪的食物？",
+"What strange food have you tried?"
+],
+[
+"¿Qué comida de tu país quieres enseñar a un amigo?",
+"你想给朋友介绍你们国家的什么菜？",
+"What food from your country do you want to show a friend?"
+]
+],
+"note": "gazpacho 是夏天喝的番茄冷汤，放在冰箱里冰过才好喝。"
+},
+{
+"id": "pantallaszab",
+"b": "pantallas",
+"es": "Negociar en casa",
+"zh": "和爸爸讲条件",
+"ic": "1F3AE",
+"who": "Papá",
+"goal": "讨价还价",
+"lv": "A2",
+"t": [
+{
+"es": "Apaga la tele, que es tarde.",
+"zh": "把电视关了，很晚了。",
+"en": "Turn off the TV, it's late."
+},
+{
+"es": "Espera, papá, está terminando.",
+"zh": "等一下，爸爸，快完了。",
+"en": "Wait, Dad, it's finishing.",
+"w": [
+[
+"Espera, papá, está terminar.",
+"está + -ndo：terminando。"
+],
+[
+"Espera, papá, es terminando.",
+"“正在”用 está。"
+]
+]
+},
+{
+"es": "¿Cuántos capítulos has visto?",
+"zh": "你看了几集？",
+"en": "How many episodes have you watched?"
+},
+{
+"es": "Solo dos. Son muy cortos.",
+"zh": "只有两集。很短的。",
+"en": "Only two. They're very short.",
+"w": [
+[
+"Solo dos. Son muy cortas.",
+"capítulos 是阳性：cortos。"
+],
+[
+"Sola dos. Son muy cortos.",
+"“只”是 solo。"
+]
+]
+},
+{
+"es": "Mañana hay colegio.",
+"zh": "明天要上学。",
+"en": "There's school tomorrow."
+},
+{
+"es": "Ya lo sé. ¿Puedo leer un poco en la cama?",
+"zh": "我知道。我可以在床上看会儿书吗？",
+"en": "I know. Can I read in bed for a bit?",
+"w": [
+[
+"Ya lo conozco. ¿Puedo leer un poco en la cama?",
+"“我知道”是 lo sé。"
+],
+[
+"Ya lo sé. ¿Puedo leo un poco en la cama?",
+"puedo 后面用原形。"
+]
+]
+},
+{
+"es": "Eso sí. Quince minutos.",
+"zh": "这个可以。十五分钟。",
+"en": "That's fine. Fifteen minutes."
+},
+{
+"es": "Gracias. Buenas noches, papá.",
+"zh": "谢谢。晚安，爸爸。",
+"en": "Thanks. Good night, Dad.",
+"w": [
+[
+"Gracias. Buenas noche, papá.",
+"固定说复数：buenas noches。"
+],
+[
+"Gracias. Buenos días, papá.",
+"睡觉前说 buenas noches。"
+]
+]
+}
+],
+"e": [
+[
+"Está terminando.",
+"快结束了。",
+"It's finishing."
+],
+[
+"Ya lo sé.",
+"我知道。",
+"I know."
+],
+[
+"¿Puedo leer un poco?",
+"我可以看会儿书吗？",
+"Can I read for a bit?"
+],
+[
+"Solo dos.",
+"只有两个。",
+"Only two."
+]
+],
+"q": [
+[
+"¿Cuántas horas ves la tele al día?",
+"你每天看几小时电视？",
+"How many hours a day do you watch TV?"
+],
+[
+"¿Qué haces antes de dormir?",
+"睡觉前你做什么？",
+"What do you do before you go to sleep?"
+]
+],
+"note": "estar + -ndo 是“正在做”：estoy leyendo, estás viendo, está terminando。"
+},
+{
+"id": "habitacionzab",
+"b": "habitacion",
+"es": "Ordenar la habitación",
+"zh": "收拾房间",
+"ic": "1F9F9",
+"who": "Papá",
+"goal": "整理东西",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has ordenado tu habitación?",
+"zh": "你收拾房间了吗？",
+"en": "Have you tidied your room?"
+},
+{
+"es": "Sí, he guardado toda la ropa.",
+"zh": "收拾了，我把衣服都放好了。",
+"en": "Yes, I've put away all my clothes.",
+"w": [
+[
+"Sí, he guardado todo la ropa.",
+"ropa 是阴性：toda。"
+],
+[
+"Sí, he guardar toda la ropa.",
+"he 后面用分词。"
+]
+]
+},
+{
+"es": "¿Y qué hace esta caja aquí?",
+"zh": "那这个箱子怎么在这儿？",
+"en": "And what's this box doing here?"
+},
+{
+"es": "Son juguetes viejos. Ya no los uso.",
+"zh": "是旧玩具，我不玩了。",
+"en": "They're old toys. I don't use them any more.",
+"w": [
+[
+"Son juguetes viejos. Todavía no los uso.",
+"“不再”是 ya no。"
+],
+[
+"Son juguetes viejos. Ya no las uso.",
+"juguetes 是阳性：los。"
+]
+]
+},
+{
+"es": "Podemos dárselos a tu primo.",
+"zh": "我们可以给你表弟。",
+"en": "We can give them to your cousin."
+},
+{
+"es": "Buena idea. A él le van a gustar.",
+"zh": "好主意。他会喜欢的。",
+"en": "Good idea. He's going to like them.",
+"w": [
+[
+"Buena idea. A él lo van a gustar.",
+"gustar 用 le。"
+],
+[
+"Buena idea. A él le va a gustar los juguetes.",
+"复数：le van a gustar。"
+]
+]
+},
+{
+"es": "¿Este oso también?",
+"zh": "这只熊也给？",
+"en": "This teddy bear too?"
+},
+{
+"es": "¡No! El oso duerme conmigo.",
+"zh": "不行！熊要和我睡。",
+"en": "No! The bear sleeps with me.",
+"w": [
+[
+"¡No! El oso duerme con mí.",
+"“和我”是 conmigo。"
+],
+[
+"¡No! El oso duermo conmigo.",
+"熊“它睡”：duerme。"
+]
+]
+}
+],
+"e": [
+[
+"Ya no los uso.",
+"我不用了。",
+"I don't use them any more."
+],
+[
+"He guardado la ropa.",
+"我把衣服放好了。",
+"I've put away my clothes."
+],
+[
+"Buena idea.",
+"好主意。",
+"Good idea."
+],
+[
+"Duerme conmigo.",
+"和我一起睡。",
+"It sleeps with me."
+]
+],
+"q": [
+[
+"¿Qué juguetes ya no usas?",
+"哪些玩具你不玩了？",
+"Which toys don't you use any more?"
+],
+[
+"¿Con qué frecuencia ordenas tu habitación?",
+"你多久收拾一次房间？",
+"How often do you tidy your room?"
+]
+],
+"note": "和我 conmigo，和你 contigo，和他/她 con él, con ella。"
+},
+{
+"id": "hermanozab",
+"b": "hermano",
+"es": "¿Dónde está mi pelota?",
+"zh": "弟弟的球不见了",
+"ic": "1F4FA",
+"who": "El hermano",
+"goal": "分东西、讲道理",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has cogido mi pelota?",
+"zh": "你拿了我的球吗？",
+"en": "Have you taken my ball?"
+},
+{
+"es": "No, yo no la he visto.",
+"zh": "没有，我没看见。",
+"en": "No, I haven't seen it.",
+"w": [
+[
+"No, yo no lo he visto.",
+"pelota 是阴性：la。"
+],
+[
+"No, yo no la he veído.",
+"ver 的分词是 visto。"
+]
+]
+},
+{
+"es": "¡Está en tu habitación!",
+"zh": "在你的房间里！",
+"en": "It's in your room!"
+},
+{
+"es": "¡Ah, sí! La usé ayer. Perdona.",
+"zh": "啊，对！我昨天用过。对不起。",
+"en": "Oh, yes! I used it yesterday. Sorry.",
+"w": [
+[
+"¡Ah, sí! La usó ayer. Perdona.",
+"“我用了”是 usé。"
+],
+[
+"¡Ah, sí! La uso ayer. Perdona.",
+"昨天：usé。"
+]
+]
+},
+{
+"es": "La próxima vez, pregunta antes.",
+"zh": "下次先问我。",
+"en": "Next time, ask first."
+},
+{
+"es": "Vale. ¿Jugamos juntos ahora?",
+"zh": "好。我们现在一起玩吧？",
+"en": "OK. Shall we play together now?",
+"w": [
+[
+"Vale. ¿Jugamos junto ahora?",
+"两个人：juntos。"
+],
+[
+"Vale. ¿Jugamos juntos ayer?",
+"现在：ahora。"
+]
+]
+},
+{
+"es": "Bueno, pero yo soy el portero.",
+"zh": "行，不过我当守门员。",
+"en": "All right, but I'm the goalkeeper."
+},
+{
+"es": "Está bien. Yo tiro mejor que tú.",
+"zh": "好。我射门比你厉害。",
+"en": "Fine. I shoot better than you.",
+"w": [
+[
+"Está bien. Yo tiro más bien que tú.",
+"“更好”是 mejor。"
+],
+[
+"Está bien. Yo tiro mejor que te.",
+"que 后面用 tú。"
+]
+]
+}
+],
+"e": [
+[
+"No la he visto.",
+"我没看见它。",
+"I haven't seen it."
+],
+[
+"La próxima vez…",
+"下次……",
+"Next time…"
+],
+[
+"Pregunta antes.",
+"先问一下。",
+"Ask first."
+],
+[
+"Soy el portero.",
+"我当守门员。",
+"I'm the goalkeeper."
+]
+],
+"q": [
+[
+"¿Qué cosas compartes en casa?",
+"在家你和别人分享什么？",
+"What things do you share at home?"
+],
+[
+"¿Quién es mayor en tu familia, tú o tus hermanos?",
+"你们家谁大，你还是兄弟姐妹？",
+"Who's older in your family, you or your brothers and sisters?"
+]
+],
+"note": "la próxima vez 下一次，la última vez 上一次，otra vez 再一次。"
+},
+{
+"id": "perrozab",
+"b": "perro",
+"es": "Cuidar al perro",
+"zh": "照顾小狗",
+"ic": "1F415",
+"who": "Papá",
+"goal": "照顾宠物",
+"lv": "A2",
+"t": [
+{
+"es": "¿Quién saca al perro hoy?",
+"zh": "今天谁去遛狗？",
+"en": "Who's walking the dog today?"
+},
+{
+"es": "Yo lo saqué esta mañana.",
+"zh": "我今天早上遛过了。",
+"en": "I walked it this morning.",
+"w": [
+[
+"Yo lo sacó esta mañana.",
+"“我”是 saqué。"
+],
+[
+"Yo la saqué esta mañana.",
+"perro 是阳性：lo。"
+]
+]
+},
+{
+"es": "¿Ha comido ya?",
+"zh": "它吃了吗？",
+"en": "Has it eaten yet?"
+},
+{
+"es": "No, su plato está vacío.",
+"zh": "没有，它的盘子是空的。",
+"en": "No, its bowl is empty.",
+"w": [
+[
+"No, su plato está vacía.",
+"plato 是阳性：vacío。"
+],
+[
+"No, su plato es vacío.",
+"状态用 está。"
+]
+]
+},
+{
+"es": "¿Le das tú la comida?",
+"zh": "你给它喂食好吗？",
+"en": "Will you give it its food?"
+},
+{
+"es": "Sí. ¿Dónde está la bolsa del pienso?",
+"zh": "好。狗粮袋在哪儿？",
+"en": "Yes. Where's the bag of dog food?",
+"w": [
+[
+"Sí. ¿Dónde está el bolsa del pienso?",
+"bolsa 是阴性：la。"
+],
+[
+"Sí. ¿Dónde es la bolsa del pienso?",
+"位置用 está。"
+]
+]
+},
+{
+"es": "En el armario de la cocina.",
+"zh": "在厨房柜子里。",
+"en": "In the kitchen cupboard."
+},
+{
+"es": "¡Mira qué contento está! Mueve la cola.",
+"zh": "看它多高兴！在摇尾巴。",
+"en": "Look how happy it is! It's wagging its tail.",
+"w": [
+[
+"¡Mira qué contento es! Mueve la cola.",
+"心情用 está。"
+],
+[
+"¡Mira qué contento está! Mueve el cola.",
+"cola 是阴性：la。"
+]
+]
+}
+],
+"e": [
+[
+"Sacar al perro.",
+"遛狗。",
+"To walk the dog."
+],
+[
+"¿Ha comido ya?",
+"它吃了吗？",
+"Has it eaten yet?"
+],
+[
+"Mueve la cola.",
+"它在摇尾巴。",
+"It's wagging its tail."
+],
+[
+"Está muy contento.",
+"它很高兴。",
+"It's very happy."
+]
+],
+"q": [
+[
+"¿Qué hay que hacer para cuidar a un perro?",
+"照顾一只狗要做什么？",
+"What do you have to do to look after a dog?"
+],
+[
+"¿Prefieres los perros o los gatos? ¿Por qué?",
+"你喜欢狗还是猫？为什么？",
+"Do you prefer dogs or cats? Why?"
+]
+],
+"note": "pienso 有两个意思：“我想”和“宠物饲料”。"
+},
+{
+"id": "enfermozab",
+"b": "enfermo",
+"es": "Malo en casa",
+"zh": "生病在家",
+"ic": "1F912",
+"who": "Papá",
+"goal": "说症状",
+"lv": "A2",
+"t": [
+{
+"es": "¿Cómo estás hoy?",
+"zh": "你今天怎么样？",
+"en": "How are you today?"
+},
+{
+"es": "Un poco mejor, pero todavía tengo tos.",
+"zh": "好一点，但还在咳嗽。",
+"en": "A bit better, but I still have a cough.",
+"w": [
+[
+"Un poco mejor, pero ya no tengo tos.",
+"“还有”是 todavía。"
+],
+[
+"Un poco mejor, pero todavía soy tos.",
+"“咳嗽”用 tengo tos。"
+]
+]
+},
+{
+"es": "¿Has dormido bien?",
+"zh": "睡得好吗？",
+"en": "Did you sleep well?"
+},
+{
+"es": "No, me desperté tres veces.",
+"zh": "不好，我醒了三次。",
+"en": "No, I woke up three times.",
+"w": [
+[
+"No, me despertó tres veces.",
+"“我醒了”是 me desperté。"
+],
+[
+"No, me desperté tres vez.",
+"三次：veces。"
+]
+]
+},
+{
+"es": "Hoy no vas a ir al colegio.",
+"zh": "今天你不去上学了。",
+"en": "You're not going to school today."
+},
+{
+"es": "¿Puedo ver una película en el sofá?",
+"zh": "我可以在沙发上看电影吗？",
+"en": "Can I watch a film on the sofa?",
+"w": [
+[
+"¿Puedo ver una película en la sopa?",
+"sopa 是汤，沙发是 sofá！"
+],
+[
+"¿Puedo veo una película en el sofá?",
+"puedo 后面用原形。"
+]
+]
+},
+{
+"es": "Sí, pero primero bebe esta infusión.",
+"zh": "可以，但先把这杯热茶喝了。",
+"en": "Yes, but first drink this herbal tea."
+},
+{
+"es": "Está muy caliente. Voy a esperar un poco.",
+"zh": "好烫。我等一会儿。",
+"en": "It's very hot. I'm going to wait a bit.",
+"w": [
+[
+"Está muy caliente. Voy a espero un poco.",
+"voy a 后面用原形。"
+],
+[
+"Es muy caliente ahora. Voy a esperar un poco.",
+"现在的状态用 está。"
+]
+]
+}
+],
+"e": [
+[
+"Tengo tos.",
+"我咳嗽。",
+"I have a cough."
+],
+[
+"Estoy mejor.",
+"我好一点了。",
+"I'm better."
+],
+[
+"Todavía…",
+"还……",
+"Still…"
+],
+[
+"Me desperté tres veces.",
+"我醒了三次。",
+"I woke up three times."
+]
+],
+"q": [
+[
+"¿Cuándo estuviste malo la última vez?",
+"你上次生病是什么时候？",
+"When were you last ill?"
+],
+[
+"¿Qué bebes o comes cuando estás malo?",
+"生病时你喝什么、吃什么？",
+"What do you drink or eat when you're ill?"
+]
+],
+"note": "生病：tengo tos 咳嗽，tengo fiebre 发烧，tengo mocos 流鼻涕。不舒服要告诉大人。"
+},
+{
+"id": "llamarzab",
+"b": "llamar",
+"es": "Llamar al abuelo",
+"zh": "给爷爷打电话",
+"ic": "1F4DE",
+"who": "El abuelo",
+"goal": "讲这个星期",
+"lv": "A2",
+"t": [
+{
+"es": "¡Hola, cariño! ¿Qué has hecho esta semana?",
+"zh": "宝贝你好！这个星期做了什么？",
+"en": "Hello, sweetheart! What have you done this week?"
+},
+{
+"es": "He ganado un partido de bádminton.",
+"zh": "我赢了一场羽毛球比赛。",
+"en": "I won a badminton match.",
+"w": [
+[
+"He gané un partido de bádminton.",
+"he 后面用分词：ganado。"
+],
+[
+"Ha ganado un partido de bádminton.",
+"“我”是 he。"
+]
+]
+},
+{
+"es": "¡Enhorabuena! ¿Y el colegio?",
+"zh": "恭喜！学校呢？",
+"en": "Congratulations! And school?"
+},
+{
+"es": "Bien. He sacado un nueve en Ciencias.",
+"zh": "很好。科学得了九分。",
+"en": "Good. I got a nine in science.",
+"w": [
+[
+"Bien. He sacado un nuevo en Ciencias.",
+"nuevo 是“新的”，九是 nueve。"
+],
+[
+"Bien. He sacado una nueve en Ciencias.",
+"分数用阳性：un nueve。"
+]
+]
+},
+{
+"es": "¡Qué orgulloso estoy!",
+"zh": "我真为你骄傲！",
+"en": "I'm so proud!"
+},
+{
+"es": "¿Y tú, abuelo? ¿Has salido a pasear?",
+"zh": "爷爷你呢？出去散步了吗？",
+"en": "And you, Grandpa? Have you been out for a walk?",
+"w": [
+[
+"¿Y tú, abuelo? ¿Has salir a pasear?",
+"has 后面用分词：salido。"
+],
+[
+"¿Y tú, abuelo? ¿Has salido a pescar?",
+"pescar 是钓鱼，散步是 pasear。"
+]
+]
+},
+{
+"es": "Sí, todos los días.",
+"zh": "对，每天都去。",
+"en": "Yes, every day."
+},
+{
+"es": "Muy bien. Te llamo el domingo.",
+"zh": "很好。我星期天给你打电话。",
+"en": "Very good. I'll call you on Sunday.",
+"w": [
+[
+"Muy bien. Me llamo el domingo.",
+"me llamo 是“我叫（名字）”！"
+],
+[
+"Muy bien. Te llamo en domingo.",
+"说哪天用 el。"
+]
+]
+}
+],
+"e": [
+[
+"Esta semana he…",
+"这个星期我……了",
+"This week I have…"
+],
+[
+"He sacado un nueve.",
+"我得了九分。",
+"I got a nine."
+],
+[
+"¡Enhorabuena!",
+"恭喜！",
+"Congratulations!"
+],
+[
+"Te llamo el domingo.",
+"我星期天给你打电话。",
+"I'll call you on Sunday."
+]
+],
+"q": [
+[
+"¿Qué has hecho esta semana?",
+"这个星期你做了什么？",
+"What have you done this week?"
+],
+[
+"¿Con qué frecuencia hablas con tus abuelos?",
+"你多久和爷爷奶奶说一次话？",
+"How often do you talk to your grandparents?"
+]
+],
+"note": "esta semana, hoy, este año 常和 he + 分词 一起用；ayer 用 hice, fui, gané。"
+},
+{
+"id": "paquetezab",
+"b": "paquete",
+"es": "Llega un paquete",
+"zh": "收快递",
+"ic": "1F4E6",
+"who": "El repartidor",
+"goal": "收包裹、转告",
+"lv": "A2",
+"t": [
+{
+"es": "Buenos días. ¿Vive aquí la señora López?",
+"zh": "早上好。López 女士住这儿吗？",
+"en": "Good morning. Does Mrs López live here?"
+},
+{
+"es": "Sí, es mi madre, pero ha salido.",
+"zh": "对，是我妈妈，不过她出去了。",
+"en": "Yes, she's my mother, but she's gone out.",
+"w": [
+[
+"Sí, es mi madre, pero ha salida.",
+"分词不变：salido。"
+],
+[
+"Sí, es mi madre, pero he salido.",
+"说妈妈：ha。"
+]
+]
+},
+{
+"es": "¿A qué hora vuelve?",
+"zh": "她几点回来？",
+"en": "What time is she back?"
+},
+{
+"es": "A las dos. Pero mi padre está en casa.",
+"zh": "两点。不过我爸爸在家。",
+"en": "At two. But my dad's at home.",
+"w": [
+[
+"A las dos. Pero mi padre es en casa.",
+"在哪里用 está。"
+],
+[
+"A la dos. Pero mi padre está en casa.",
+"两点：a las dos。"
+]
+]
+},
+{
+"es": "¿Lo puedes llamar?",
+"zh": "你能叫他吗？",
+"en": "Can you call him?"
+},
+{
+"es": "Claro. ¡Papá, es el cartero!",
+"zh": "当然。爸爸，是邮递员！",
+"en": "Of course. Dad, it's the postman!",
+"w": [
+[
+"Claro. ¡Papá, es la cartera!",
+"la cartera 是钱包或女邮递员。"
+],
+[
+"Claro. ¡Papá, es el carnicero!",
+"carnicero 是卖肉的。"
+]
+]
+},
+{
+"es": "Gracias. Tiene que firmar aquí.",
+"zh": "谢谢。请他在这儿签名。",
+"en": "Thank you. He has to sign here."
+},
+{
+"es": "¡Creo que es mi regalo de cumpleaños!",
+"zh": "我觉得这是我的生日礼物！",
+"en": "I think it's my birthday present!",
+"w": [
+[
+"¡Creo que está mi regalo de cumpleaños!",
+"说是什么用 es。"
+],
+[
+"¡Creo que es mi regalo en cumpleaños!",
+"生日礼物是 regalo de cumpleaños。"
+]
+]
+}
+],
+"e": [
+[
+"Ha salido.",
+"他（她）出去了。",
+"He (she) has gone out."
+],
+[
+"Vuelve a las dos.",
+"两点回来。",
+"He (she) is back at two."
+],
+[
+"Un momento, lo llamo.",
+"等一下，我叫他。",
+"One moment, I'll call him."
+],
+[
+"Tiene que firmar aquí.",
+"他得在这儿签名。",
+"He has to sign here."
+]
+],
+"q": [
+[
+"¿Qué haces cuando llaman a la puerta?",
+"有人敲门时你怎么做？",
+"What do you do when someone knocks at the door?"
+],
+[
+"¿Qué regalo de cumpleaños te gustó más?",
+"你最喜欢哪个生日礼物？",
+"Which birthday present did you like most?"
+]
+],
+"note": "陌生人敲门时，先叫大人来。salir 出去，volver 回来，entrar 进来。"
+},
+{
+"id": "metrozab",
+"b": "metro",
+"es": "En el metro de Madrid",
+"zh": "看地铁图",
+"ic": "1F687",
+"who": "Pablo",
+"goal": "看地铁图",
+"lv": "A2",
+"t": [
+{
+"es": "¿Sabes ir al zoo en metro?",
+"zh": "你知道坐地铁怎么去动物园吗？",
+"en": "Do you know how to get to the zoo by metro?"
+},
+{
+"es": "Creo que sí. Vamos a mirar el plano.",
+"zh": "我想知道。我们看看地图。",
+"en": "I think so. Let's look at the map.",
+"w": [
+[
+"Creo que si. Vamos a mirar el plano.",
+"“是”要有重音：sí。"
+],
+[
+"Creo que sí. Vamos a mirar la plancha.",
+"plancha 是熨斗，地图是 plano。"
+]
+]
+},
+{
+"es": "Estamos en Sol, línea tres.",
+"zh": "我们在太阳门，三号线。",
+"en": "We're at Sol, line three."
+},
+{
+"es": "Tenemos que cambiar en Plaza de España.",
+"zh": "我们得在西班牙广场换乘。",
+"en": "We have to change at Plaza de España.",
+"w": [
+[
+"Tenemos cambiar en Plaza de España.",
+"“得”是 tenemos que。"
+],
+[
+"Tenemos que cambiamos en Plaza de España.",
+"后面用原形：cambiar。"
+]
+]
+},
+{
+"es": "¿Y después?",
+"zh": "然后呢？",
+"en": "And then?"
+},
+{
+"es": "Después cogemos la línea diez hasta Casa de Campo.",
+"zh": "然后坐十号线到 Casa de Campo。",
+"en": "Then we take line ten to Casa de Campo.",
+"w": [
+[
+"Después cogemos la línea diez desde Casa de Campo.",
+"“坐到”是 hasta。"
+],
+[
+"Después cogimos la línea diez hasta Casa de Campo.",
+"还没坐：cogemos。"
+]
+]
+},
+{
+"es": "¡Qué bien lees el plano!",
+"zh": "你真会看地图！",
+"en": "You read the map so well!"
+},
+{
+"es": "Gracias. En el metro nunca me pierdo.",
+"zh": "谢谢。坐地铁我从不迷路。",
+"en": "Thanks. I never get lost on the metro.",
+"w": [
+[
+"Gracias. En el metro nunca me pierde.",
+"“我迷路”是 me pierdo。"
+],
+[
+"Gracias. En el metro nunca pierdo.",
+"“迷路”要有 me。"
+]
+]
+}
+],
+"e": [
+[
+"Creo que sí.",
+"我想是的。",
+"I think so."
+],
+[
+"Creo que no.",
+"我想不是。",
+"I don't think so."
+],
+[
+"Tenemos que cambiar.",
+"我们得换乘。",
+"We have to change."
+],
+[
+"Hasta… Desde…",
+"到……从……",
+"To… From…"
+]
+],
+"q": [
+[
+"¿Cómo vas a casa de tu mejor amigo?",
+"你怎么去最好朋友的家？",
+"How do you get to your best friend's house?"
+],
+[
+"¿Te has perdido alguna vez?",
+"你迷过路吗？",
+"Have you ever got lost?"
+]
+],
+"note": "先后顺序：primero 首先，después 然后，luego 接着，al final 最后。"
+},
+{
+"id": "trenzab",
+"b": "tren",
+"es": "La estación",
+"zh": "买去塞维利亚的票",
+"ic": "1F686",
+"who": "El empleado",
+"goal": "买票、问时间",
+"lv": "A2",
+"t": [
+{
+"es": "Buenos días. ¿En qué puedo ayudarte?",
+"zh": "早上好。需要什么帮助？",
+"en": "Good morning. How can I help you?"
+},
+{
+"es": "Quería dos billetes para Sevilla.",
+"zh": "我想要两张去塞维利亚的票。",
+"en": "I'd like two tickets to Seville.",
+"w": [
+[
+"Quería dos billetes por Sevilla.",
+"目的地用 para。"
+],
+[
+"Quería dos billetes para Servilleta.",
+"servilleta 是餐巾纸！"
+]
+]
+},
+{
+"es": "¿De ida y vuelta?",
+"zh": "往返票吗？",
+"en": "Return tickets?"
+},
+{
+"es": "No, solo de ida.",
+"zh": "不，只要单程。",
+"en": "No, just one way.",
+"w": [
+[
+"No, solo de vida.",
+"vida 是生活，单程是 ida。"
+],
+[
+"No, sola de ida.",
+"“只”是 solo。"
+]
+]
+},
+{
+"es": "Hay uno a las diez y otro a las doce.",
+"zh": "十点有一班，十二点有一班。",
+"en": "There's one at ten and another at twelve."
+},
+{
+"es": "¿Cuál es más barato?",
+"zh": "哪个更便宜？",
+"en": "Which is cheaper?",
+"w": [
+[
+"¿Cuál es más barata?",
+"tren 是阳性：barato。"
+],
+[
+"¿Cuál es muy barato que otro?",
+"“更便宜”是 más barato。"
+]
+]
+},
+{
+"es": "El de las doce cuesta menos.",
+"zh": "十二点那班便宜。",
+"en": "The twelve o'clock one costs less."
+},
+{
+"es": "Entonces, ese. ¿De qué vía sale?",
+"zh": "那就那班。从几号站台出发？",
+"en": "Then that one. Which platform does it leave from?",
+"w": [
+[
+"Entonces, esa. ¿De qué vía sale?",
+"tren 是阳性：ese。"
+],
+[
+"Entonces, ese. ¿De qué vía salgo?",
+"火车“它出发”：sale。"
+]
+]
+}
+],
+"e": [
+[
+"De ida y vuelta.",
+"往返。",
+"Return."
+],
+[
+"Solo de ida.",
+"单程。",
+"One way."
+],
+[
+"¿Cuál es más barato?",
+"哪个更便宜？",
+"Which is cheaper?"
+],
+[
+"¿De qué vía sale?",
+"从几号站台出发？",
+"Which platform does it leave from?"
+]
+],
+"q": [
+[
+"¿Qué ciudades de España conoces?",
+"你知道西班牙哪些城市？",
+"What Spanish cities do you know?"
+],
+[
+"¿Qué es más rápido: el tren o el autobús?",
+"火车和公交车哪个更快？",
+"Which is faster: the train or the bus?"
+]
+],
+"note": "便宜 barato，贵 caro。más barato que 比……便宜。"
+},
+{
+"id": "taxizab",
+"b": "taxi",
+"es": "En el taxi",
+"zh": "坐出租车",
+"ic": "1F695",
+"who": "El taxista",
+"goal": "聊天、说地址",
+"lv": "A2",
+"t": [
+{
+"es": "¡Buenas! ¿A dónde os llevo?",
+"zh": "你们好！送你们去哪儿？",
+"en": "Hello! Where can I take you?"
+},
+{
+"es": "Al estadio, por favor. Vamos a un partido.",
+"zh": "去体育场，谢谢。我们去看比赛。",
+"en": "To the stadium, please. We're going to a match.",
+"w": [
+[
+"Al estado, por favor. Vamos a un partido.",
+"estado 是“状态、州”，体育场是 estadio。"
+],
+[
+"A la estadio, por favor. Vamos a un partido.",
+"estadio 是阳性：al。"
+]
+]
+},
+{
+"es": "¡Qué bien! ¿Es la primera vez?",
+"zh": "太好了！是第一次吗？",
+"en": "Great! Is it your first time?"
+},
+{
+"es": "No, ya fui el año pasado.",
+"zh": "不是，我去年去过了。",
+"en": "No, I went last year.",
+"w": [
+[
+"No, ya voy el año pasado.",
+"去年：fui。"
+],
+[
+"No, ya fui el año que viene.",
+"el año que viene 是明年。"
+]
+]
+},
+{
+"es": "Hoy hay muchos coches.",
+"zh": "今天车很多。",
+"en": "There are a lot of cars today."
+},
+{
+"es": "¿Vamos a llegar a tiempo?",
+"zh": "我们能准时到吗？",
+"en": "Are we going to get there on time?",
+"w": [
+[
+"¿Vamos a llegar al tiempo?",
+"“准时”是 a tiempo。"
+],
+[
+"¿Vamos a llegamos a tiempo?",
+"vamos a 后面用原形。"
+]
+]
+},
+{
+"es": "Sí, no os preocupéis.",
+"zh": "能，别担心。",
+"en": "Yes, don't worry."
+},
+{
+"es": "Pare aquí, por favor. Ya veo la puerta.",
+"zh": "请停在这儿。我看到大门了。",
+"en": "Stop here, please. I can see the gate.",
+"w": [
+[
+"Para aquí, por favor. Ya veo la puerta.",
+"对司机客气地说：pare。"
+],
+[
+"Pare aquí, por favor. Ya veo la puerto.",
+"puerto 是港口，门是 puerta。"
+]
+]
+}
+],
+"e": [
+[
+"Vamos a llegar a tiempo.",
+"我们会准时到。",
+"We're going to get there on time."
+],
+[
+"Pare aquí, por favor.",
+"请停在这儿。",
+"Stop here, please."
+],
+[
+"El año pasado.",
+"去年。",
+"Last year."
+],
+[
+"Hay muchos coches.",
+"车很多。",
+"There are a lot of cars."
+]
+],
+"q": [
+[
+"¿Cuándo fuiste en taxi la última vez?",
+"你上次坐出租车是什么时候？",
+"When did you last go by taxi?"
+],
+[
+"¿Has estado en un estadio? ¿Cómo es?",
+"你去过体育场吗？是什么样的？",
+"Have you been to a stadium? What's it like?"
+]
+],
+"note": "el año pasado 去年，este año 今年，el año que viene 明年。"
+},
+{
+"id": "avionzab",
+"b": "avion",
+"es": "En el aeropuerto",
+"zh": "在机场",
+"ic": "2708",
+"who": "El tío",
+"goal": "坐飞机",
+"lv": "A2",
+"t": [
+{
+"es": "¿Es tu maleta esta?",
+"zh": "这是你的箱子吗？",
+"en": "Is this your suitcase?"
+},
+{
+"es": "No, la mía es la azul.",
+"zh": "不是，我的是蓝色的。",
+"en": "No, mine is the blue one.",
+"w": [
+[
+"No, la mi es la azul.",
+"单独说“我的”：la mía。"
+],
+[
+"No, el mío es el azul.",
+"maleta 是阴性：la mía。"
+]
+]
+},
+{
+"es": "Pesa mucho. ¿Qué llevas dentro?",
+"zh": "好重。里面装了什么？",
+"en": "It's very heavy. What have you got in it?"
+},
+{
+"es": "Regalos para mis abuelos y algunos libros.",
+"zh": "给爷爷奶奶的礼物和几本书。",
+"en": "Presents for my grandparents and some books.",
+"w": [
+[
+"Regalos para mis abuelos y algunas libros.",
+"libros 是阳性：algunos。"
+],
+[
+"Regalas para mis abuelos y algunos libros.",
+"礼物是 regalos。"
+]
+]
+},
+{
+"es": "Tu avión sale a las cuatro.",
+"zh": "你的飞机四点起飞。",
+"en": "Your plane leaves at four."
+},
+{
+"es": "Entonces tenemos dos horas. ¿Comemos algo?",
+"zh": "那我们有两个小时。吃点东西吧？",
+"en": "Then we have two hours. Shall we eat something?",
+"w": [
+[
+"Entonces tenemos dos horas. ¿Comemos nada?",
+"这里用 algo。"
+],
+[
+"Entonces tenemos dos horas. ¿Comimos algo?",
+"现在提议：comemos。"
+]
+]
+},
+{
+"es": "Buena idea. ¿Tienes tu pasaporte?",
+"zh": "好主意。护照带了吗？",
+"en": "Good idea. Do you have your passport?"
+},
+{
+"es": "Sí, lo tiene mi madre en el bolso.",
+"zh": "带了，在妈妈包里。",
+"en": "Yes, my mum has it in her bag.",
+"w": [
+[
+"Sí, la tiene mi madre en el bolso.",
+"pasaporte 是阳性：lo。"
+],
+[
+"Sí, lo tengo mi madre en el bolso.",
+"妈妈“她有”：tiene。"
+]
+]
+}
+],
+"e": [
+[
+"La mía es la azul.",
+"我的是蓝色的。",
+"Mine is the blue one."
+],
+[
+"Pesa mucho.",
+"很重。",
+"It's very heavy."
+],
+[
+"¿Comemos algo?",
+"吃点东西吧？",
+"Shall we eat something?"
+],
+[
+"Sale a las cuatro.",
+"四点出发。",
+"It leaves at four."
+]
+],
+"q": [
+[
+"¿Qué llevas en la maleta cuando viajas?",
+"旅行时你箱子里带什么？",
+"What do you take in your suitcase when you travel?"
+],
+[
+"¿A qué país quieres viajar? ¿Por qué?",
+"你想去哪个国家旅行？为什么？",
+"What country do you want to travel to? Why?"
+]
+],
+"note": "单独说“我的”：el mío, la mía；“你的”：el tuyo, la tuya。"
+},
+{
+"id": "hotelzab",
+"b": "hotel",
+"es": "En el hotel",
+"zh": "住酒店",
+"ic": "1F3E8",
+"who": "El recepcionista",
+"goal": "住酒店的问题",
+"lv": "A2",
+"t": [
+{
+"es": "Buenas tardes. ¿Algún problema?",
+"zh": "下午好。有什么问题吗？",
+"en": "Good afternoon. Any problems?"
+},
+{
+"es": "Sí, la luz del baño no funciona.",
+"zh": "有，浴室的灯坏了。",
+"en": "Yes, the bathroom light doesn't work.",
+"w": [
+[
+"Sí, el luz del baño no funciona.",
+"luz 是阴性：la。"
+],
+[
+"Sí, la luz del baño no trabaja.",
+"机器“工作”用 funcionar。"
+]
+]
+},
+{
+"es": "¿Cuál es tu habitación?",
+"zh": "你是哪个房间？",
+"en": "Which is your room?"
+},
+{
+"es": "La ciento cinco, en el primer piso.",
+"zh": "一〇五，在一楼（二层）。",
+"en": "One hundred and five, on the first floor.",
+"w": [
+[
+"La ciento cinco, en el primero piso.",
+"阳性名词前用 primer。"
+],
+[
+"La cien cinco, en el primer piso.",
+"一百零五：ciento cinco。"
+]
+]
+},
+{
+"es": "Lo arreglamos enseguida.",
+"zh": "我们马上修。",
+"en": "We'll fix it right away."
+},
+{
+"es": "Gracias. ¿Hay toallas para la piscina?",
+"zh": "谢谢。有泳池用的毛巾吗？",
+"en": "Thank you. Are there towels for the pool?",
+"w": [
+[
+"Gracias. ¿Hay tortillas para la piscina?",
+"tortillas 是蛋饼，毛巾是 toallas！"
+],
+[
+"Gracias. ¿Están toallas para la piscina?",
+"“有没有”用 hay。"
+]
+]
+},
+{
+"es": "Sí, puedes cogerlas aquí.",
+"zh": "有，在这儿拿。",
+"en": "Yes, you can get them here."
+},
+{
+"es": "Perfecto. Este hotel me gusta mucho.",
+"zh": "太好了。我很喜欢这家酒店。",
+"en": "Perfect. I like this hotel a lot.",
+"w": [
+[
+"Perfecto. Esta hotel me gusta mucho.",
+"hotel 是阳性：este。"
+],
+[
+"Perfecto. Este hotel me gusto mucho.",
+"喜欢它：me gusta。"
+]
+]
+}
+],
+"e": [
+[
+"La luz no funciona.",
+"灯坏了。",
+"The light doesn't work."
+],
+[
+"En el primer piso.",
+"在一楼（二层）。",
+"On the first floor."
+],
+[
+"¿Hay toallas?",
+"有毛巾吗？",
+"Are there towels?"
+],
+[
+"Enseguida.",
+"马上。",
+"Right away."
+]
+],
+"q": [
+[
+"¿En qué hotel has dormido? ¿Qué te gustó?",
+"你住过哪家酒店？喜欢什么？",
+"What hotel have you slept in? What did you like?"
+],
+[
+"¿Qué prefieres: un hotel con piscina o en la playa?",
+"你喜欢有泳池的酒店还是海边的？",
+"What do you prefer: a hotel with a pool or on the beach?"
+]
+],
+"note": "机器坏了说 no funciona，不能说 no trabaja（人不工作）。"
+},
+{
+"id": "autobuszab",
+"b": "autobus",
+"es": "En la parada",
+"zh": "告诉别人坐哪路车",
+"ic": "1F68F",
+"who": "Un señor",
+"goal": "问车、帮别人",
+"lv": "A2",
+"t": [
+{
+"es": "Perdona, ¿este autobús va al hospital?",
+"zh": "请问，这辆车去医院吗？",
+"en": "Excuse me, does this bus go to the hospital?"
+},
+{
+"es": "No, tiene que coger el siete.",
+"zh": "不去，您得坐七路。",
+"en": "No, you have to take the seven.",
+"w": [
+[
+"No, tiene que cojo el siete.",
+"后面用原形：coger。"
+],
+[
+"No, tiene coger el siete.",
+"“得”是 tiene que。"
+]
+]
+},
+{
+"es": "¿Y dónde para?",
+"zh": "在哪儿停？",
+"en": "And where does it stop?"
+},
+{
+"es": "Enfrente, al otro lado de la calle.",
+"zh": "对面，街的另一边。",
+"en": "Opposite, on the other side of the street.",
+"w": [
+[
+"Enfrente, al otra lado de la calle.",
+"lado 是阳性：otro。"
+],
+[
+"Enfrente, al otro lado del calle.",
+"calle 是阴性：de la。"
+]
+]
+},
+{
+"es": "¿Tarda mucho?",
+"zh": "要等很久吗？",
+"en": "Does it take long?"
+},
+{
+"es": "No, pasa cada quince minutos.",
+"zh": "不久，每十五分钟一班。",
+"en": "No, it comes every fifteen minutes.",
+"w": [
+[
+"No, pasa cada quince minuto.",
+"十五分钟：minutos。"
+],
+[
+"No, pesa cada quince minutos.",
+"pesar 是称重，经过是 pasar。"
+]
+]
+},
+{
+"es": "Muchas gracias por tu ayuda.",
+"zh": "谢谢你的帮助。",
+"en": "Thank you very much for your help."
+},
+{
+"es": "De nada. ¡Que tenga un buen día!",
+"zh": "不客气。祝您今天愉快！",
+"en": "You're welcome. Have a nice day!",
+"w": [
+[
+"De nada. ¡Que tiene un buen día!",
+"祝福用固定说法：que tenga。"
+],
+[
+"De nada. ¡Que tenga una buena día!",
+"día 是阳性：un buen día。"
+]
+]
+}
+],
+"e": [
+[
+"Tiene que coger el siete.",
+"您得坐七路。",
+"You have to take the seven."
+],
+[
+"Al otro lado de la calle.",
+"在街的另一边。",
+"On the other side of the street."
+],
+[
+"Cada quince minutos.",
+"每十五分钟。",
+"Every fifteen minutes."
+],
+[
+"¡Que tenga un buen día!",
+"祝您今天愉快！",
+"Have a nice day!"
+]
+],
+"q": [
+[
+"¿Qué autobús pasa por tu casa? ¿A dónde va?",
+"哪路车经过你家？去哪儿？",
+"Which bus goes past your home? Where does it go?"
+],
+[
+"Explica a un señor cómo ir a la farmacia.",
+"告诉一位先生怎么去药店。",
+"Explain to a man how to get to the pharmacy."
+]
+],
+"note": "对不认识的大人用 usted：tiene que…；对朋友用 tú：tienes que…"
+},
+{
+"id": "perdidozab",
+"b": "perdido",
+"es": "Objetos perdidos",
+"zh": "东西丢了",
+"ic": "1F392",
+"who": "El conserje",
+"goal": "描述丢的东西",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. ¿Qué has perdido?",
+"zh": "你好。你丢了什么？",
+"en": "Hello. What have you lost?"
+},
+{
+"es": "He perdido mi chaqueta verde.",
+"zh": "我丢了绿色外套。",
+"en": "I've lost my green jacket.",
+"w": [
+[
+"He perder mi chaqueta verde.",
+"he 后面用分词：perdido。"
+],
+[
+"He perdido mi chaqueta verda.",
+"verde 不变。"
+]
+]
+},
+{
+"es": "¿Cuándo la perdiste?",
+"zh": "什么时候丢的？",
+"en": "When did you lose it?"
+},
+{
+"es": "Ayer por la tarde, en el patio.",
+"zh": "昨天下午，在操场上。",
+"en": "Yesterday afternoon, in the playground.",
+"w": [
+[
+"Ayer por el tarde, en el patio.",
+"tarde 是阴性：la。"
+],
+[
+"Mañana por la tarde, en el patio.",
+"mañana 是明天。"
+]
+]
+},
+{
+"es": "¿Tiene algo especial?",
+"zh": "有什么特别的吗？",
+"en": "Is there anything special about it?"
+},
+{
+"es": "Sí, tiene un botón rojo y mi nombre dentro.",
+"zh": "有，有一颗红扣子，里面写着我的名字。",
+"en": "Yes, it has a red button and my name inside.",
+"w": [
+[
+"Sí, tiene un botón roja y mi nombre dentro.",
+"botón 是阳性：rojo。"
+],
+[
+"Sí, tiene un balón rojo y mi nombre dentro.",
+"balón 是球，扣子是 botón。"
+]
+]
+},
+{
+"es": "¡Creo que está aquí!",
+"zh": "我想在这儿！",
+"en": "I think it's here!"
+},
+{
+"es": "¡Es esa! Muchas gracias. Hace mucho frío.",
+"zh": "就是那件！非常感谢。天好冷。",
+"en": "That's the one! Thank you so much. It's very cold.",
+"w": [
+[
+"¡Es ese! Muchas gracias. Hace mucho frío.",
+"chaqueta 是阴性：esa。"
+],
+[
+"¡Es esa! Muchas gracias. Es mucho frío.",
+"天气用 hace。"
+]
+]
+}
+],
+"e": [
+[
+"He perdido…",
+"我丢了……",
+"I've lost…"
+],
+[
+"Ayer por la tarde.",
+"昨天下午。",
+"Yesterday afternoon."
+],
+[
+"Tiene mi nombre dentro.",
+"里面有我的名字。",
+"It has my name inside."
+],
+[
+"¡Es esa!",
+"就是那个！",
+"That's the one!"
+]
+],
+"q": [
+[
+"¿Qué ropa llevas hoy? Descríbela.",
+"你今天穿什么？描述一下。",
+"What are you wearing today? Describe it."
+],
+[
+"¿Cuál es la última cosa que perdiste?",
+"你最近丢的东西是什么？",
+"What's the last thing you lost?"
+]
+],
+"note": "por la mañana 早上，por la tarde 下午，por la noche 晚上。"
+},
+{
+"id": "devolverzab",
+"b": "devolver",
+"es": "Devolver una compra",
+"zh": "退换东西",
+"ic": "1F45F",
+"who": "El dependiente",
+"goal": "换东西",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. ¿Te puedo ayudar?",
+"zh": "你好。需要帮忙吗？",
+"en": "Hello. Can I help you?"
+},
+{
+"es": "Sí. Ayer compré este juego y no funciona.",
+"zh": "是的。我昨天买的这个游戏坏了。",
+"en": "Yes. I bought this game yesterday and it doesn't work.",
+"w": [
+[
+"Sí. Ayer compro este juego y no funciona.",
+"昨天：compré。"
+],
+[
+"Sí. Ayer compré esta juego y no funciona.",
+"juego 是阳性：este。"
+]
+]
+},
+{
+"es": "Vaya. ¿Tienes el tique?",
+"zh": "哎呀。有小票吗？",
+"en": "Oh dear. Do you have the receipt?"
+},
+{
+"es": "Sí, está dentro de la caja.",
+"zh": "有，在盒子里。",
+"en": "Yes, it's in the box.",
+"w": [
+[
+"Sí, está dentro la caja.",
+"“在……里面”是 dentro de。"
+],
+[
+"Sí, está dentro de la casa.",
+"casa 是房子，盒子是 caja。"
+]
+]
+},
+{
+"es": "¿Quieres otro igual o el dinero?",
+"zh": "想要一个一样的还是退钱？",
+"en": "Do you want another one the same, or the money?"
+},
+{
+"es": "Otro igual, por favor. Me gusta mucho.",
+"zh": "一样的，谢谢。我很喜欢。",
+"en": "Another one the same, please. I like it a lot.",
+"w": [
+[
+"Otra igual, por favor. Me gusta mucho.",
+"juego 是阳性：otro。"
+],
+[
+"Otro iguales, por favor. Me gusta mucho.",
+"一个：igual。"
+]
+]
+},
+{
+"es": "Aquí tienes. Este sí funciona.",
+"zh": "给你。这个是好的。",
+"en": "Here you are. This one does work."
+},
+{
+"es": "Gracias. ¡Voy a jugar esta tarde!",
+"zh": "谢谢。我今天下午就要玩！",
+"en": "Thank you. I'm going to play this afternoon!",
+"w": [
+[
+"Gracias. ¡Voy a juego esta tarde!",
+"voy a 后面用原形。"
+],
+[
+"Gracias. ¡Voy a jugar este tarde!",
+"tarde 是阴性：esta。"
+]
+]
+}
+],
+"e": [
+[
+"No funciona.",
+"坏了。",
+"It doesn't work."
+],
+[
+"Lo compré ayer.",
+"我昨天买的。",
+"I bought it yesterday."
+],
+[
+"Otro igual.",
+"一个一样的。",
+"Another one the same."
+],
+[
+"Dentro de la caja.",
+"在盒子里。",
+"In the box."
+]
+],
+"q": [
+[
+"¿Qué compraste la última vez? ¿Cuánto costó?",
+"你上次买了什么？多少钱？",
+"What did you buy last time? How much was it?"
+],
+[
+"¿Dónde te gusta comprar?",
+"你喜欢在哪儿买东西？",
+"Where do you like to shop?"
+]
+],
+"note": "买东西要留好小票（tique），坏了才能换。"
+},
+{
+"id": "medicozab",
+"b": "medico",
+"es": "En el médico",
+"zh": "嗓子疼，看医生",
+"ic": "1FA79",
+"who": "El médico",
+"goal": "看医生",
+"lv": "A2",
+"t": [
+{
+"es": "¿Desde cuándo te duele la garganta?",
+"zh": "嗓子从什么时候开始疼的？",
+"en": "How long has your throat been hurting?"
+},
+{
+"es": "Desde ayer. Y también tengo tos.",
+"zh": "从昨天。我还咳嗽。",
+"en": "Since yesterday. And I have a cough too.",
+"w": [
+[
+"Hasta ayer. Y también tengo tos.",
+"“从……开始”是 desde。"
+],
+[
+"Desde ayer. Y también soy tos.",
+"“咳嗽”用 tengo tos。"
+]
+]
+},
+{
+"es": "Abre la boca y di «aaa».",
+"zh": "张开嘴，说“啊”。",
+"en": "Open your mouth and say “aaah”."
+},
+{
+"es": "Aaa… ¿Está muy roja?",
+"zh": "啊……很红吗？",
+"en": "Aaah… Is it very red?",
+"w": [
+[
+"Aaa… ¿Es muy roja?",
+"现在的状态用 está。"
+],
+[
+"Aaa… ¿Está muy rojo?",
+"garganta 是阴性：roja。"
+]
+]
+},
+{
+"es": "Un poco. Tienes que beber mucha agua.",
+"zh": "有一点。你得多喝水。",
+"en": "A little. You have to drink lots of water."
+},
+{
+"es": "¿Puedo ir a la piscina mañana?",
+"zh": "我明天可以去游泳吗？",
+"en": "Can I go to the pool tomorrow?",
+"w": [
+[
+"¿Puedo voy a la piscina mañana?",
+"puedo 后面用原形：ir。"
+],
+[
+"¿Puedo ir a la piscina ayer?",
+"是明天：mañana。"
+]
+]
+},
+{
+"es": "No, mejor la semana que viene.",
+"zh": "不行，最好下个星期。",
+"en": "No, better next week."
+},
+{
+"es": "Vale. Hoy me quedo en casa.",
+"zh": "好。我今天待在家里。",
+"en": "OK. I'll stay at home today.",
+"w": [
+[
+"Vale. Hoy me queda en casa.",
+"“我留下”是 me quedo。"
+],
+[
+"Vale. Hoy me quedo a casa.",
+"“在家”是 en casa。"
+]
+]
+}
+],
+"e": [
+[
+"Desde ayer.",
+"从昨天开始。",
+"Since yesterday."
+],
+[
+"Tengo tos.",
+"我咳嗽。",
+"I have a cough."
+],
+[
+"La semana que viene.",
+"下个星期。",
+"Next week."
+],
+[
+"Me quedo en casa.",
+"我待在家里。",
+"I'm staying at home."
+]
+],
+"q": [
+[
+"¿Qué te dijo el médico la última vez?",
+"上次医生对你说了什么？",
+"What did the doctor tell you last time?"
+],
+[
+"¿Qué tienes que hacer para estar sano?",
+"为了健康你得做什么？",
+"What do you have to do to be healthy?"
+]
+],
+"note": "从 desde，到 hasta：desde ayer hasta hoy。这里只练语言，不舒服要告诉大人。"
+},
+{
+"id": "libroszab",
+"b": "libros",
+"es": "Recomendar un libro",
+"zh": "推荐一本书",
+"ic": "1F409",
+"who": "El bibliotecario",
+"goal": "推荐书",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has terminado el libro?",
+"zh": "书看完了吗？",
+"en": "Have you finished the book?"
+},
+{
+"es": "Sí, lo terminé anoche. ¡Es genial!",
+"zh": "看完了，昨晚看完的。太棒了！",
+"en": "Yes, I finished it last night. It's great!",
+"w": [
+[
+"Sí, lo terminó anoche. ¡Es genial!",
+"“我看完了”是 terminé。"
+],
+[
+"Sí, la terminé anoche. ¡Es genial!",
+"libro 是阳性：lo。"
+]
+]
+},
+{
+"es": "¿De qué trata?",
+"zh": "讲的是什么？",
+"en": "What's it about?"
+},
+{
+"es": "De un niño que habla con los animales.",
+"zh": "讲一个会和动物说话的男孩。",
+"en": "A boy who talks to animals.",
+"w": [
+[
+"De un niño quien habla con los animales.",
+"这里用 que。"
+],
+[
+"De un niño que hablo con los animales.",
+"男孩“他说”：habla。"
+]
+]
+},
+{
+"es": "¿Es más corto que este?",
+"zh": "比这本短吗？",
+"en": "Is it shorter than this one?"
+},
+{
+"es": "Sí, y tiene más dibujos.",
+"zh": "对，而且图画更多。",
+"en": "Yes, and it has more pictures.",
+"w": [
+[
+"Sí, y tiene mas dibujos.",
+"“更多”要有重音：más。"
+],
+[
+"Sí, y tiene muy dibujos.",
+"“更多”是 más。"
+]
+]
+},
+{
+"es": "¿Quieres llevarte otro?",
+"zh": "想再借一本吗？",
+"en": "Do you want to take another one?"
+},
+{
+"es": "Sí, el segundo de la serie, por favor.",
+"zh": "想，这个系列的第二本，谢谢。",
+"en": "Yes, the second in the series, please.",
+"w": [
+[
+"Sí, la segunda de la serie, por favor.",
+"libro 是阳性：el segundo。"
+],
+[
+"Sí, el según de la serie, por favor.",
+"según 是“根据”，第二是 segundo。"
+]
+]
+}
+],
+"e": [
+[
+"Lo terminé anoche.",
+"我昨晚看完的。",
+"I finished it last night."
+],
+[
+"Trata de un niño que…",
+"讲的是一个……的男孩",
+"It's about a boy who…"
+],
+[
+"Tiene muchos dibujos.",
+"有很多图画。",
+"It has lots of pictures."
+],
+[
+"El segundo de la serie.",
+"系列的第二本。",
+"The second in the series."
+]
+],
+"q": [
+[
+"¿Qué libro has leído este mes?",
+"这个月你读了什么书？",
+"What book have you read this month?"
+],
+[
+"¿De qué trata tu libro favorito?",
+"你最喜欢的书讲什么？",
+"What's your favourite book about?"
+]
+],
+"note": "“讲的是……”用 trata de。un niño que habla：que 把两句话连起来。"
+},
+{
+"id": "mascotazab",
+"b": "mascota",
+"es": "Pedir un favor",
+"zh": "请邻居帮忙",
+"ic": "1F422",
+"who": "Un vecino",
+"goal": "请人帮忙照顾",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. ¿Os vais de vacaciones?",
+"zh": "你好。你们要去度假吗？",
+"en": "Hello. Are you going on holiday?"
+},
+{
+"es": "Sí, nos vamos mañana a la playa.",
+"zh": "对，我们明天去海边。",
+"en": "Yes, we're leaving for the beach tomorrow.",
+"w": [
+[
+"Sí, se vamos mañana a la playa.",
+"“我们”是 nos vamos。"
+],
+[
+"Sí, nos vamos mañana en la playa.",
+"“去”用 a。"
+]
+]
+},
+{
+"es": "¿Y las tortugas?",
+"zh": "那乌龟呢？",
+"en": "And the turtles?"
+},
+{
+"es": "¿Puede darles de comer usted?",
+"zh": "您能喂它们吗？",
+"en": "Could you feed them?",
+"w": [
+[
+"¿Puede darle de comer usted?",
+"两只乌龟：les。"
+],
+[
+"¿Puede comerlas usted?",
+"这是请他吃掉乌龟！"
+]
+]
+},
+{
+"es": "Claro. ¿Cuántas veces al día?",
+"zh": "当然。一天几次？",
+"en": "Of course. How many times a day?"
+},
+{
+"es": "Solo una vez, por la mañana.",
+"zh": "只要一次，早上。",
+"en": "Just once, in the morning.",
+"w": [
+[
+"Solo un vez, por la mañana.",
+"vez 是阴性：una。"
+],
+[
+"Solo una veces, por la mañana.",
+"一次：vez。"
+]
+]
+},
+{
+"es": "Muy fácil. ¿Dónde está la comida?",
+"zh": "很简单。吃的在哪儿？",
+"en": "Very easy. Where's the food?"
+},
+{
+"es": "Se la traigo ahora mismo.",
+"zh": "我马上给您拿来。",
+"en": "I'll bring it to you right now.",
+"w": [
+[
+"Le la traigo ahora mismo.",
+"le + la 变成 se la。"
+],
+[
+"Se lo traigo ahora mismo.",
+"comida 是阴性：la。"
+]
+]
+}
+],
+"e": [
+[
+"Nos vamos mañana.",
+"我们明天走。",
+"We're leaving tomorrow."
+],
+[
+"Una vez al día.",
+"一天一次。",
+"Once a day."
+],
+[
+"Dos veces al día.",
+"一天两次。",
+"Twice a day."
+],
+[
+"Ahora mismo.",
+"马上。",
+"Right now."
+]
+],
+"q": [
+[
+"¿Cuántas veces al día comes?",
+"你一天吃几顿？",
+"How many times a day do you eat?"
+],
+[
+"¿Quién cuida de tu casa cuando viajas?",
+"你们旅行时谁照看家？",
+"Who looks after your home when you travel?"
+]
+],
+"note": "一次 una vez，两次 dos veces，三次 tres veces，很多次 muchas veces。"
+},
+{
+"id": "ropazab",
+"b": "ropa",
+"es": "Comprar ropa",
+"zh": "买衣服试尺码",
+"ic": "1F455",
+"who": "El dependiente",
+"goal": "试衣服",
+"lv": "A2",
+"t": [
+{
+"es": "¿Te gusta esta sudadera?",
+"zh": "喜欢这件卫衣吗？",
+"en": "Do you like this sweatshirt?"
+},
+{
+"es": "Sí, pero prefiero la gris.",
+"zh": "喜欢，不过我更喜欢灰色那件。",
+"en": "Yes, but I prefer the grey one.",
+"w": [
+[
+"Sí, pero prefiero el gris.",
+"sudadera 是阴性：la。"
+],
+[
+"Sí, pero prefiere la gris.",
+"“我更喜欢”是 prefiero。"
+]
+]
+},
+{
+"es": "¿Qué talla tienes?",
+"zh": "你穿几号？",
+"en": "What size are you?"
+},
+{
+"es": "Creo que la doce. ¿Me la puedo probar?",
+"zh": "我想是十二号。可以试试吗？",
+"en": "I think a twelve. Can I try it on?",
+"w": [
+[
+"Creo que la doce. ¿Me lo puedo probar?",
+"sudadera 是阴性：la。"
+],
+[
+"Creo que la doce. ¿Me la puedo pruebo?",
+"puedo 后面用原形。"
+]
+]
+},
+{
+"es": "Claro. ¿Cómo te queda?",
+"zh": "当然。合身吗？",
+"en": "Of course. How does it fit?"
+},
+{
+"es": "Me queda un poco grande.",
+"zh": "有点大。",
+"en": "It's a bit big on me.",
+"w": [
+[
+"Me quedo un poco grande.",
+"说衣服：me queda。"
+],
+[
+"Me queda una poco grande.",
+"固定说 un poco。"
+]
+]
+},
+{
+"es": "Aquí tienes la diez.",
+"zh": "这是十号。",
+"en": "Here's a ten."
+},
+{
+"es": "Esta me queda perfecta. ¡Me la llevo!",
+"zh": "这件正合适。我要了！",
+"en": "This one fits perfectly. I'll take it!",
+"w": [
+[
+"Esta me queda perfecto. ¡Me la llevo!",
+"阴性：perfecta。"
+],
+[
+"Esta me queda perfecta. ¡Me la llamo!",
+"llamo 是“叫”，“买走”是 me la llevo。"
+]
+]
+}
+],
+"e": [
+[
+"Me queda grande.",
+"我穿着大。",
+"It's too big for me."
+],
+[
+"Me queda pequeño.",
+"我穿着小。",
+"It's too small for me."
+],
+[
+"¿Me la puedo probar?",
+"我可以试试吗？",
+"Can I try it on?"
+],
+[
+"¡Me la llevo!",
+"我要了！",
+"I'll take it!"
+]
+],
+"q": [
+[
+"¿Qué ropa compraste la última vez?",
+"你上次买了什么衣服？",
+"What clothes did you buy last time?"
+],
+[
+"¿Qué te pones para una fiesta?",
+"去派对你穿什么？",
+"What do you wear to a party?"
+]
+],
+"note": "Me lo llevo（阳性）、Me la llevo（阴性）：买东西决定时说的“我要了”。"
+},
+{
+"id": "farmaciazab",
+"b": "farmacia",
+"es": "En la farmacia",
+"zh": "去药店",
+"ic": "1F48A",
+"who": "El farmacéutico",
+"goal": "买创可贴",
+"lv": "A2",
+"t": [
+{
+"es": "Hola. ¿Qué te ha pasado?",
+"zh": "你好。你怎么了？",
+"en": "Hello. What's happened to you?"
+},
+{
+"es": "Me he cortado el dedo con un papel.",
+"zh": "我被纸割破了手指。",
+"en": "I've cut my finger on a piece of paper.",
+"w": [
+[
+"Me he cortado mi dedo con un papel.",
+"身体部位用 el：el dedo。"
+],
+[
+"Me he cortado el dado con un papel.",
+"dado 是骰子，手指是 dedo。"
+]
+]
+},
+{
+"es": "¿Lo has lavado con agua?",
+"zh": "用水洗过吗？",
+"en": "Have you washed it with water?"
+},
+{
+"es": "Sí, y ya no sale sangre.",
+"zh": "洗了，已经不流血了。",
+"en": "Yes, and it's not bleeding any more.",
+"w": [
+[
+"Sí, y todavía no sale sangre.",
+"“不再”是 ya no。"
+],
+[
+"Sí, y ya no salgo sangre.",
+"血“它流出”：sale。"
+]
+]
+},
+{
+"es": "Muy bien. ¿Grandes o pequeñas, las tiritas?",
+"zh": "很好。创可贴要大的还是小的？",
+"en": "Very good. Large or small plasters?"
+},
+{
+"es": "Pequeñas. ¿Las hay de colores?",
+"zh": "小的。有彩色的吗？",
+"en": "Small. Are there coloured ones?",
+"w": [
+[
+"Pequeños. ¿Las hay de colores?",
+"tiritas 是阴性：pequeñas。"
+],
+[
+"Pequeñas. ¿Las son de colores?",
+"“有”用 hay。"
+]
+]
+},
+{
+"es": "Sí, estas tienen animales.",
+"zh": "有，这些上面有动物。",
+"en": "Yes, these have animals on them."
+},
+{
+"es": "¡Qué chulas! Mi madre paga ahora.",
+"zh": "真好看！我妈妈来付钱。",
+"en": "They're cool! My mum's going to pay.",
+"w": [
+[
+"¡Qué chulos! Mi madre paga ahora.",
+"tiritas 是阴性：chulas。"
+],
+[
+"¡Qué chulas! Mi madre pega ahora.",
+"pegar 是打或粘，付钱是 pagar。"
+]
+]
+}
+],
+"e": [
+[
+"Me he cortado.",
+"我割伤了。",
+"I've cut myself."
+],
+[
+"Ya no sale sangre.",
+"已经不流血了。",
+"It's not bleeding any more."
+],
+[
+"Una caja de tiritas.",
+"一盒创可贴。",
+"A box of plasters."
+],
+[
+"¡Qué chulas!",
+"真好看！",
+"They're cool!"
+]
+],
+"q": [
+[
+"¿Qué haces si te cortas un dedo?",
+"割破手指你怎么办？",
+"What do you do if you cut your finger?"
+],
+[
+"¿Qué cosas se venden en una farmacia?",
+"药店卖什么东西？",
+"What things are sold in a pharmacy?"
+]
+],
+"note": "去药店要和大人一起。me duele el dedo：身体部位前用 el / la，不用 mi。"
+},
+{
+"id": "correoszab",
+"b": "correos",
+"es": "En Correos",
+"zh": "寄信",
+"ic": "2709",
+"who": "El empleado",
+"goal": "寄信",
+"lv": "A2",
+"t": [
+{
+"es": "Buenos días. ¿Es para España?",
+"zh": "早上好。是寄国内（西班牙）的吗？",
+"en": "Good morning. Is it for Spain?"
+},
+{
+"es": "No, es para mis tíos de China.",
+"zh": "不，寄给我在中国的叔叔阿姨。",
+"en": "No, it's for my aunt and uncle in China.",
+"w": [
+[
+"No, es por mis tíos de China.",
+"“给”用 para。"
+],
+[
+"No, es para mi tíos de China.",
+"tíos 是复数：mis。"
+]
+]
+},
+{
+"es": "Tienes que poner un sello.",
+"zh": "你得贴一张邮票。",
+"en": "You have to put a stamp on it."
+},
+{
+"es": "¿Dónde lo pongo?",
+"zh": "贴在哪儿？",
+"en": "Where do I put it?",
+"w": [
+[
+"¿Dónde la pongo?",
+"sello 是阳性：lo。"
+],
+[
+"¿Dónde lo pone?",
+"“我贴”是 pongo。"
+]
+]
+},
+{
+"es": "Arriba, a la derecha.",
+"zh": "右上角。",
+"en": "At the top, on the right."
+},
+{
+"es": "¿Y la dirección va aquí abajo?",
+"zh": "地址写在下面这里吗？",
+"en": "And does the address go down here?",
+"w": [
+[
+"¿Y el dirección va aquí abajo?",
+"dirección 是阴性：la。"
+],
+[
+"¿Y la dirección voy aquí abajo?",
+"地址“它写在”：va。"
+]
+]
+},
+{
+"es": "Exacto. Tarda unos diez días.",
+"zh": "对。大概要十天。",
+"en": "Exactly. It takes about ten days."
+},
+{
+"es": "Muy bien. Es una sorpresa para mi tía.",
+"zh": "很好。这是给我阿姨的惊喜。",
+"en": "Very good. It's a surprise for my aunt.",
+"w": [
+[
+"Muy bien. Es una sorpresa para mi tío.",
+"阿姨是 tía。"
+],
+[
+"Muy bien. Es un sorpresa para mi tía.",
+"sorpresa 是阴性：una。"
+]
+]
+}
+],
+"e": [
+[
+"Un sello, por favor.",
+"一张邮票，谢谢。",
+"A stamp, please."
+],
+[
+"Arriba. Abajo.",
+"上面。下面。",
+"At the top. At the bottom."
+],
+[
+"Tarda diez días.",
+"要十天。",
+"It takes ten days."
+],
+[
+"Es una sorpresa.",
+"是个惊喜。",
+"It's a surprise."
+]
+],
+"q": [
+[
+"¿A quién quieres escribir una carta?",
+"你想给谁写信？",
+"Who do you want to write a letter to?"
+],
+[
+"Di tu dirección en español.",
+"用西班牙语说你的地址。",
+"Say your address in Spanish."
+]
+],
+"note": "tardar 是“花时间”：Tarda diez días。¿Cuánto tarda? 要多久？"
+},
+{
+"id": "cumplezab",
+"b": "cumple",
+"es": "La fiesta de cumpleaños",
+"zh": "生日派对的邀请",
+"ic": "1F382",
+"who": "Pablo",
+"goal": "邀请和送礼",
+"lv": "A2",
+"t": [
+{
+"es": "¿Vas a venir a mi fiesta el sábado?",
+"zh": "星期六你来我的派对吗？",
+"en": "Are you going to come to my party on Saturday?"
+},
+{
+"es": "¡Claro! ¿A qué hora empieza?",
+"zh": "当然！几点开始？",
+"en": "Of course! What time does it start?",
+"w": [
+[
+"¡Claro! ¿A qué hora empiezo?",
+"派对“它开始”：empieza。"
+],
+[
+"¡Claro! ¿A qué horas empieza?",
+"问几点：a qué hora。"
+]
+]
+},
+{
+"es": "A las cinco, en mi casa.",
+"zh": "五点，在我家。",
+"en": "At five, at my house."
+},
+{
+"es": "¿Qué te gustaría de regalo?",
+"zh": "你想要什么礼物？",
+"en": "What would you like as a present?",
+"w": [
+[
+"¿Qué te gustaría en regalo?",
+"固定说 de regalo。"
+],
+[
+"¿Qué te gustarías de regalo?",
+"说 te gustaría。"
+]
+]
+},
+{
+"es": "No hace falta, pero me gustan los puzles.",
+"zh": "不用，不过我喜欢拼图。",
+"en": "There's no need, but I like puzzles."
+},
+{
+"es": "¡Perfecto! Ya sé qué voy a comprar.",
+"zh": "太好了！我知道买什么了。",
+"en": "Perfect! Now I know what I'm going to buy.",
+"w": [
+[
+"¡Perfecto! Ya conozco qué voy a comprar.",
+"“知道”是 sé。"
+],
+[
+"¡Perfecto! Ya sé qué voy a compro.",
+"voy a 后面用原形。"
+]
+]
+},
+{
+"es": "Van a venir quince amigos.",
+"zh": "会来十五个朋友。",
+"en": "Fifteen friends are coming."
+},
+{
+"es": "¡Cuántos! Va a ser muy divertido.",
+"zh": "这么多！一定很好玩。",
+"en": "So many! It's going to be great fun.",
+"w": [
+[
+"¡Cuántas! Va a ser muy divertido.",
+"amigos 是阳性：cuántos。"
+],
+[
+"¡Cuántos! Va a estar muy divertida.",
+"说派对会怎样：va a ser divertido。"
+]
+]
+}
+],
+"e": [
+[
+"¿A qué hora empieza?",
+"几点开始？",
+"What time does it start?"
+],
+[
+"¿Qué te gustaría?",
+"你想要什么？",
+"What would you like?"
+],
+[
+"Voy a ir.",
+"我会去。",
+"I'm going to go."
+],
+[
+"Va a ser divertido.",
+"会很好玩。",
+"It's going to be fun."
+]
+],
+"q": [
+[
+"¿Cómo fue tu última fiesta de cumpleaños?",
+"你上次的生日派对怎么样？",
+"How was your last birthday party?"
+],
+[
+"Invita a un amigo a tu fiesta: día, hora y lugar.",
+"邀请朋友来派对：日期、时间、地点。",
+"Invite a friend to your party: day, time and place."
+]
+],
+"note": "me gustaría 是“我想要”（客气），me gusta 是“我喜欢”。"
+},
+{
+"id": "uvaszab",
+"b": "uvas",
+"es": "Las doce uvas",
+"zh": "跨年吃葡萄",
+"ic": "1F347",
+"who": "El tío",
+"goal": "讲新年计划",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué hiciste en Nochevieja?",
+"zh": "除夕夜你做了什么？",
+"en": "What did you do on New Year's Eve?"
+},
+{
+"es": "Comí las uvas con toda la familia.",
+"zh": "我和全家人一起吃了葡萄。",
+"en": "I ate the grapes with the whole family.",
+"w": [
+[
+"Comió las uvas con toda la familia.",
+"“我吃了”是 comí。"
+],
+[
+"Comí las uvas con todo la familia.",
+"familia 是阴性：toda。"
+]
+]
+},
+{
+"es": "¿Te comiste las doce?",
+"zh": "十二颗都吃了吗？",
+"en": "Did you eat all twelve?"
+},
+{
+"es": "No, solo ocho. ¡Eran muy grandes!",
+"zh": "没有，只吃了八颗。太大了！",
+"en": "No, only eight. They were very big!",
+"w": [
+[
+"No, solo ocho. ¡Era muy grande!",
+"葡萄是复数：eran grandes。"
+],
+[
+"No, solo ocho. ¡Son muy grandes ayer!",
+"说过去：eran。"
+]
+]
+},
+{
+"es": "¿A qué hora te acostaste?",
+"zh": "你几点睡的？",
+"en": "What time did you go to bed?"
+},
+{
+"es": "A la una. Tenía mucho sueño.",
+"zh": "一点。我好困。",
+"en": "At one. I was very sleepy.",
+"w": [
+[
+"A las una. Tenía mucho sueño.",
+"一点钟：a la una。"
+],
+[
+"A la una. Era mucho sueño.",
+"“困”用 tener：tenía sueño。"
+]
+]
+},
+{
+"es": "¿Y qué quieres hacer este año?",
+"zh": "今年你想做什么？",
+"en": "And what do you want to do this year?"
+},
+{
+"es": "Quiero aprender a tocar la guitarra.",
+"zh": "我想学弹吉他。",
+"en": "I want to learn to play the guitar.",
+"w": [
+[
+"Quiero aprender tocar la guitarra.",
+"“学做”是 aprender a。"
+],
+[
+"Quiero aprender a jugar la guitarra.",
+"弹乐器用 tocar。"
+]
+]
+}
+],
+"e": [
+[
+"Me acosté a la una.",
+"我一点睡的。",
+"I went to bed at one."
+],
+[
+"Este año quiero…",
+"今年我想……",
+"This year I want to…"
+],
+[
+"Aprender a…",
+"学会……",
+"Learn to…"
+],
+[
+"Con toda la familia.",
+"和全家人。",
+"With the whole family."
+]
+],
+"q": [
+[
+"¿A qué hora te acostaste ayer?",
+"你昨天几点睡的？",
+"What time did you go to bed yesterday?"
+],
+[
+"¿Qué quieres aprender este año?",
+"今年你想学什么？",
+"What do you want to learn this year?"
+]
+],
+"note": "Nochevieja 是十二月三十一日晚上，Año Nuevo 是一月一日。"
+},
+{
+"id": "reyeszab",
+"b": "reyes",
+"es": "Los Reyes Magos",
+"zh": "三王节",
+"ic": "1F451",
+"who": "Pablo",
+"goal": "说收到的礼物",
+"lv": "A2",
+"t": [
+{
+"es": "¿Qué te han traído los Reyes?",
+"zh": "三王给你带了什么？",
+"en": "What did the Three Kings bring you?"
+},
+{
+"es": "Un juego de mesa y unos guantes.",
+"zh": "一个桌游和一副手套。",
+"en": "A board game and some gloves.",
+"w": [
+[
+"Un juego de mes y unos guantes.",
+"mes 是月份，桌游是 juego de mesa。"
+],
+[
+"Un juego de mesa y unas guantes.",
+"guantes 是阳性：unos。"
+]
+]
+},
+{
+"es": "¿Dejaste los zapatos en la ventana?",
+"zh": "你把鞋放在窗边了吗？",
+"en": "Did you leave your shoes by the window?"
+},
+{
+"es": "Sí, y también agua para los camellos.",
+"zh": "放了，还给骆驼放了水。",
+"en": "Yes, and water for the camels too.",
+"w": [
+[
+"Sí, y tampoco agua para los camellos.",
+"“也”是 también。"
+],
+[
+"Sí, y también agua para los cabellos.",
+"cabellos 是头发，骆驼是 camellos！"
+]
+]
+},
+{
+"es": "¿Y se la bebieron?",
+"zh": "它们喝了吗？",
+"en": "And did they drink it?"
+},
+{
+"es": "¡Sí! El vaso estaba vacío.",
+"zh": "喝了！杯子是空的。",
+"en": "Yes! The glass was empty.",
+"w": [
+[
+"¡Sí! El vaso era vacío.",
+"状态用 estaba。"
+],
+[
+"¡Sí! El vaso estaba vacía.",
+"vaso 是阳性：vacío。"
+]
+]
+},
+{
+"es": "¿Has comido roscón?",
+"zh": "你吃三王蛋糕了吗？",
+"en": "Have you eaten roscón?"
+},
+{
+"es": "Sí, y encontré la figurita. ¡Soy el rey!",
+"zh": "吃了，我找到了小人偶。我是国王！",
+"en": "Yes, and I found the little figure. I'm the king!",
+"w": [
+[
+"Sí, y encontró la figurita. ¡Soy el rey!",
+"“我找到”是 encontré。"
+],
+[
+"Sí, y encontré la figurita. ¡Estoy el rey!",
+"“是”用 soy。"
+]
+]
+}
+],
+"e": [
+[
+"Me han traído…",
+"他们给我带来了……",
+"They brought me…"
+],
+[
+"Un juego de mesa.",
+"一个桌游。",
+"A board game."
+],
+[
+"El vaso estaba vacío.",
+"杯子是空的。",
+"The glass was empty."
+],
+[
+"¡Lo encontré!",
+"我找到了！",
+"I found it!"
+]
+],
+"q": [
+[
+"¿Qué regalos te dieron este año?",
+"今年你收到了什么礼物？",
+"What presents did you get this year?"
+],
+[
+"¿Qué regalo hiciste tú a tu familia?",
+"你送了家人什么礼物？",
+"What present did you give your family?"
+]
+],
+"note": "三王夜，西班牙孩子把鞋放在窗边，再给骆驼留水或牛奶。女孩说 ¡Soy la reina!"
+},
+{
+"id": "carnavalzab",
+"b": "carnaval",
+"es": "El disfraz de carnaval",
+"zh": "准备化装服",
+"ic": "1F3AD",
+"who": "Pablo",
+"goal": "做服装",
+"lv": "A2",
+"t": [
+{
+"es": "¿Has pensado ya tu disfraz?",
+"zh": "你想好扮什么了吗？",
+"en": "Have you thought about your costume yet?"
+},
+{
+"es": "Sí, voy a ser un robot.",
+"zh": "想好了，我要扮机器人。",
+"en": "Yes, I'm going to be a robot.",
+"w": [
+[
+"Sí, voy a estar un robot.",
+"扮成什么用 ser。"
+],
+[
+"Sí, voy a soy un robot.",
+"voy a 后面用原形。"
+]
+]
+},
+{
+"es": "¿Lo vas a comprar?",
+"zh": "你要买吗？",
+"en": "Are you going to buy it?"
+},
+{
+"es": "No, lo voy a hacer con cajas.",
+"zh": "不，我要用盒子做。",
+"en": "No, I'm going to make it out of boxes.",
+"w": [
+[
+"No, lo voy a hacer con casas.",
+"casas 是房子，盒子是 cajas。"
+],
+[
+"No, la voy a hacer con cajas.",
+"disfraz 是阳性：lo。"
+]
+]
+},
+{
+"es": "¡Qué original! ¿Quién te ayuda?",
+"zh": "真有创意！谁帮你？",
+"en": "How original! Who's helping you?"
+},
+{
+"es": "Mi abuela. Ella cose muy bien.",
+"zh": "我奶奶。她缝得很好。",
+"en": "My grandmother. She sews very well.",
+"w": [
+[
+"Mi abuela. Ella cose muy buena.",
+"修饰动词用 bien。"
+],
+[
+"Mi abuela. Ella coche muy bien.",
+"coche 是汽车，“缝”是 cose。"
+]
+]
+},
+{
+"es": "Yo voy a ir de pirata.",
+"zh": "我要扮海盗。",
+"en": "I'm going as a pirate."
+},
+{
+"es": "¡Un robot y un pirata! ¡Qué equipo!",
+"zh": "机器人和海盗！好组合！",
+"en": "A robot and a pirate! What a team!",
+"w": [
+[
+"¡Un robot e un pirata! ¡Qué equipo!",
+"这里用 y。"
+],
+[
+"¡Un robot y una pirata! ¡Qué quipo!",
+"队伍是 equipo。"
+]
+]
+}
+],
+"e": [
+[
+"Voy a ir de pirata.",
+"我要扮海盗。",
+"I'm going as a pirate."
+],
+[
+"Lo voy a hacer con cajas.",
+"我要用盒子做。",
+"I'm going to make it out of boxes."
+],
+[
+"¡Qué original!",
+"真有创意！",
+"How original!"
+],
+[
+"Mi abuela me ayuda.",
+"我奶奶帮我。",
+"My grandmother helps me."
+]
+],
+"q": [
+[
+"¿De qué te disfrazaste la última vez?",
+"你上次扮成了什么？",
+"What did you dress up as last time?"
+],
+[
+"¿Qué disfraz se puede hacer con una sábana?",
+"用一张床单可以做什么装扮？",
+"What costume can you make with a sheet?"
+]
+],
+"note": "“扮成”用 ir de：voy de pirata, voy de robot。"
+},
+{
+"id": "verbenazab",
+"b": "verbena",
+"es": "Las fiestas del barrio",
+"zh": "街区节日",
+"ic": "1F3A1",
+"who": "Pablo",
+"goal": "玩游戏、赢奖品",
+"lv": "A2",
+"t": [
+{
+"es": "¿Jugamos a los aros?",
+"zh": "我们玩套圈吧？",
+"en": "Shall we play hoopla?"
+},
+{
+"es": "Vale. ¿Cuántas veces podemos tirar?",
+"zh": "好。可以扔几次？",
+"en": "OK. How many times can we throw?",
+"w": [
+[
+"Vale. ¿Cuántos veces podemos tirar?",
+"veces 是阴性：cuántas。"
+],
+[
+"Vale. ¿Cuántas veces podemos tiramos?",
+"podemos 后面用原形。"
+]
+]
+},
+{
+"es": "Tres por un euro.",
+"zh": "一欧元三次。",
+"en": "Three for a euro."
+},
+{
+"es": "¡He ganado un pez!",
+"zh": "我赢了一条鱼！",
+"en": "I've won a fish!",
+"w": [
+[
+"¡He ganado un pescado!",
+"pescado 是吃的鱼，活的鱼是 pez。"
+],
+[
+"¡He ganado una pez!",
+"pez 是阳性：un。"
+]
+]
+},
+{
+"es": "¡Qué suerte! ¿Cómo lo vas a llamar?",
+"zh": "运气真好！你叫它什么？",
+"en": "Lucky you! What are you going to call it?"
+},
+{
+"es": "Burbuja. Es muy pequeño y naranja.",
+"zh": "泡泡。它又小又橘。",
+"en": "Bubble. It's very small and orange.",
+"w": [
+[
+"Burbuja. Es muy pequeña y naranja.",
+"pez 是阳性：pequeño。"
+],
+[
+"Burbuja. Está muy pequeño y naranja.",
+"特点用 es。"
+]
+]
+},
+{
+"es": "Van a empezar los fuegos.",
+"zh": "烟花要开始了。",
+"en": "The fireworks are about to start."
+},
+{
+"es": "Vamos allí, se ve mejor.",
+"zh": "我们去那边，看得更清楚。",
+"en": "Let's go over there, you can see better.",
+"w": [
+[
+"Vamos allí, se ve más bien.",
+"“更好”是 mejor。"
+],
+[
+"Vamos allí, se veo mejor.",
+"“看得见”是 se ve。"
+]
+]
+}
+],
+"e": [
+[
+"¿Cuántas veces?",
+"几次？",
+"How many times?"
+],
+[
+"¡He ganado!",
+"我赢了！",
+"I've won!"
+],
+[
+"Se ve mejor desde allí.",
+"从那边看得更清楚。",
+"You can see better from over there."
+],
+[
+"¡Qué suerte!",
+"运气真好！",
+"Lucky you!"
+]
+],
+"q": [
+[
+"¿Has ganado algo en un juego? ¿Qué?",
+"你在游戏里赢过什么吗？",
+"Have you ever won something in a game? What?"
+],
+[
+"¿Qué nombre le pondrías a un pez?",
+"你会给鱼起什么名字？",
+"What name would you give a fish?"
+]
+],
+"note": "pez 是活的鱼，pescado 是做成菜的鱼。"
+},
+{
+"id": "inocenteszab",
+"b": "inocentes",
+"es": "Una broma",
+"zh": "西班牙的愚人节",
+"ic": "1F921",
+"who": "Pablo",
+"goal": "讲一个玩笑",
+"lv": "A2",
+"t": [
+{
+"es": "¿Por qué te ríes?",
+"zh": "你笑什么？",
+"en": "Why are you laughing?"
+},
+{
+"es": "Porque he puesto sal en el azúcar.",
+"zh": "因为我把盐放进糖里了。",
+"en": "Because I've put salt in the sugar.",
+"w": [
+[
+"Porque he ponido sal en el azúcar.",
+"poner 的分词是 puesto。"
+],
+[
+"Porque he puesto sol en el azúcar.",
+"sol 是太阳，盐是 sal。"
+]
+]
+},
+{
+"es": "¡Oh, no! ¿Quién ha tomado café?",
+"zh": "哦不！谁喝咖啡了？",
+"en": "Oh no! Who's had coffee?"
+},
+{
+"es": "Mi tío. ¡Puso una cara muy rara!",
+"zh": "我叔叔。他的表情好奇怪！",
+"en": "My uncle. He pulled a very strange face!",
+"w": [
+[
+"Mi tío. ¡Puse una cara muy rara!",
+"叔叔的表情：puso。"
+],
+[
+"Mi tío. ¡Puso una cara muy raro!",
+"cara 是阴性：rara。"
+]
+]
+},
+{
+"es": "¿Se enfadó?",
+"zh": "他生气了吗？",
+"en": "Did he get angry?"
+},
+{
+"es": "No, se rio mucho. Él también hace bromas.",
+"zh": "没有，他大笑。他也爱开玩笑。",
+"en": "No, he laughed a lot. He plays jokes too.",
+"w": [
+[
+"No, se rio mucha. Él también hace bromas.",
+"动词后面用 mucho。"
+],
+[
+"No, me reí mucho. Él también hace bromas.",
+"说叔叔：se rio。"
+]
+]
+},
+{
+"es": "¿Qué te hizo él?",
+"zh": "他对你做了什么？",
+"en": "What did he do to you?"
+},
+{
+"es": "Escondió todos mis zapatos.",
+"zh": "他把我的鞋都藏起来了。",
+"en": "He hid all my shoes.",
+"w": [
+[
+"Escondí todos mis zapatos.",
+"是他藏的：escondió。"
+],
+[
+"Escondió todos mis zapatas.",
+"鞋是 zapatos。"
+]
+]
+}
+],
+"e": [
+[
+"He puesto sal en…",
+"我把盐放进……",
+"I've put salt in…"
+],
+[
+"Se rio mucho.",
+"他大笑。",
+"He laughed a lot."
+],
+[
+"¿Se enfadó?",
+"他生气了吗？",
+"Did he get angry?"
+],
+[
+"Fue una broma.",
+"那是个玩笑。",
+"It was a joke."
+]
+],
+"q": [
+[
+"¿Te han hecho una broma alguna vez?",
+"有人对你开过玩笑吗？",
+"Has anyone ever played a joke on you?"
+],
+[
+"¿Qué te hace reír mucho?",
+"什么会让你大笑？",
+"What makes you laugh a lot?"
+]
+],
+"note": "不规则分词：puesto（放）、hecho（做）、visto（看）、escrito（写）、roto（弄坏）。"
+},
+{
+"id": "torneozab",
+"b": "torneo",
+"es": "El torneo",
+"zh": "参加比赛",
+"ic": "1F3C6",
+"who": "El entrenador",
+"goal": "比赛前后",
+"lv": "A2",
+"t": [
+{
+"es": "¿A qué hora jugáis?",
+"zh": "你们几点比赛？",
+"en": "What time do you play?"
+},
+{
+"es": "A las once, contra el colegio San José.",
+"zh": "十一点，对圣何塞学校。",
+"en": "At eleven, against San José school.",
+"w": [
+[
+"A las once, contra al colegio San José.",
+"contra 后面直接说 el。"
+],
+[
+"A las once, entre el colegio San José.",
+"“对”是 contra。"
+]
+]
+},
+{
+"es": "¿Son buenos?",
+"zh": "他们厉害吗？",
+"en": "Are they good?"
+},
+{
+"es": "Sí, ganaron el año pasado.",
+"zh": "厉害，他们去年赢了。",
+"en": "Yes, they won last year.",
+"w": [
+[
+"Sí, ganan el año pasado.",
+"去年：ganaron。"
+],
+[
+"Sí, ganó el año pasado.",
+"他们：ganaron。"
+]
+]
+},
+{
+"es": "Vosotros también habéis entrenado mucho.",
+"zh": "你们也练得很多。",
+"en": "You've trained a lot too."
+},
+{
+"es": "Es verdad. Hoy vamos a jugar mejor.",
+"zh": "是的。今天我们会打得更好。",
+"en": "That's true. We're going to play better today.",
+"w": [
+[
+"Es verdad. Hoy vamos a jugar más bueno.",
+"“更好”是 mejor。"
+],
+[
+"Es verdad. Hoy vamos a jugamos mejor.",
+"vamos a 后面用原形。"
+]
+]
+},
+{
+"es": "¿Cómo quedasteis?",
+"zh": "结果怎么样？",
+"en": "How did you do?"
+},
+{
+"es": "Segundos. ¡Nos dieron una medalla!",
+"zh": "第二名。我们得了奖牌！",
+"en": "Second. They gave us a medal!",
+"w": [
+[
+"Segundo. ¡Nos dieron una medalla!",
+"我们是复数：segundos。"
+],
+[
+"Segundos. ¡Nos dieron una medusa!",
+"medusa 是水母，奖牌是 medalla！"
+]
+]
+}
+],
+"e": [
+[
+"Contra…",
+"对……（队）",
+"Against…"
+],
+[
+"Hemos entrenado mucho.",
+"我们练了很多。",
+"We've trained a lot."
+],
+[
+"Quedamos segundos.",
+"我们得了第二名。",
+"We came second."
+],
+[
+"Nos dieron una medalla.",
+"我们得了奖牌。",
+"They gave us a medal."
+]
+],
+"q": [
+[
+"¿Has ganado alguna medalla? ¿De qué?",
+"你得过奖牌吗？什么的？",
+"Have you ever won a medal? What for?"
+],
+[
+"¿Qué comes antes de hacer deporte?",
+"运动前你吃什么？",
+"What do you eat before doing sport?"
+]
+],
+"note": "名次：primero 第一，segundo 第二，tercero 第三，último 最后。"
+},
+{
+"id": "peluqueriazab",
+"b": "peluqueria",
+"es": "En la peluquería",
+"zh": "剪头发",
+"ic": "1F487",
+"who": "El peluquero",
+"goal": "说发型",
+"lv": "A2",
+"t": [
+{
+"es": "¿Cómo quieres el pelo hoy?",
+"zh": "今天想剪什么样的？",
+"en": "How do you want your hair today?"
+},
+{
+"es": "Un poco más corto que ahora.",
+"zh": "比现在短一点。",
+"en": "A bit shorter than now.",
+"w": [
+[
+"Un poco más corto de ahora.",
+"“比”用 que。"
+],
+[
+"Una poco más corto que ahora.",
+"固定说 un poco。"
+]
+]
+},
+{
+"es": "¿Te lavo el pelo primero?",
+"zh": "先洗头吗？",
+"en": "Shall I wash your hair first?"
+},
+{
+"es": "No, ya me lo he lavado en casa.",
+"zh": "不用，我在家洗过了。",
+"en": "No, I've already washed it at home.",
+"w": [
+[
+"No, ya me la he lavado en casa.",
+"pelo 是阳性：lo。"
+],
+[
+"No, ya lo me he lavado en casa.",
+"顺序是 me lo。"
+]
+]
+},
+{
+"es": "Muy bien. ¿Te corto las puntas?",
+"zh": "很好。发梢剪一下？",
+"en": "Very good. Shall I trim the ends?"
+},
+{
+"es": "Sí, y el flequillo también.",
+"zh": "好，刘海也剪。",
+"en": "Yes, and the fringe too.",
+"w": [
+[
+"Sí, y el flequillo tampoco.",
+"“也”是 también。"
+],
+[
+"Sí, y la flequillo también.",
+"flequillo 是阳性：el。"
+]
+]
+},
+{
+"es": "Ya está. ¿Te gusta?",
+"zh": "好了。喜欢吗？",
+"en": "All done. Do you like it?"
+},
+{
+"es": "Sí, ahora parezco mayor.",
+"zh": "喜欢，现在我看起来大一点。",
+"en": "Yes, now I look older.",
+"w": [
+[
+"Sí, ahora aparezco mayor.",
+"aparecer 是“出现”，“看起来”是 parecer。"
+],
+[
+"Sí, ahora parece mayor.",
+"“我看起来”是 parezco。"
+]
+]
+}
+],
+"e": [
+[
+"Más corto que ahora.",
+"比现在短。",
+"Shorter than now."
+],
+[
+"Solo las puntas.",
+"只剪发梢。",
+"Just the ends."
+],
+[
+"El flequillo.",
+"刘海。",
+"The fringe."
+],
+[
+"Parezco mayor.",
+"我看起来大一点。",
+"I look older."
+]
+],
+"q": [
+[
+"¿Quién te corta el pelo?",
+"谁给你剪头发？",
+"Who cuts your hair?"
+],
+[
+"¿Cómo tenías el pelo cuando eras pequeño?",
+"你小时候头发什么样？",
+"What was your hair like when you were little?"
+]
+],
+"note": "corto 有两个意思：“短的”和“我剪”。parecer：parezco, pareces, parece。"
 }
 ];
 const STORIES=[
@@ -19039,6 +26913,1571 @@ const STORIES=[
 ],
 "ic": "1F575",
 "lv": "5 页"
+},
+{
+"id": "0158zab",
+"b": "0158",
+"es": "La gallina y el águila",
+"zh": "母鸡和老鹰",
+"by": "文 Ann Nduku · 图 Wiehan de Jager · 译 Karina Vásquez / Vicky Liu",
+"cl": "A2",
+"seg": [
+[
+"La gallina y el águila eran muy buenas amigas. No sabían volar.",
+"母鸡和老鹰是非常要好的朋友。她们不会飞。",
+"The hen and the eagle were very good friends. They couldn't fly."
+],
+[
+"Un día, el águila caminó muchas horas para buscar comida. Volvió muy cansada.",
+"有一天，老鹰走了好几个小时找食物，回来时很累。",
+"One day, the eagle walked for many hours to look for food. She came back very tired."
+],
+[
+"La gallina tuvo una idea: «Vamos a hacer alas con plumas».",
+"母鸡有了主意：“我们用羽毛做翅膀吧。”",
+"The hen had an idea: “Let's make wings with feathers.”"
+],
+[
+"El águila cosió sus alas con una aguja y voló muy alto.",
+"老鹰用针缝好翅膀，飞得很高。",
+"The eagle sewed her wings with a needle and flew very high."
+],
+[
+"Después, todos los pájaros usaron la aguja y aprendieron a volar.",
+"后来，所有的鸟都用了这根针，学会了飞。",
+"Then all the birds used the needle and learned to fly."
+],
+[
+"Pero los pollitos perdieron la aguja en la tierra. «Tienes un día para encontrarla», dijo el águila.",
+"可是小鸡们把针弄丢在地上了。“你有一天时间找到它。”老鹰说。",
+"But the chicks lost the needle in the ground. “You have one day to find it,” said the eagle."
+],
+[
+"La gallina no la encontró. Por eso, hoy todavía busca en la tierra.",
+"母鸡没有找到。所以直到今天，她还在地上找。",
+"The hen didn't find it. That's why she's still looking in the ground today."
+]
+],
+"q": [
+"¿Has perdido algo de un amigo? ¿Qué hiciste?",
+"你弄丢过朋友的东西吗？你怎么办的？",
+"Have you ever lost something that belonged to a friend? What did you do?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+7,
+8
+],
+"lv": "7 页"
+},
+{
+"id": "0294zab",
+"b": "0294",
+"es": "Los plátanos de mi abuela",
+"zh": "奶奶的香蕉",
+"by": "文 Ursula Nafula · 图 Catherine Groenewald · 译 Karina Vásquez / Vicky Liu",
+"cl": "A2",
+"seg": [
+[
+"Mi abuela tenía un huerto con muchos plátanos. Yo la visitaba todos los días.",
+"我奶奶有个菜园，里面有很多香蕉。我每天都去看她。",
+"My grandmother had a garden with lots of bananas. I visited her every day."
+],
+[
+"Un día vi una cesta grande. «Es mi cesta mágica», dijo la abuela.",
+"有一天我看到一个大篮子。“这是我的神奇篮子。”奶奶说。",
+"One day I saw a big basket. “It's my magic basket,” said Grandma."
+],
+[
+"Yo quería mirar, pero ella me mandó a casa.",
+"我想看，可是她让我回家。",
+"I wanted to look, but she sent me home."
+],
+[
+"Dos días después, abrí la puerta de su habitación. ¡Allí estaba la cesta, con los plátanos!",
+"两天后，我打开她房间的门。篮子就在那儿，里面有香蕉！",
+"Two days later, I opened the door of her room. There was the basket, with the bananas!"
+],
+[
+"Cuando la abuela salió, comí un plátano. Era muy dulce. Al día siguiente comí cuatro más.",
+"奶奶出去时，我吃了一根香蕉，很甜。第二天又吃了四根。",
+"When Grandma went out, I ate a banana. It was very sweet. The next day I ate four more."
+],
+[
+"El día del mercado, la abuela contó los plátanos. ¡Faltaban cinco!",
+"赶集那天，奶奶数了数香蕉。少了五根！",
+"On market day, Grandma counted the bananas. Five were missing!"
+],
+[
+"Por la noche, le dije la verdad y le pedí perdón. Ahora siempre pregunto antes.",
+"晚上，我告诉她实话，向她道歉。现在我总是先问。",
+"That night, I told her the truth and said sorry. Now I always ask first."
+]
+],
+"q": [
+"¿Has comido algo sin preguntar? ¿Qué pasó?",
+"你有没有没问就吃了什么东西？后来怎么样？",
+"Have you ever eaten something without asking? What happened?"
+],
+"pg": [
+0,
+1,
+2,
+4,
+5,
+6,
+9
+],
+"lv": "7 页"
+},
+{
+"id": "0004zab",
+"b": "0004",
+"es": "La cabra, el perro y la vaca",
+"zh": "山羊、小狗和奶牛",
+"by": "文 Fabian Wakholi · 图 Marleen Visser, Ingrid Schechter · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"La cabra, el perro y la vaca eran amigos. Un día viajaron en taxi.",
+"山羊、小狗和奶牛是朋友。有一天，他们坐出租车旅行。",
+"The goat, the dog and the cow were friends. One day they travelled by taxi."
+],
+[
+"Cuando llegaron, la vaca pagó su billete.",
+"到了以后，奶牛付了自己的车费。",
+"When they arrived, the cow paid her fare."
+],
+[
+"El perro no tenía cambio y pagó con un billete grande.",
+"小狗没有零钱，付了一张大钞票。",
+"The dog had no change and paid with a big note."
+],
+[
+"La cabra no tenía dinero. ¡Salió corriendo!",
+"山羊没有钱，跑掉了！",
+"The goat had no money. She ran away!"
+],
+[
+"El conductor se enfadó y se fue. ¡No le dio el cambio al perro! Por eso el perro corre detrás de los coches.",
+"司机很生气，开走了，没有给小狗找钱！所以小狗追着汽车跑。",
+"The driver got angry and left. He didn't give the dog his change! That's why the dog runs after cars."
+],
+[
+"La vaca no tiene prisa cuando cruza la calle, porque pagó su billete.",
+"奶牛过马路时不着急，因为她付了车费。",
+"The cow isn't in a hurry when she crosses the road, because she paid her fare."
+]
+],
+"q": [
+"¿Quién hizo mal: la cabra, el perro o el conductor?",
+"谁做错了：山羊、小狗还是司机？",
+"Who did something wrong: the goat, the dog or the driver?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+5,
+7
+],
+"lv": "6 页"
+},
+{
+"id": "0095zab",
+"b": "0095",
+"es": "¡Zama es genial!",
+"zh": "赞玛很棒！",
+"by": "文 Michael Oguttu · 图 Vusi Malindi · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Me llamo Zama y me levanto temprano. Mi hermano pequeño siempre se levanta tarde.",
+"我叫赞玛，我很早起床。我弟弟总是起得晚。",
+"My name is Zama and I get up early. My little brother always gets up late."
+],
+[
+"Yo abro la puerta y entra el sol. Mi madre me dice: «Buenos días, estrella».",
+"我打开门，阳光照进来。妈妈对我说：“早上好，小星星。”",
+"I open the door and the sun comes in. My mother says to me: “Good morning, star.”"
+],
+[
+"Me lavo la cara y los dientes. No necesito ayuda.",
+"我洗脸、刷牙，不需要帮忙。",
+"I wash my face and brush my teeth. I don't need help."
+],
+[
+"Digo buenos días a mi abuelo y a mi tía.",
+"我对爷爷和姑妈说早上好。",
+"I say good morning to my grandfather and my aunt."
+],
+[
+"Después me visto. Ya sé hacerlo sin ayuda.",
+"然后我穿衣服，我已经会自己穿了。",
+"Then I get dressed. I can already do it by myself."
+],
+[
+"Voy al colegio con mi hermano y le cuento cosas divertidas.",
+"我和弟弟去上学，给他讲有趣的事。",
+"I go to school with my brother and tell him funny things."
+],
+[
+"En clase trabajo mucho, pero en el recreo ¡me gusta jugar!",
+"上课时我很努力，不过课间我喜欢玩！",
+"In class I work hard, but at break time I like to play!"
+]
+],
+"q": [
+"¿Qué haces tú desde las siete hasta las nueve de la mañana?",
+"早上七点到九点你做什么？",
+"What do you do from seven to nine in the morning?"
+],
+"pg": [
+0,
+1,
+3,
+4,
+5,
+7,
+9
+],
+"lv": "7 页"
+},
+{
+"id": "0296zab",
+"b": "0296",
+"es": "Tom, el vendedor de plátanos",
+"zh": "卖香蕉的汤姆",
+"by": "文 Humphreys Odunga · 图 Zablon Alex Nguku · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Tom tiene una cesta con plátanos maduros. Son amarillos y muy dulces.",
+"汤姆有一篮熟香蕉，黄黄的，很甜。",
+"Tom has a basket of ripe bananas. They're yellow and very sweet."
+],
+[
+"Hoy va al mercado para venderlos.",
+"今天他去市场卖香蕉。",
+"Today he's going to the market to sell them."
+],
+[
+"En el mercado hay mucha gente, pero nadie compra los plátanos de Tom.",
+"市场里有很多人，可是没有人买汤姆的香蕉。",
+"There are lots of people at the market, but nobody buys Tom's bananas."
+],
+[
+"Tom no está triste. Grita más fuerte: «¡Plátanos dulces!».",
+"汤姆不难过。他喊得更大声：“甜香蕉！”",
+"Tom isn't sad. He shouts louder: “Sweet bananas!”"
+],
+[
+"Una mujer mira los plátanos y prueba uno. ¡Está buenísimo!",
+"一位妇女看了看香蕉，尝了一根。太好吃了！",
+"A woman looks at the bananas and tries one. It's delicious!"
+],
+[
+"Después viene más gente. Al final, la cesta está vacía.",
+"后来来了更多人。最后，篮子空了。",
+"Then more people come. In the end, the basket is empty."
+],
+[
+"Tom compra jabón, pan y azúcar para su familia y vuelve a casa muy contento.",
+"汤姆给家人买了肥皂、面包和糖，高高兴兴地回家了。",
+"Tom buys soap, bread and sugar for his family and goes home very happy."
+]
+],
+"q": [
+"¿Qué te gustaría vender en un mercado? ¿Por qué?",
+"你想在市场上卖什么？为什么？",
+"What would you like to sell at a market? Why?"
+],
+"pg": [
+0,
+1,
+2,
+4,
+5,
+6,
+8
+],
+"lv": "7 页"
+},
+{
+"id": "0006zab",
+"b": "0006",
+"es": "Anansi y la sabiduría",
+"zh": "阿南西和智慧",
+"by": "加纳民间故事 · 图 Wiehan de Jager · 译 Felipe Bañados Schwerter",
+"cl": "A2",
+"seg": [
+[
+"Hace mucho tiempo, la gente no sabía hacer casas ni ropa. Solo el dios del cielo lo sabía todo.",
+"很久以前，人们不会造房子，也不会做衣服。只有天神什么都懂。",
+"A long time ago, people didn't know how to make houses or clothes. Only the sky god knew everything."
+],
+[
+"El dios le dio a Anansi, la araña, una vasija con toda la sabiduría.",
+"天神给了蜘蛛阿南西一个装满智慧的罐子。",
+"The god gave Anansi, the spider, a pot with all the wisdom."
+],
+[
+"Anansi quería la vasija solo para él. Empezó a subir a un árbol muy alto.",
+"阿南西想自己独占罐子。他开始爬一棵很高的树。",
+"Anansi wanted the pot only for himself. He started to climb a very tall tree."
+],
+[
+"Llevaba la vasija delante y no podía subir. Su hijo le dijo: «Papá, es mejor ponerla en la espalda».",
+"罐子放在前面，他爬不上去。儿子对他说：“爸爸，背在背上更好。”",
+"He was carrying the pot in front and couldn't climb. His son said: “Dad, it's better to put it on your back.”"
+],
+[
+"Anansi pensó: «¡Mi hijo es más listo que yo!». Se enfadó y tiró la vasija.",
+"阿南西想：“我儿子比我还聪明！”他生气了，把罐子扔了下去。",
+"Anansi thought: “My son is cleverer than me!” He got angry and threw the pot."
+],
+[
+"La vasija se rompió y la sabiduría llegó a todas las personas.",
+"罐子碎了，智慧传到了每个人那里。",
+"The pot broke and the wisdom reached everybody."
+]
+],
+"q": [
+"¿Quién te ha dado un buen consejo? ¿Qué te dijo?",
+"谁给过你好的建议？说了什么？",
+"Who has given you good advice? What did they say?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+5
+],
+"lv": "6 页"
+},
+{
+"id": "0027zab",
+"b": "0027",
+"es": "La decisión",
+"zh": "决定",
+"by": "文 Ursula Nafula · 图 Vusi Malindi · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"En mi pueblo teníamos problemas. Había poca agua y mucha basura.",
+"我们村子有很多问题：水很少，垃圾很多。",
+"In my village we had problems. There was little water and a lot of rubbish."
+],
+[
+"Cuando hacía viento, los papeles volaban por todas partes.",
+"刮风的时候，纸片到处飞。",
+"When it was windy, papers flew everywhere."
+],
+[
+"Un día no salió agua del grifo. ¡Ni una gota!",
+"有一天，水龙头里没有水了。一滴也没有！",
+"One day no water came out of the tap. Not a drop!"
+],
+[
+"Mi padre visitó todas las casas y habló con los vecinos.",
+"我爸爸去了每一家，和邻居们说话。",
+"My father visited all the houses and talked to the neighbours."
+],
+[
+"Todos se sentaron debajo de un árbol grande para hablar.",
+"大家坐在一棵大树下商量。",
+"Everyone sat under a big tree to talk."
+],
+[
+"Juma, un niño de ocho años, dijo: «Yo puedo limpiar la calle».",
+"八岁的 Juma 说：“我可以打扫街道。”",
+"Juma, an eight-year-old boy, said: “I can clean the street.”"
+],
+[
+"Una mujer dijo: «Nosotras podemos plantar verduras». Un hombre dijo: «Nosotros vamos a hacer un pozo».",
+"一位妇女说：“我们可以种菜。”一个男人说：“我们来挖一口井。”",
+"A woman said: “We can plant vegetables.” A man said: “We're going to make a well.”"
+],
+[
+"Desde ese día trabajamos juntos, y el pueblo es mucho mejor.",
+"从那天起，我们一起干活，村子好多了。",
+"Since that day we've worked together, and the village is much better."
+]
+],
+"q": [
+"¿Qué puedes hacer tú para ayudar en tu barrio?",
+"你可以为你们小区做什么？",
+"What can you do to help in your neighbourhood?"
+],
+"pg": [
+0,
+2,
+3,
+4,
+5,
+6,
+7,
+8
+],
+"lv": "8 页"
+},
+{
+"id": "0066zab",
+"b": "0066",
+"es": "Nozibele y los tres pelos",
+"zh": "诺孜贝儿和三根头发",
+"by": "文 Tessa Welch · 图 Wiehan de Jager · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Tres amigas fueron al río y nadaron toda la tarde.",
+"三个朋友去了河边，游了一下午的泳。",
+"Three friends went to the river and swam all afternoon."
+],
+[
+"Cuando volvían a casa, Nozibele dijo: «¡Mi collar! Está en el río».",
+"回家的路上，诺孜贝儿说：“我的项链！还在河边。”",
+"On the way home, Nozibele said: “My necklace! It's at the river.”"
+],
+[
+"Volvió sola y lo encontró, pero ya era de noche. Vio una casa con luz.",
+"她一个人回去，找到了项链，可是天已经黑了。她看到一座亮着灯的房子。",
+"She went back alone and found it, but it was already night. She saw a house with a light."
+],
+[
+"En la casa vivía un perro muy malo. «¡Entra o te muerdo!», le dijo.",
+"房子里住着一只很坏的狗。“进来，不然我咬你！”它说。",
+"A very bad dog lived in the house. “Come in or I'll bite you!” it said."
+],
+[
+"Nozibele tuvo que cocinar y limpiar para él todos los días.",
+"诺孜贝儿得每天给它做饭、打扫。",
+"Nozibele had to cook and clean for it every day."
+],
+[
+"Un día, el perro salió. Nozibele puso un pelo debajo de la cama, otro detrás de la puerta y otro en el patio. Después corrió a casa.",
+"有一天，狗出门了。诺孜贝儿把一根头发放在床下，一根放在门后，一根放在院子里，然后跑回家。",
+"One day, the dog went out. Nozibele put one hair under the bed, another behind the door and another in the yard. Then she ran home."
+],
+[
+"El perro volvió y la llamó. Los tres pelos contestaban: «¡Estoy aquí!», «¡No, aquí!».",
+"狗回来叫她。三根头发回答：“我在这儿！”“不，在这儿！”",
+"The dog came back and called her. The three hairs answered: “I'm here!” “No, here!”"
+],
+[
+"Cuando el perro lo entendió, Nozibele ya estaba con sus hermanos.",
+"等狗明白过来，诺孜贝儿已经和哥哥们在一起了。",
+"When the dog understood, Nozibele was already with her brothers."
+]
+],
+"q": [
+"¿Qué haces si te pierdes en la calle?",
+"如果你在街上迷路了，你怎么办？",
+"What do you do if you get lost in the street?"
+],
+"pg": [
+0,
+2,
+3,
+4,
+5,
+7,
+8,
+9
+],
+"lv": "8 页"
+},
+{
+"id": "0072zab",
+"b": "0072",
+"es": "La venganza del pájaro de la miel",
+"zh": "指蜜鸟的复仇",
+"by": "祖鲁民间故事 · 图 Wiehan de Jager · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Ngede es un pájaro pequeño. Le gusta mucho la miel y siempre sabe dónde está.",
+"恩格德是一只小鸟。它很喜欢蜂蜜，总是知道哪里有。",
+"Ngede is a small bird. It loves honey and always knows where it is."
+],
+[
+"Un día, un chico, Gingile, siguió al pájaro hasta un árbol muy grande.",
+"有一天，一个叫金吉勒的男孩跟着小鸟来到一棵大树前。",
+"One day, a boy called Gingile followed the bird to a very big tree."
+],
+[
+"Gingile hizo un fuego y subió al árbol con un palo.",
+"金吉勒生了火，拿着木棍爬上树。",
+"Gingile made a fire and climbed the tree with a stick."
+],
+[
+"Las abejas salieron por el humo, y él cogió toda la miel.",
+"蜜蜂因为烟飞走了，他拿走了所有的蜂蜜。",
+"The bees came out because of the smoke, and he took all the honey."
+],
+[
+"Ngede esperaba su parte. «No, la miel es mía», dijo Gingile.",
+"恩格德等着自己的那份。“不行，蜂蜜是我的。”金吉勒说。",
+"Ngede was waiting for its share. “No, the honey is mine,” said Gingile."
+],
+[
+"Unas semanas después, Gingile oyó otra vez al pájaro. ¡Más miel!, pensó, y lo siguió.",
+"几个星期后，金吉勒又听到了小鸟的声音。他想：又有蜂蜜了！就跟着它走。",
+"A few weeks later, Gingile heard the bird again. More honey!, he thought, and he followed it."
+],
+[
+"Pero en el árbol no había abejas. ¡Había un leopardo muy enfadado!",
+"可是树上没有蜜蜂，只有一只很生气的豹子！",
+"But there were no bees in the tree. There was a very angry leopard!"
+],
+[
+"Gingile corrió a casa. Ahora siempre deja miel para el pájaro.",
+"金吉勒跑回家。现在他总是给小鸟留蜂蜜。",
+"Gingile ran home. Now he always leaves honey for the bird."
+]
+],
+"q": [
+"¿Compartes tus cosas con tus amigos? ¿Qué compartes?",
+"你和朋友分享东西吗？分享什么？",
+"Do you share your things with your friends? What do you share?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+5,
+6,
+7,
+8
+],
+"lv": "8 页"
+},
+{
+"id": "0089zab",
+"b": "0089",
+"es": "Khalai habla con las plantas",
+"zh": "和植物聊天的卡莱",
+"by": "文 Ursula Nafula · 图 Jesse Pietersen · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Khalai tiene siete años y habla con las plantas todos los días.",
+"卡莱七岁，每天都和植物说话。",
+"Khalai is seven and talks to the plants every day."
+],
+[
+"Por la mañana le dice al naranjo: «Tienes que crecer mucho y darnos naranjas».",
+"早上她对橙子树说：“你要长得高高的，给我们橙子。”",
+"In the morning she says to the orange tree: “You have to grow a lot and give us oranges.”"
+],
+[
+"Cuando va al colegio, le dice a la hierba: «¡Qué verde estás hoy!».",
+"上学的路上，她对小草说：“你今天好绿啊！”",
+"When she goes to school, she says to the grass: “You're so green today!”"
+],
+[
+"A las flores les dice: «Sois muy bonitas. Quiero una para mi pelo».",
+"她对花儿说：“你们真漂亮。我想戴一朵在头发上。”",
+"To the flowers she says: “You're very pretty. I want one for my hair.”"
+],
+[
+"En el colegio hay un árbol joven. «Cuando seas grande, vamos a leer aquí», le dice.",
+"学校里有一棵小树。她对它说：“等你长大了，我们要在这里看书。”",
+"At school there's a young tree. “When you're big, we're going to read here,” she tells it."
+],
+[
+"Por la tarde vuelve a casa y mira las naranjas. Todavía están verdes.",
+"下午她回到家，看看橙子。还是绿的。",
+"In the afternoon she goes home and looks at the oranges. They're still green."
+],
+[
+"«No importa», dice Khalai. «Puedo esperar hasta mañana».",
+"“没关系。”卡莱说，“我可以等到明天。”",
+"“It doesn't matter,” says Khalai. “I can wait until tomorrow.”"
+]
+],
+"q": [
+"¿Has plantado algo alguna vez? ¿Creció?",
+"你种过东西吗？它长大了吗？",
+"Have you ever planted something? Did it grow?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+5,
+7
+],
+"lv": "7 页"
+},
+{
+"id": "0110zab",
+"b": "0110",
+"es": "Una pequeña semilla: Wangari Maathai",
+"zh": "一粒小种子：旺加里·马塔伊",
+"by": "文 Nicola Rijsdijk · 图 Maya Marshak · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Wangari nació en un pueblo de Kenia. Vivía cerca de un bosque.",
+"旺加里出生在肯尼亚的一个村庄，住在森林附近。",
+"Wangari was born in a village in Kenya. She lived near a forest."
+],
+[
+"Le gustaba plantar semillas y mirar los ríos.",
+"她喜欢种种子，看河流。",
+"She liked planting seeds and watching the rivers."
+],
+[
+"Muchas niñas no iban a la escuela, pero ella sí fue. Su hermano la ayudó.",
+"很多女孩不上学，但她去了。是哥哥帮了她。",
+"Many girls didn't go to school, but she did. Her brother helped her."
+],
+[
+"Estudió mucho y fue a la universidad en Estados Unidos.",
+"她学习很努力，去美国上了大学。",
+"She studied hard and went to university in the United States."
+],
+[
+"Cuando volvió a Kenia, había menos árboles y los ríos no tenían agua.",
+"回到肯尼亚时，树变少了，河里没有水。",
+"When she went back to Kenya, there were fewer trees and the rivers had no water."
+],
+[
+"Wangari empezó a plantar árboles con las mujeres de los pueblos.",
+"旺加里开始和村里的妇女们一起种树。",
+"Wangari started planting trees with the women from the villages."
+],
+[
+"Plantaron miles y miles. Poco a poco, el bosque volvió.",
+"她们种了成千上万棵。慢慢地，森林又回来了。",
+"They planted thousands and thousands. Little by little, the forest came back."
+],
+[
+"En 2004 ganó un premio muy importante: el Nobel de la Paz.",
+"2004 年，她得了一个很重要的奖：诺贝尔和平奖。",
+"In 2004 she won a very important prize: the Nobel Peace Prize."
+]
+],
+"q": [
+"¿Por qué son importantes los árboles? Di tres razones.",
+"树为什么重要？说三个理由。",
+"Why are trees important? Give three reasons."
+],
+"pg": [
+0,
+1,
+2,
+4,
+6,
+7,
+8,
+9
+],
+"lv": "8 页"
+},
+{
+"id": "0111zab",
+"b": "0111",
+"es": "¿Por qué los hipopótamos no tienen pelo?",
+"zh": "为什么河马没有毛？",
+"by": "文 Basilio Gimo, David Ker · 图 Carol Liddiment · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Un conejo paseaba por el río una mañana.",
+"一天早上，一只兔子在河边散步。",
+"A rabbit was walking by the river one morning."
+],
+[
+"Allí estaba el hipopótamo. Entonces tenía un pelo largo y bonito.",
+"河马也在那儿。那时候，他有一身又长又漂亮的毛。",
+"The hippopotamus was there. Back then he had long, beautiful hair."
+],
+[
+"El hipopótamo no vio al conejo y le pisó el pie.",
+"河马没看见兔子，踩了他的脚。",
+"The hippopotamus didn't see the rabbit and stepped on his foot."
+],
+[
+"«Perdón, no te vi», dijo el hipopótamo. Pero el conejo no quiso escuchar.",
+"“对不起，我没看见你。”河马说。可是兔子不想听。",
+"“Sorry, I didn't see you,” said the hippopotamus. But the rabbit wouldn't listen."
+],
+[
+"El conejo habló con el fuego: «Quema a ese animal, por favor».",
+"兔子对火说：“请烧那个动物。”",
+"The rabbit talked to the fire: “Burn that animal, please.”"
+],
+[
+"El hipopótamo estaba comiendo hierba cuando llegó el fuego. ¡Perdió todo el pelo!",
+"河马正在吃草，火就来了。他的毛全没了！",
+"The hippopotamus was eating grass when the fire came. He lost all his hair!"
+],
+[
+"Corrió al agua y lloró mucho.",
+"他跑进水里，哭得很伤心。",
+"He ran to the water and cried a lot."
+],
+[
+"Desde ese día vive en el río, porque tiene miedo del fuego.",
+"从那天起他就住在河里，因为他怕火。",
+"Since that day he has lived in the river, because he's afraid of fire."
+]
+],
+"q": [
+"¿Fue justo el conejo? ¿Qué puede hacer un amigo cuando está enfadado?",
+"兔子公平吗？生气的时候，朋友可以怎么做？",
+"Was the rabbit fair? What can a friend do when they're angry?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"lv": "8 页"
+},
+{
+"id": "0141zab",
+"b": "0141",
+"es": "El pollo y el milpiés",
+"zh": "鸡和千足虫",
+"by": "文 Winny Asara · 图 Magriet Brink · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"El pollo y el milpiés eran amigos, pero los dos querían ser el mejor.",
+"鸡和千足虫是朋友，但两个都想当第一。",
+"The chicken and the millipede were friends, but they both wanted to be the best."
+],
+[
+"Un día jugaron un partido de fútbol. El milpiés corría más rápido.",
+"有一天，他们踢了一场足球赛。千足虫跑得更快。",
+"One day they played a football match. The millipede ran faster."
+],
+[
+"El pollo fue portero, pero no paró ningún balón.",
+"鸡当守门员，可是一个球也没挡住。",
+"The chicken was goalkeeper, but he didn't stop a single ball."
+],
+[
+"¡Cinco a uno! El milpiés ganó el partido.",
+"五比一！千足虫赢了比赛。",
+"Five one! The millipede won the match."
+],
+[
+"El milpiés se reía y el pollo estaba cada vez más enfadado.",
+"千足虫哈哈笑，鸡越来越生气。",
+"The millipede was laughing and the chicken was getting angrier and angrier."
+],
+[
+"Entonces abrió la boca y se comió a su amigo. ¡Qué horror!",
+"然后他张开嘴，把朋友吃了下去。太可怕了！",
+"Then he opened his mouth and ate his friend. How awful!"
+],
+[
+"La madre del milpiés oyó una voz: «¡Mamá, estoy aquí dentro!».",
+"千足虫妈妈听到一个声音：“妈妈，我在里面！”",
+"The millipede's mother heard a voice: “Mum, I'm in here!”"
+],
+[
+"El milpiés usó su olor horrible y el pollo empezó a toser.",
+"千足虫放出难闻的气味，鸡开始咳嗽。",
+"The millipede used its horrible smell and the chicken started coughing."
+],
+[
+"El milpiés salió y subió a un árbol con su madre. Desde entonces no juega con pollos.",
+"千足虫出来了，和妈妈爬上了树。从那以后，他不再和鸡玩了。",
+"The millipede came out and climbed a tree with his mother. Since then he doesn't play with chickens."
+]
+],
+"q": [
+"¿Te enfadas cuando pierdes? ¿Qué haces?",
+"输的时候你会生气吗？你怎么办？",
+"Do you get angry when you lose? What do you do?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+8,
+9
+],
+"lv": "9 页"
+},
+{
+"id": "0243zab",
+"b": "0243",
+"es": "De vacaciones con la abuela",
+"zh": "和奶奶一起过暑假",
+"by": "文 Violet Otieno · 图 Catherine Groenewald · 译 Karina Vásquez",
+"cl": "A2",
+"seg": [
+[
+"Odongo y Apiyo viven en la ciudad. Hoy empiezan las vacaciones.",
+"奥东戈和阿皮约住在城里。今天开始放假了。",
+"Odongo and Apiyo live in the city. The holidays start today."
+],
+[
+"Preparan sus maletas para ir al pueblo de la abuela.",
+"他们收拾行李，要去奶奶的村子。",
+"They pack their suitcases to go to Grandma's village."
+],
+[
+"Viajan en coche con su padre. Ven montañas, árboles y animales.",
+"他们和爸爸坐车去，看到高山、树木和动物。",
+"They travel by car with their father. They see mountains, trees and animals."
+],
+[
+"La abuela los espera debajo de un árbol. ¡Baila de alegría!",
+"奶奶在树下等他们，高兴得跳起舞来！",
+"Grandma is waiting for them under a tree. She dances for joy!"
+],
+[
+"Los niños le dan sus regalos. «¡El mío primero!», dicen los dos.",
+"孩子们把礼物给她。“先看我的！”两个人都说。",
+"The children give her their presents. “Mine first!” they both say."
+],
+[
+"Por el día juegan en el lago y por la noche duermen muy bien.",
+"白天他们在湖里玩，晚上睡得很香。",
+"During the day they play in the lake and at night they sleep very well."
+],
+[
+"La abuela les enseña a cocinar arroz con pescado.",
+"奶奶教他们做鱼和米饭。",
+"Grandma teaches them to cook rice with fish."
+],
+[
+"Un día van al mercado y ayudan a vender verduras.",
+"有一天他们去市场，帮忙卖蔬菜。",
+"One day they go to the market and help to sell vegetables."
+],
+[
+"El último día están tristes. «Voy a esperaros aquí», dice la abuela.",
+"最后一天他们很难过。“我会在这儿等你们。”奶奶说。",
+"On the last day they're sad. “I'm going to wait for you here,” says Grandma."
+],
+[
+"En el colegio cuentan todo a sus amigos: «¡Fueron las mejores vacaciones!».",
+"在学校，他们把一切讲给朋友听：“这是最棒的假期！”",
+"At school they tell their friends everything: “They were the best holidays!”"
+]
+],
+"q": [
+"¿Cuáles fueron tus mejores vacaciones? ¿Dónde fuiste?",
+"你最棒的假期是哪次？你去了哪儿？",
+"What were your best holidays? Where did you go?"
+],
+"pg": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+8,
+9,
+10
+],
+"lv": "10 页"
+},
+{
+"id": "pulpozab",
+"b": "pulpo",
+"es": "El pulpo, un genio del mar",
+"zh": "章鱼，海里的天才",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"El pulpo es un animal muy especial. Tiene ocho brazos, tres corazones y la sangre azul.",
+"章鱼是一种很特别的动物。它有八条腕足、三颗心脏，血是蓝色的。",
+"The octopus is a very special animal. It has eight arms, three hearts and blue blood."
+],
+[
+"No tiene huesos, así que puede entrar en sitios muy pequeños.",
+"它没有骨头，所以能钻进很小的地方。",
+"It has no bones, so it can get into very small places."
+],
+[
+"Cuando tiene miedo, cambia de color. También puede echar tinta negra.",
+"害怕的时候它会变颜色，还能喷出黑色的墨汁。",
+"When it's scared, it changes colour. It can also squirt black ink."
+],
+[
+"Come cangrejos y peces pequeños. Los busca por la noche.",
+"它吃螃蟹和小鱼，晚上出来找。",
+"It eats crabs and small fish. It looks for them at night."
+],
+[
+"Es muy listo: ¡puede abrir un bote para coger la comida!",
+"它很聪明：能打开罐子拿食物！",
+"It's very clever: it can open a jar to get the food!"
+]
+],
+"q": [
+"¿Qué animal te parece más listo? ¿Por qué?",
+"你觉得什么动物最聪明？为什么？",
+"Which animal do you think is the cleverest? Why?"
+],
+"ic": "1F419",
+"lv": "5 页"
+},
+{
+"id": "lincezab",
+"b": "lince",
+"es": "El regreso del lince",
+"zh": "猞猁回来了",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"El lince ibérico es más grande que un gato y más pequeño que un tigre.",
+"伊比利亚猞猁比猫大，比老虎小。",
+"The Iberian lynx is bigger than a cat and smaller than a tiger."
+],
+[
+"Vive en el campo, en el sur de España y en Portugal.",
+"它生活在西班牙南部和葡萄牙的野外。",
+"It lives in the countryside, in the south of Spain and in Portugal."
+],
+[
+"Duerme por el día y caza conejos por la noche.",
+"它白天睡觉，晚上抓兔子。",
+"It sleeps during the day and hunts rabbits at night."
+],
+[
+"Hace veinte años había muy pocos linces. Los coches y las enfermedades eran un problema.",
+"二十年前，猞猁非常少。汽车和疾病是大问题。",
+"Twenty years ago there were very few lynxes. Cars and diseases were a problem."
+],
+[
+"Mucha gente trabajó para ayudarlos. Hoy hay más de dos mil.",
+"很多人努力帮助它们。今天有两千多只。",
+"Many people worked to help them. Today there are more than two thousand."
+]
+],
+"q": [
+"¿Qué animales están en peligro en tu país?",
+"你们国家有哪些动物有危险？",
+"Which animals are in danger in your country?"
+],
+"ic": "1F43E",
+"lv": "5 页"
+},
+{
+"id": "abejaszab",
+"b": "abejas",
+"es": "El baile de las abejas",
+"zh": "蜜蜂的舞蹈",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"En una colmena viven miles de abejas. Todas tienen un trabajo.",
+"一个蜂巢里住着几千只蜜蜂，每只都有工作。",
+"Thousands of bees live in a hive. They all have a job."
+],
+[
+"La reina pone huevos. Otras abejas limpian la casa y cuidan a los bebés.",
+"蜂后产卵，别的蜜蜂打扫房子、照顾宝宝。",
+"The queen lays eggs. Other bees clean the house and look after the babies."
+],
+[
+"Las abejas mayores salen a buscar flores.",
+"年纪大的蜜蜂出去找花。",
+"The older bees go out to look for flowers."
+],
+[
+"Cuando encuentran un buen sitio, vuelven y bailan. El baile explica el camino.",
+"找到好地方后，它们回来跳舞。舞蹈会说明怎么走。",
+"When they find a good place, they go back and dance. The dance explains the way."
+],
+[
+"Gracias a las abejas tenemos miel, manzanas, fresas y muchas flores.",
+"多亏蜜蜂，我们才有蜂蜜、苹果、草莓和很多花。",
+"Thanks to bees we have honey, apples, strawberries and lots of flowers."
+]
+],
+"q": [
+"¿Qué trabajos hay en tu casa? ¿Quién los hace?",
+"你家有哪些家务？谁来做？",
+"What jobs are there in your home? Who does them?"
+],
+"ic": "1F41D",
+"lv": "5 页"
+},
+{
+"id": "bostezozab",
+"b": "bostezo",
+"es": "¿Por qué se pegan los bostezos?",
+"zh": "打哈欠为什么会传染？",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"Todos bostezamos: los niños, los mayores y también muchos animales.",
+"我们都会打哈欠：孩子、大人，还有很多动物。",
+"We all yawn: children, adults and many animals too."
+],
+[
+"Los bebés bostezan antes de nacer.",
+"宝宝出生前就会打哈欠。",
+"Babies yawn before they're born."
+],
+[
+"Bostezamos cuando tenemos sueño, pero también cuando estamos aburridos.",
+"我们困的时候打哈欠，无聊的时候也打。",
+"We yawn when we're sleepy, but also when we're bored."
+],
+[
+"Si tu amigo bosteza, tú también vas a bostezar. ¡Es muy difícil no hacerlo!",
+"如果你朋友打哈欠，你也会打。很难忍住！",
+"If your friend yawns, you're going to yawn too. It's very hard not to!"
+],
+[
+"Los científicos todavía estudian por qué pasa esto.",
+"科学家还在研究为什么会这样。",
+"Scientists are still studying why this happens."
+]
+],
+"q": [
+"¿Cuándo te aburres? ¿Qué haces entonces?",
+"你什么时候会无聊？那时你做什么？",
+"When do you get bored? What do you do then?"
+],
+"ic": "1F971",
+"lv": "5 页"
+},
+{
+"id": "cielozab",
+"b": "cielo",
+"es": "¿Por qué el cielo es azul?",
+"zh": "天空为什么是蓝色的？",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"La luz del sol parece blanca, pero tiene muchos colores dentro.",
+"阳光看起来是白色的，但里面有很多颜色。",
+"Sunlight looks white, but it has many colours inside."
+],
+[
+"Cuando llueve y hace sol, vemos el arcoíris: rojo, naranja, amarillo, verde, azul y violeta.",
+"又下雨又出太阳时，我们会看到彩虹：红、橙、黄、绿、蓝、紫。",
+"When it's raining and sunny, we see the rainbow: red, orange, yellow, green, blue and violet."
+],
+[
+"La luz azul se mueve por todo el cielo. Por eso el cielo es azul.",
+"蓝光在整个天空里跑来跑去，所以天空是蓝色的。",
+"Blue light moves all over the sky. That's why the sky is blue."
+],
+[
+"Por la tarde el sol está muy bajo, y vemos más el rojo.",
+"傍晚太阳很低，我们看到更多红色。",
+"In the evening the sun is very low, and we see more red."
+],
+[
+"En la luna no hay aire. ¡Allí el cielo es siempre negro!",
+"月球上没有空气，那里的天空永远是黑色的！",
+"On the moon there's no air. There the sky is always black!"
+]
+],
+"q": [
+"¿Has visto un arcoíris? ¿Dónde estabas?",
+"你见过彩虹吗？当时你在哪儿？",
+"Have you ever seen a rainbow? Where were you?"
+],
+"ic": "1F308",
+"lv": "5 页"
+},
+{
+"id": "lunazab",
+"b": "luna",
+"es": "Huellas en la Luna",
+"zh": "月球上的脚印",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"La primera persona llegó a la luna en 1969. Fue un viaje de cuatro días.",
+"1969 年，第一个人登上了月球。那次旅程用了四天。",
+"The first person reached the moon in 1969. It was a four-day trip."
+],
+[
+"Los astronautas caminaron, saltaron y cogieron piedras.",
+"宇航员在上面走路、跳跃、捡石头。",
+"The astronauts walked, jumped and picked up rocks."
+],
+[
+"En la luna pesas mucho menos que aquí. ¡Puedes saltar muy alto!",
+"在月球上，你比在这里轻得多，可以跳得很高！",
+"On the moon you weigh much less than here. You can jump very high!"
+],
+[
+"Sus huellas todavía están allí, porque no hay viento ni lluvia.",
+"他们的脚印现在还在，因为那里没有风也没有雨。",
+"Their footprints are still there, because there's no wind or rain."
+],
+[
+"Un día va a ir más gente. Quizás tú.",
+"将来会有更多人去。也许就是你。",
+"One day more people are going to go. Maybe you."
+]
+],
+"q": [
+"¿Qué llevarías en una maleta para ir a la luna?",
+"去月球你会在箱子里带什么？",
+"What would you take in a suitcase to go to the moon?"
+],
+"ic": "1F319",
+"lv": "5 页"
+},
+{
+"id": "cacaozab",
+"b": "cacao",
+"es": "El viaje del chocolate",
+"zh": "巧克力的旅行",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"Hace muchos años, en México bebían chocolate, pero no era dulce.",
+"很多年前，墨西哥人就喝巧克力，但那时不甜。",
+"Many years ago, in Mexico people drank chocolate, but it wasn't sweet."
+],
+[
+"El cacao era muy importante: ¡lo usaban como dinero!",
+"可可非常重要，人们把它当钱用！",
+"Cacao was very important: they used it as money!"
+],
+[
+"Los españoles lo llevaron a España y le pusieron azúcar.",
+"西班牙人把它带回西班牙，加了糖。",
+"The Spanish took it to Spain and put sugar in it."
+],
+[
+"Primero solo lo tomaban los ricos. Hoy lo come todo el mundo.",
+"开始只有有钱人喝。今天大家都吃。",
+"At first only rich people had it. Today everybody eats it."
+],
+[
+"En invierno, muchas familias de Madrid desayunan chocolate con churros.",
+"冬天，马德里很多家庭早餐吃巧克力配油条。",
+"In winter, many families in Madrid have chocolate and churros for breakfast."
+]
+],
+"q": [
+"¿Qué bebes en invierno? ¿Y en verano?",
+"冬天你喝什么？夏天呢？",
+"What do you drink in winter? And in summer?"
+],
+"ic": "1F36B",
+"lv": "5 页"
+},
+{
+"id": "arabezab",
+"b": "arabe",
+"es": "Palabras viajeras",
+"zh": "会旅行的单词",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"¿Sabes qué tienen en común el azúcar, la naranja y el arroz? ¡Sus nombres vienen del árabe!",
+"你知道糖、橙子和大米有什么共同点吗？它们的名字都来自阿拉伯语！",
+"Do you know what sugar, oranges and rice have in common? Their names come from Arabic!"
+],
+[
+"Hace muchos siglos, en España vivía gente que hablaba árabe.",
+"很多个世纪以前，西班牙住着说阿拉伯语的人。",
+"Many centuries ago, people who spoke Arabic lived in Spain."
+],
+[
+"Trajeron plantas nuevas, juegos y muchas palabras.",
+"他们带来了新的植物、游戏和很多单词。",
+"They brought new plants, games and many words."
+],
+[
+"Algunas empiezan por «al», como almohada o alfombra.",
+"有些以 al 开头，比如枕头和地毯。",
+"Some begin with “al”, like almohada or alfombra."
+],
+[
+"Hoy el español tiene también palabras del inglés: fútbol, champú o tableta.",
+"今天西班牙语里也有来自英语的词：足球、洗发水、平板。",
+"Today Spanish also has words from English: football, shampoo or tablet."
+]
+],
+"q": [
+"¿Qué palabras son iguales o parecidas en dos idiomas que hablas?",
+"你会说的两种语言里，哪些词一样或很像？",
+"Which words are the same or similar in two languages you speak?"
+],
+"ic": "1F4DC",
+"lv": "5 页"
+},
+{
+"id": "ajedrezzab",
+"b": "ajedrez",
+"es": "La reina que aprendió a correr",
+"zh": "学会奔跑的王后",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"El ajedrez nació en la India hace más de mil años.",
+"国际象棋一千多年前诞生在印度。",
+"Chess was born in India more than a thousand years ago."
+],
+[
+"Cada jugador tiene dieciséis piezas: un rey, una reina, torres, caballos y más.",
+"每位棋手有十六个棋子：国王、王后、车、马等等。",
+"Each player has sixteen pieces: a king, a queen, rooks, knights and more."
+],
+[
+"Las piezas se mueven de formas diferentes. El caballo es el único que salta.",
+"棋子走法不一样，只有马能跳。",
+"The pieces move in different ways. The knight is the only one that jumps."
+],
+[
+"Antes la reina era muy débil. En Valencia cambiaron las reglas y ahora es la más fuerte.",
+"以前王后很弱。后来在瓦伦西亚改了规则，现在她最厉害。",
+"Before, the queen was very weak. In Valencia they changed the rules and now she's the strongest."
+],
+[
+"Cuando el rey no puede escapar, dices «jaque mate» y ganas.",
+"国王逃不掉的时候，你说“将死”，就赢了。",
+"When the king can't escape, you say “checkmate” and you win."
+]
+],
+"q": [
+"¿A qué juegos de mesa sabes jugar?",
+"你会玩哪些桌上游戏？",
+"What board games can you play?"
+],
+"ic": "265F",
+"lv": "5 页"
+},
+{
+"id": "volantezab",
+"b": "volante",
+"es": "El deporte más rápido",
+"zh": "最快的运动",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"El bádminton es el deporte de raqueta más rápido del mundo.",
+"羽毛球是世界上最快的球拍运动。",
+"Badminton is the fastest racket sport in the world."
+],
+[
+"Se juega dentro, porque el viento mueve mucho el volante.",
+"要在室内打，因为风会把球吹跑。",
+"It's played indoors, because the wind moves the shuttlecock a lot."
+],
+[
+"El volante lleva dieciséis plumas y pesa muy poco: unos cinco gramos.",
+"羽毛球有十六根羽毛，很轻，大约五克。",
+"The shuttlecock has sixteen feathers and weighs very little: about five grams."
+],
+[
+"Para ganar un juego necesitas veintiún puntos.",
+"赢一局需要二十一分。",
+"To win a game you need twenty-one points."
+],
+[
+"Mucha gente juega en Asia, pero en España también hay una campeona olímpica: Carolina Marín.",
+"亚洲很多人打羽毛球，不过西班牙也有一位奥运冠军：卡罗琳娜·马林。",
+"Many people play in Asia, but Spain also has an Olympic champion: Carolina Marín."
+]
+],
+"q": [
+"¿Qué necesitas para tu deporte favorito?",
+"你最喜欢的运动需要什么？",
+"What do you need for your favourite sport?"
+],
+"ic": "1F3F8",
+"lv": "5 页"
+},
+{
+"id": "caminozab",
+"b": "camino",
+"es": "Siguiendo las flechas amarillas",
+"zh": "跟着黄色箭头走",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"El Camino de Santiago es muy famoso. Termina en una ciudad del norte: Santiago de Compostela.",
+"圣地亚哥之路很有名，终点是北部的一座城市：圣地亚哥-德孔波斯特拉。",
+"The Camino de Santiago is very famous. It ends in a city in the north: Santiago de Compostela."
+],
+[
+"Hay muchos caminos. El más conocido tiene casi ochocientos kilómetros.",
+"有很多条路线，最有名的将近八百公里。",
+"There are many routes. The best known is almost eight hundred kilometres long."
+],
+[
+"Para no perderte, tienes que seguir las flechas amarillas.",
+"要想不迷路，就得跟着黄色箭头走。",
+"So as not to get lost, you have to follow the yellow arrows."
+],
+[
+"La gente anda unas seis horas al día y duerme en albergues.",
+"人们每天走大约六个小时，住在旅舍里。",
+"People walk about six hours a day and sleep in hostels."
+],
+[
+"Algunos van a pie, otros en bici y otros a caballo.",
+"有人走路，有人骑车，还有人骑马。",
+"Some go on foot, others by bike and others on horseback."
+]
+],
+"q": [
+"¿Cuál es el viaje más largo que has hecho?",
+"你走过的最长的旅行是哪次？",
+"What's the longest trip you've ever done?"
+],
+"ic": "1F97E",
+"lv": "5 页"
+},
+{
+"id": "gaudizab",
+"b": "gaudi",
+"es": "El arquitecto que copiaba a los árboles",
+"zh": "向大树学习的建筑师",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"Antoni Gaudí nació en 1852. De pequeño estaba muchas veces enfermo.",
+"安东尼·高迪出生于 1852 年，小时候经常生病。",
+"Antoni Gaudí was born in 1852. As a child he was often ill."
+],
+[
+"Como no podía correr, miraba las plantas y los animales.",
+"因为不能跑，他就看植物和动物。",
+"Since he couldn't run, he looked at plants and animals."
+],
+[
+"De mayor hizo casas muy diferentes, con muchos colores y sin líneas rectas.",
+"长大后他建了很特别的房子，有很多颜色，没有直线。",
+"As an adult he made very different houses, with lots of colours and no straight lines."
+],
+[
+"En Barcelona hizo un parque con bancos y un dragón de trozos de platos.",
+"他在巴塞罗那建了一个公园，里面有长椅和一条用碎盘子做的龙。",
+"In Barcelona he made a park with benches and a dragon made of pieces of plates."
+],
+[
+"Su iglesia, la Sagrada Familia, empezó en 1882. ¡Más de un siglo de trabajo!",
+"他的教堂圣家堂从 1882 年开始建造，用了一百多年！",
+"His church, the Sagrada Familia, was started in 1882. More than a century of work!"
+]
+],
+"q": [
+"¿Cómo es el edificio más bonito de tu ciudad?",
+"你们城市最漂亮的建筑是什么样的？",
+"What's the most beautiful building in your city like?"
+],
+"ic": "26EA",
+"lv": "5 页"
+},
+{
+"id": "horariozab",
+"b": "horario",
+"es": "¿Por qué cenan tan tarde los españoles?",
+"zh": "西班牙人为什么这么晚吃晚饭？",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"Me llamo Hugo y vivo en Madrid. Me levanto a las siete y media.",
+"我叫 Hugo，住在马德里。我七点半起床。",
+"My name is Hugo and I live in Madrid. I get up at half past seven."
+],
+[
+"El colegio empieza a las nueve. A media mañana comemos un bocadillo pequeño.",
+"学校九点开始。上午中间我们吃一个小三明治。",
+"School starts at nine. In the middle of the morning we eat a small sandwich."
+],
+[
+"Comemos a las dos: primero, segundo y postre. ¡Es la comida más grande del día!",
+"两点吃午饭：头盘、主菜和甜点。这是一天里最丰盛的一餐！",
+"We have lunch at two: starter, main course and dessert. It's the biggest meal of the day!"
+],
+[
+"Por la tarde meriendo, hago los deberes y juego en el parque hasta las ocho.",
+"下午我吃点心、做作业，在公园玩到八点。",
+"In the afternoon I have a snack, do my homework and play in the park until eight."
+],
+[
+"Cenamos a las nueve y me acuesto a las diez. Mi prima de Alemania dice que es muy tarde.",
+"我们九点吃晚饭，我十点睡觉。我德国的表姐说太晚了。",
+"We have dinner at nine and I go to bed at ten. My cousin from Germany says it's very late."
+]
+],
+"q": [
+"Cuenta tu día: desde que te levantas hasta que te acuestas.",
+"讲讲你的一天：从起床到睡觉。",
+"Tell me about your day: from when you get up until you go to bed."
+],
+"ic": "1F558",
+"lv": "5 页"
+},
+{
+"id": "cartazab",
+"b": "carta",
+"es": "Una carta desde Madrid",
+"zh": "来自马德里的信",
+"by": "本应用原创短文，人物为虚构",
+"cl": "A2",
+"seg": [
+[
+"¡Hola! ¿Cómo estás? Soy Lucía, tu amiga de Madrid. Te escribo desde mi habitación nueva.",
+"你好！你好吗？我是你马德里的朋友 Lucía。我在新房间里给你写信。",
+"Hi! How are you? I'm Lucía, your friend from Madrid. I'm writing to you from my new room."
+],
+[
+"Hemos cambiado de casa. Ahora vivo cerca del parque y tengo una ventana muy grande.",
+"我们搬家了。现在我住在公园附近，有一扇很大的窗户。",
+"We've moved house. Now I live near the park and have a very big window."
+],
+[
+"La semana pasada fuimos a la piscina con la clase. Pablo perdió el gorro y nos reímos mucho.",
+"上个星期我们全班去游泳。Pablo 把泳帽弄丢了，我们笑坏了。",
+"Last week we went to the pool with the class. Pablo lost his cap and we laughed a lot."
+],
+[
+"Este verano voy a ir a la playa. ¿Y tú? ¿Vas a venir a España?",
+"今年夏天我要去海边。你呢？你要来西班牙吗？",
+"This summer I'm going to go to the beach. And you? Are you going to come to Spain?"
+],
+[
+"Escríbeme pronto, por favor. Un abrazo muy fuerte, Lucía.",
+"请快点给我写信。大大的拥抱，Lucía。",
+"Write to me soon, please. A very big hug, Lucía."
+]
+],
+"q": [
+"Escribe a Lucía: ¿qué hiciste la semana pasada?",
+"给 Lucía 写信：你上个星期做了什么？",
+"Write to Lucía: what did you do last week?"
+],
+"ic": "1F48C",
+"lv": "5 页"
+},
+{
+"id": "sinmovilzab",
+"b": "sinmovil",
+"es": "Un día sin pantallas",
+"zh": "没有屏幕的一天",
+"by": "本应用原创短文",
+"cl": "A2",
+"seg": [
+[
+"Mi hermana me dijo: «Tú no puedes estar un día sin móvil». Yo dije: «¡Sí puedo!».",
+"姐姐对我说：“你不可能一天不用手机。”我说：“我可以！”",
+"My sister said to me: “You can't go a day without your phone.” I said: “Yes, I can!”"
+],
+[
+"Por la mañana estaba muy nervioso. En el autobús miré por la ventana y vi cosas nuevas.",
+"早上我很不自在。在公交车上我看着窗外，发现了新东西。",
+"In the morning I was very nervous. On the bus I looked out of the window and saw new things."
+],
+[
+"En el recreo jugué con mis compañeros. Fue muy divertido.",
+"课间我和同学们玩，很开心。",
+"At break time I played with my classmates. It was great fun."
+],
+[
+"Por la tarde jugué a las cartas con mi abuelo. ¡Me ganó tres veces!",
+"下午我和爷爷打牌。他赢了我三次！",
+"In the afternoon I played cards with my grandfather. He beat me three times!"
+],
+[
+"Por la noche cogí el móvil. Tenía muchos mensajes, pero solo uno era importante.",
+"晚上我拿起手机。有很多消息，但只有一条是重要的。",
+"In the evening I picked up my phone. I had lots of messages, but only one was important."
+]
+],
+"q": [
+"¿Qué hiciste ayer sin pantallas?",
+"昨天不看屏幕的时候你做了什么？",
+"What did you do yesterday without screens?"
+],
+"ic": "1F4F5",
+"lv": "5 页"
+},
+{
+"id": "ladronzab",
+"b": "ladron",
+"es": "El ladrón de bocadillos",
+"zh": "三明治小偷",
+"by": "本应用原创短文，人物为虚构",
+"cl": "A2",
+"seg": [
+[
+"Esta semana ha pasado algo raro en mi clase. El lunes desapareció el bocadillo de Marta.",
+"这个星期班上发生了怪事。星期一，Marta 的三明治不见了。",
+"Something strange has happened in my class this week. On Monday Marta's sandwich disappeared."
+],
+[
+"El martes desapareció el de Pablo y el miércoles, el mío. ¿Quién era el ladrón?",
+"星期二是 Pablo 的，星期三是我的。谁是小偷？",
+"On Tuesday Pablo's disappeared, and on Wednesday, mine. Who was the thief?"
+],
+[
+"Buscamos pistas. Había pan en el suelo y la ventana estaba abierta.",
+"我们找线索。地上有面包屑，窗户开着。",
+"We looked for clues. There was bread on the floor and the window was open."
+],
+[
+"El jueves pusimos un bocadillo en la mesa y nos escondimos en el armario.",
+"星期四，我们在桌上放了一个三明治，躲进柜子里。",
+"On Thursday we put a sandwich on the table and hid in the cupboard."
+],
+[
+"¡Entró un gato naranja! Cogió el bocadillo y salió al jardín.",
+"进来了一只橘猫！它叼起三明治，去了花园。",
+"An orange cat came in! It took the sandwich and went out to the garden."
+],
+[
+"Allí tenía cuatro gatitos muy pequeños. Desde ese día, siempre traemos comida para ellos.",
+"那儿有四只很小的小猫。从那天起，我们总是给它们带吃的。",
+"There it had four tiny kittens. Since that day, we always bring food for them."
+]
+],
+"q": [
+"¿Has encontrado un animal en la calle? ¿Qué hiciste?",
+"你在街上遇到过小动物吗？你怎么做的？",
+"Have you ever found an animal in the street? What did you do?"
+],
+"ic": "1F575",
+"lv": "6 页"
 }
 ];
 const TEST=[

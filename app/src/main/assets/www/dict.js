@@ -9797,6 +9797,1327 @@ const DICT={
 ],
 "zoo": ["zoo",
 "动物园"
+],
+"aaa": ["aaah",
+"啊（张嘴声）"
+],
+"ábrela": ["open it",
+"把它打开",
+"abrir"
+],
+"abrí": ["I opened",
+"我打开了",
+"abrir"
+],
+"aburres": ["you get bored",
+"你觉得无聊",
+"aburrir"
+],
+"aburrido": ["bored, boring",
+"无聊的"
+],
+"aburridos": ["bored",
+"无聊的（复数）",
+"aburrido"
+],
+"acostaste": ["you went to bed",
+"你睡下了",
+"acostar"
+],
+"acosté": ["I went to bed",
+"我睡下了",
+"acostar"
+],
+"actividades": ["activities",
+"活动（复数）",
+"actividad"
+],
+"acuestas": ["you go to bed",
+"你上床睡觉",
+"acostar"
+],
+"acuesto": ["I go to bed",
+"我上床睡觉",
+"acostar"
+],
+"aficiones": ["hobbies",
+"爱好（复数）",
+"afición"
+],
+"algunas": ["some",
+"一些（阴性）",
+"alguno"
+],
+"amarillo": ["yellow",
+"黄色的"
+],
+"antiguo": ["old, ancient",
+"古老的"
+],
+"aprendiendo": ["learning",
+"正在学",
+"aprender"
+],
+"aprendieron": ["they learned",
+"他们学会了",
+"aprender"
+],
+"aquellas": ["those (over there)",
+"远处那些（阴性）",
+"aquel"
+],
+"aros": ["rings, hoops",
+"圈（复数）",
+"aro"
+],
+"arreglamos": ["we fix",
+"我们修理",
+"arreglar"
+],
+"arte": ["art",
+"艺术"
+],
+"ascensor": ["lift",
+"电梯"
+],
+"ayudarlos": ["help them",
+"帮助它们",
+"ayudar"
+],
+"ayudó": ["he/she helped",
+"他/她帮助了",
+"ayudar"
+],
+"bañamos": ["we bathe, went in the water",
+"我们下水游泳",
+"bañar"
+],
+"baño": ["bathroom",
+"浴室，厕所"
+],
+"bebe": ["drink; he/she drinks",
+"喝；他/她喝",
+"beber"
+],
+"bebes": ["you drink",
+"你喝",
+"beber"
+],
+"bebés": ["babies",
+"宝宝（复数）",
+"bebé"
+],
+"bebían": ["they used to drink",
+"他们（以前）喝",
+"beber"
+],
+"bebieron": ["they drank",
+"他们喝了",
+"beber"
+],
+"bicis": ["bikes",
+"自行车（复数）",
+"bici"
+],
+"bocadillos": ["sandwiches",
+"长面包三明治（复数）",
+"bocadillo"
+],
+"bolsa": ["bag",
+"袋子"
+],
+"bolso": ["handbag",
+"手提包"
+],
+"bostezamos": ["we yawn",
+"我们打哈欠",
+"bostezar"
+],
+"bote": ["jar",
+"罐子"
+],
+"botón": ["button",
+"扣子，按钮"
+],
+"burbuja": ["bubble",
+"泡泡"
+],
+"buscamos": ["we look for",
+"我们找",
+"buscar"
+],
+"caballeros": ["knights",
+"骑士（复数）",
+"caballero"
+],
+"caballo": ["horse; knight (chess)",
+"马"
+],
+"café": ["coffee",
+"咖啡"
+],
+"caído": ["fallen",
+"摔倒了",
+"caer"
+],
+"cajas": ["boxes",
+"盒子（复数）",
+"caja"
+],
+"caliento": ["I heat",
+"我加热",
+"calentar"
+],
+"cambiamos": ["we change",
+"我们换",
+"cambiar"
+],
+"cambiaron": ["they changed",
+"他们改变了",
+"cambiar"
+],
+"caminó": ["he/she walked",
+"他/她走了",
+"caminar"
+],
+"caminos": ["paths, routes",
+"路（复数）",
+"camino"
+],
+"campeona": ["champion (woman)",
+"女冠军",
+"campeón"
+],
+"cangrejos": ["crabs",
+"螃蟹（复数）",
+"cangrejo"
+],
+"cansada": ["tired",
+"累的（阴性）",
+"cansado"
+],
+"cansado": ["tired",
+"累的"
+],
+"cansancio": ["tiredness",
+"疲劳"
+],
+"capítulos": ["episodes, chapters",
+"集，章（复数）",
+"capítulo"
+],
+"carne": ["meat",
+"肉"
+],
+"caro": ["expensive",
+"贵的"
+],
+"cartel": ["poster",
+"海报"
+],
+"cartero": ["postman",
+"邮递员"
+],
+"casco": ["helmet",
+"头盔"
+],
+"casó": ["he/she got married",
+"他/她结婚了",
+"casar"
+],
+"caza": ["he/she hunts",
+"它捕猎",
+"cazar"
+],
+"cereza": ["cherry",
+"樱桃"
+],
+"champú": ["shampoo",
+"洗发水"
+],
+"chica": ["girl",
+"女孩"
+],
+"choque": ["crash, bump",
+"碰撞"
+],
+"chulas": ["cool, pretty",
+"好看的，酷的（阴性复数）",
+"chulo"
+],
+"ciencia": ["science",
+"科学"
+],
+"ciento": ["hundred (and…)",
+"一百（零几）"
+],
+"ciudades": ["cities",
+"城市（复数）",
+"ciudad"
+],
+"cocináis": ["you (all) cook",
+"你们做饭",
+"cocinar"
+],
+"cogemos": ["we take",
+"我们坐（车），拿",
+"coger"
+],
+"cogerlas": ["take them",
+"拿它们",
+"coger"
+],
+"cogido": ["taken",
+"拿了",
+"coger"
+],
+"comedor": ["dining room, canteen",
+"食堂，餐厅"
+],
+"comimos": ["we ate",
+"我们吃了",
+"comer"
+],
+"comió": ["he/she ate",
+"他/她吃了",
+"comer"
+],
+"comiste": ["you ate",
+"你吃了",
+"comer"
+],
+"comisteis": ["you (all) ate",
+"你们吃了",
+"comer"
+],
+"compañeros": ["classmates",
+"同学（复数）",
+"compañero"
+],
+"compartes": ["you share",
+"你分享",
+"compartir"
+],
+"compráis": ["you (all) buy",
+"你们买",
+"comprar"
+],
+"compraste": ["you bought",
+"你买了",
+"comprar"
+],
+"común": ["common",
+"共同的"
+],
+"conciertos": ["concerts",
+"音乐会（复数）",
+"concierto"
+],
+"conocido": ["known",
+"有名的，认识的",
+"conocer"
+],
+"contestaban": ["they were answering",
+"它们回答",
+"contestar"
+],
+"contó": ["he/she counted, told",
+"他/她数了，讲了",
+"contar"
+],
+"contra": ["against",
+"对，反对"
+],
+"corría": ["he/she was running",
+"他/她跑着",
+"correr"
+],
+"cortar": ["to cut",
+"剪，切"
+],
+"cortarlas": ["to cut them",
+"把它们切开",
+"cortar"
+],
+"cortas": ["you cut",
+"你剪，你切到",
+"cortar"
+],
+"cortos": ["short",
+"短的（复数）",
+"corto"
+],
+"cose": ["he/she sews",
+"他/她缝",
+"coser"
+],
+"crecer": ["to grow",
+"长大"
+],
+"creció": ["it grew",
+"它长大了",
+"crecer"
+],
+"cuáles": ["which (ones)",
+"哪些",
+"cuál"
+],
+"cuchara": ["spoon",
+"勺子"
+],
+"cuchillo": ["knife",
+"刀"
+],
+"cuentan": ["they tell",
+"他们讲",
+"contar"
+],
+"cuidadoso": ["careful",
+"细心的"
+],
+"cuidan": ["they look after",
+"他们照顾",
+"cuidar"
+],
+"darles": ["to give them",
+"给他们",
+"dar"
+],
+"darnos": ["to give us",
+"给我们",
+"dar"
+],
+"dárselos": ["to give them to him/her",
+"把它们给他/她",
+"dar"
+],
+"débil": ["weak",
+"弱的"
+],
+"dejado": ["left",
+"留下，放在",
+"dejar"
+],
+"dejaste": ["you left",
+"你留下了，你放了",
+"dejar"
+],
+"delegada": ["class rep (girl)",
+"班长（女）",
+"delegado"
+],
+"dentista": ["dentist",
+"牙医"
+],
+"desayunan": ["they have breakfast",
+"他们吃早餐",
+"desayunar"
+],
+"desayunar": ["to have breakfast",
+"吃早餐"
+],
+"descansar": ["to rest",
+"休息"
+],
+"desperté": ["I woke up",
+"我醒了",
+"despertar"
+],
+"diferentes": ["different",
+"不同的（复数）",
+"diferente"
+],
+"difíciles": ["difficult",
+"难的（复数）",
+"difícil"
+],
+"dije": ["I said",
+"我说了",
+"decir"
+],
+"disfrazaste": ["you dressed up",
+"你化装了",
+"disfrazar"
+],
+"divertidas": ["fun",
+"好玩的（阴性复数）",
+"divertido"
+],
+"divertidos": ["fun",
+"好玩的（复数）",
+"divertido"
+],
+"dormí": ["I slept, fell asleep",
+"我睡（着）了",
+"dormir"
+],
+"ducharnos": ["to shower (us)",
+"（我们）洗澡",
+"duchar"
+],
+"ejercicios": ["exercises",
+"练习（复数）",
+"ejercicio"
+],
+"empecé": ["I started",
+"我开始了",
+"empezar"
+],
+"empezaste": ["you started",
+"你开始了",
+"empezar"
+],
+"encantan": ["I love (them)",
+"非常喜欢（复数）",
+"encantar"
+],
+"encontré": ["I found",
+"我找到了",
+"encontrar"
+],
+"encuentran": ["they find",
+"它们找到",
+"encontrar"
+],
+"enfadas": ["you get angry",
+"你生气",
+"enfadar"
+],
+"enfermedades": ["diseases",
+"疾病（复数）",
+"enfermedad"
+],
+"enseña": ["he/she teaches, shows",
+"他/她教，给看",
+"enseñar"
+],
+"enseñar": ["to show, teach",
+"给人看，教"
+],
+"enseñas": ["you show, teach",
+"你给看，你教",
+"enseñar"
+],
+"enseño": ["I show, teach",
+"我给看，我教",
+"enseñar"
+],
+"entendió": ["he/she understood",
+"他/她明白了",
+"entender"
+],
+"entramos": ["we go in",
+"我们进去",
+"entrar"
+],
+"entrenado": ["trained",
+"训练过",
+"entrenar"
+],
+"esconde": ["hide",
+"藏",
+"esconder"
+],
+"escondió": ["he/she hid",
+"他/她藏了",
+"esconder"
+],
+"escribo": ["I write",
+"我写",
+"escribir"
+],
+"escuchar": ["to listen",
+"听"
+],
+"espadas": ["swords",
+"剑（复数）",
+"espada"
+],
+"esperamos": ["we wait",
+"我们等",
+"esperar"
+],
+"esperaros": ["to wait for you (all)",
+"等你们",
+"esperar"
+],
+"estadio": ["stadium",
+"体育场"
+],
+"estudian": ["they study",
+"他们学习，研究",
+"estudiar"
+],
+"estuviste": ["you were",
+"你（当时）在，是",
+"estar"
+],
+"exacto": ["exactly",
+"对，没错"
+],
+"faltaban": ["were missing",
+"少了，缺了",
+"faltar"
+],
+"famoso": ["famous",
+"有名的"
+],
+"favoritos": ["favourite",
+"最喜欢的（复数）",
+"favorito"
+],
+"ficha": ["counter, piece",
+"棋子"
+],
+"flan": ["crème caramel",
+"焦糖布丁"
+],
+"flequillo": ["fringe",
+"刘海"
+],
+"formas": ["ways, shapes",
+"方式，形状（复数）",
+"forma"
+],
+"frecuencia": ["frequency",
+"频率"
+],
+"fresas": ["strawberries",
+"草莓（复数）",
+"fresa"
+],
+"ganaron": ["they won",
+"他们赢了",
+"ganar"
+],
+"ganó": ["he/she won",
+"他/她赢了",
+"ganar"
+],
+"gazpacho": ["cold tomato soup",
+"西班牙番茄冷汤"
+],
+"gorro": ["cap, hat",
+"帽子，泳帽"
+],
+"gramos": ["grams",
+"克（复数）",
+"gramo"
+],
+"guantes": ["gloves",
+"手套（复数）",
+"guante"
+],
+"guardado": ["put away",
+"收好了",
+"guardar"
+],
+"guay": ["cool",
+"酷，棒"
+],
+"guitarra": ["guitar",
+"吉他"
+],
+"gustaba": ["used to like",
+"（以前）喜欢",
+"gustar"
+],
+"gustar": ["to like",
+"（让人）喜欢"
+],
+"habló": ["he/she spoke",
+"他/她说了话",
+"hablar"
+],
+"horror": ["horror",
+"可怕"
+],
+"hospital": ["hospital",
+"医院"
+],
+"hugo": ["Hugo (name)",
+"Hugo（人名）"
+],
+"iban": ["they used to go",
+"他们（以前）去",
+"ir"
+],
+"ida": ["outward trip",
+"去程"
+],
+"iguales": ["the same",
+"一样的（复数）",
+"igual"
+],
+"infusión": ["herbal tea",
+"花草茶"
+],
+"josé": ["José (name)",
+"José（人名）"
+],
+"jugador": ["player",
+"玩家，球员"
+],
+"jugáis": ["you (all) play",
+"你们玩，比赛",
+"jugar"
+],
+"jugaste": ["you played",
+"你玩了",
+"jugar"
+],
+"jugué": ["I played",
+"我玩了",
+"jugar"
+],
+"juguetes": ["toys",
+"玩具（复数）",
+"juguete"
+],
+"julio": ["July",
+"七月"
+],
+"lavado": ["washed",
+"洗了",
+"lavar"
+],
+"leones": ["lions",
+"狮子（复数）",
+"león"
+],
+"levantarnos": ["to get up (us)",
+"（我们）起床",
+"levantar"
+],
+"levantas": ["you get up",
+"你起床",
+"levantar"
+],
+"limón": ["lemon",
+"柠檬"
+],
+"limpian": ["they clean",
+"他们打扫",
+"limpiar"
+],
+"limpias": ["clean",
+"干净的（阴性复数）",
+"limpio"
+],
+"llamar": ["to call",
+"叫，打电话"
+],
+"llego": ["I arrive",
+"我到",
+"llegar"
+],
+"llevarte": ["to take (you)",
+"你带走",
+"llevar"
+],
+"lloró": ["he/she cried",
+"他/她哭了",
+"llorar"
+],
+"lobo": ["wolf",
+"狼"
+],
+"máscara": ["mask",
+"面具"
+],
+"mayores": ["older; grown-ups",
+"年纪大的；大人",
+"mayor"
+],
+"medalla": ["medal",
+"奖牌"
+],
+"menor": ["younger, smaller",
+"年纪小的"
+],
+"merendado": ["had a snack",
+"吃过点心",
+"merendar"
+],
+"meriendo": ["I have a snack",
+"我吃点心",
+"merendar"
+],
+"meta": ["finish line, goal",
+"终点"
+],
+"mirado": ["looked",
+"看过",
+"mirar"
+],
+"mono": ["monkey",
+"猴子"
+],
+"monos": ["monkeys",
+"猴子（复数）",
+"mono"
+],
+"mueve": ["it moves",
+"它动",
+"mover"
+],
+"mueven": ["they move",
+"它们移动",
+"mover"
+],
+"mueves": ["you move",
+"你移动",
+"mover"
+],
+"músico": ["musician",
+"音乐家"
+],
+"nacer": ["to be born",
+"出生"
+],
+"nadamos": ["we swim",
+"我们游泳",
+"nadar"
+],
+"nadaron": ["they swam",
+"他们游泳了",
+"nadar"
+],
+"nado": ["I swim",
+"我游泳",
+"nadar"
+],
+"navidad": ["Christmas",
+"圣诞节"
+],
+"necesita": ["he/she needs",
+"他/她需要",
+"necesitar"
+],
+"necesitamos": ["we need",
+"我们需要",
+"necesitar"
+],
+"nevera": ["fridge",
+"冰箱"
+],
+"ningún": ["not any",
+"一个也没有",
+"ninguno"
+],
+"niñas": ["girls",
+"女孩（复数）",
+"niña"
+],
+"nochevieja": ["New Year's Eve",
+"除夕（12月31日）"
+],
+"nombres": ["names",
+"名字（复数）",
+"nombre"
+],
+"nosotras": ["we (girls)",
+"我们（女）",
+"nosotros"
+],
+"oh": ["oh",
+"哦"
+],
+"olímpica": ["Olympic",
+"奥运的（阴性）",
+"olímpico"
+],
+"olvidé": ["I forgot",
+"我忘了",
+"olvidar"
+],
+"ordenado": ["tidied",
+"整理好了",
+"ordenar"
+],
+"ordenas": ["you tidy",
+"你整理",
+"ordenar"
+],
+"original": ["original",
+"有创意的"
+],
+"oso": ["bear",
+"熊"
+],
+"palacio": ["palace",
+"宫殿"
+],
+"papeles": ["papers",
+"纸（复数）",
+"papel"
+],
+"pare": ["stop (polite)",
+"请停",
+"parar"
+],
+"parecidas": ["similar",
+"相似的（阴性复数）",
+"parecido"
+],
+"parezco": ["I look, seem",
+"我看起来",
+"parecer"
+],
+"paró": ["he/she stopped, saved",
+"他/她停下，挡住了",
+"parar"
+],
+"pasaporte": ["passport",
+"护照"
+],
+"patos": ["ducks",
+"鸭子（复数）",
+"pato"
+],
+"peces": ["fish (plural)",
+"鱼（复数）",
+"pez"
+],
+"pegamento": ["glue",
+"胶水"
+],
+"pelotas": ["balls",
+"球（复数）",
+"pelota"
+],
+"pensado": ["thought",
+"想过",
+"pensar"
+],
+"pequeños": ["small",
+"小的（复数）",
+"pequeño"
+],
+"perderte": ["to get lost (you)",
+"你迷路",
+"perder"
+],
+"perdieron": ["they lost",
+"他们弄丢了，输了",
+"perder"
+],
+"perfecta": ["perfect",
+"完美的（阴性）",
+"perfecto"
+],
+"pesas": ["you weigh",
+"你重（多少）",
+"pesar"
+],
+"pez": ["fish",
+"鱼（活的）"
+],
+"piano": ["piano",
+"钢琴"
+],
+"pierdes": ["you lose",
+"你输，你丢",
+"perder"
+],
+"pierdo": ["I lose",
+"我丢，我输",
+"perder"
+],
+"piña": ["pineapple",
+"菠萝"
+],
+"plantado": ["planted",
+"种过",
+"plantar"
+],
+"plantaron": ["they planted",
+"他们种了",
+"plantar"
+],
+"poca": ["little",
+"很少的（阴性）",
+"poco"
+],
+"pocos": ["few",
+"很少的（复数）",
+"poco"
+],
+"pondrías": ["you would put",
+"你会放，你会起（名）",
+"poner"
+],
+"ponerla": ["to put it",
+"把它放",
+"poner"
+],
+"practico": ["I practise",
+"我练习",
+"practicar"
+],
+"preguntamos": ["we ask",
+"我们问",
+"preguntar"
+],
+"preocupéis": ["(don't) worry",
+"（你们别）担心",
+"preocupar"
+],
+"preparan": ["they prepare",
+"他们准备",
+"preparar"
+],
+"prima": ["cousin (girl)",
+"表姐妹，堂姐妹",
+"primo"
+],
+"primo": ["cousin (boy)",
+"表兄弟，堂兄弟"
+],
+"prohibido": ["forbidden",
+"禁止的"
+],
+"próximo": ["next",
+"下一个"
+],
+"pruébalo": ["try it",
+"尝尝它，试试",
+"probar"
+],
+"puntas": ["tips, ends",
+"末端，发梢（复数）",
+"punta"
+],
+"puntos": ["points",
+"分，点（复数）",
+"punto"
+],
+"pusieron": ["they put",
+"他们放了",
+"poner"
+],
+"puzles": ["puzzles",
+"拼图（复数）",
+"puzle"
+],
+"quedasteis": ["you (all) came, met",
+"你们得了（名次）",
+"quedar"
+],
+"quedo": ["I stay",
+"我留下",
+"quedar"
+],
+"querían": ["they wanted",
+"他们想",
+"querer"
+],
+"quiso": ["he/she wanted",
+"他/她想",
+"querer"
+],
+"rana": ["frog",
+"青蛙"
+],
+"rara": ["strange",
+"奇怪的（阴性）",
+"raro"
+],
+"refresco": ["soft drink",
+"汽水"
+],
+"reía": ["he/she was laughing",
+"他/她在笑",
+"reír"
+],
+"reímos": ["we laugh(ed)",
+"我们笑（了）",
+"reír"
+],
+"revancha": ["rematch",
+"再比一次"
+],
+"riendo": ["laughing",
+"在笑",
+"reír"
+],
+"ríes": ["you laugh",
+"你笑",
+"reír"
+],
+"rio": ["he/she laughed",
+"他/她笑了",
+"reír"
+],
+"robó": ["he/she stole",
+"他/她偷了",
+"robar"
+],
+"robot": ["robot",
+"机器人"
+],
+"sábana": ["sheet",
+"床单"
+],
+"sabían": ["they knew",
+"他们知道，会",
+"saber"
+],
+"saca": ["he/she takes out",
+"他/她拿出，带出去",
+"sacar"
+],
+"sacado": ["taken out, got",
+"得到，拿出",
+"sacar"
+],
+"sacas": ["you get, take out",
+"你得到，拿出",
+"sacar"
+],
+"saco": ["I get, take out",
+"我得到，拿出",
+"sacar"
+],
+"salta": ["it jumps",
+"它跳",
+"saltar"
+],
+"saltar": ["to jump",
+"跳"
+],
+"saltaron": ["they jumped",
+"他们跳了",
+"saltar"
+],
+"san": ["Saint",
+"圣（某某）"
+],
+"sandía": ["watermelon",
+"西瓜"
+],
+"sano": ["healthy",
+"健康的"
+],
+"saqué": ["I took out",
+"我带出去了，得到了",
+"sacar"
+],
+"seguir": ["to follow",
+"跟着，继续"
+],
+"segundos": ["seconds; second",
+"第二（复数）；秒",
+"segundo"
+],
+"sello": ["stamp",
+"邮票"
+],
+"sentáis": ["you (all) sit",
+"你们坐",
+"sentar"
+],
+"sentaron": ["they sat",
+"他们坐下了",
+"sentar"
+],
+"señora": ["lady, Mrs",
+"女士，太太"
+],
+"sevilla": ["Seville",
+"塞维利亚"
+],
+"sienta": ["he/she sits",
+"他/她坐",
+"sentar"
+],
+"subió": ["he/she climbed",
+"他/她爬上去了",
+"subir"
+],
+"sur": ["south",
+"南方"
+],
+"tenían": ["they had",
+"他们（当时）有",
+"tener"
+],
+"termina": ["it finishes",
+"它结束",
+"terminar"
+],
+"terminamos": ["we finish",
+"我们结束，做完",
+"terminar"
+],
+"terminando": ["finishing",
+"正在结束",
+"terminar"
+],
+"terminas": ["you finish",
+"你结束",
+"terminar"
+],
+"terminé": ["I finished",
+"我做完了",
+"terminar"
+],
+"texto": ["text, lines",
+"台词，课文"
+],
+"tigre": ["tiger",
+"老虎"
+],
+"tijeras": ["scissors",
+"剪刀"
+],
+"tíos": ["aunt and uncle",
+"叔叔阿姨",
+"tío"
+],
+"tiras": ["you throw",
+"你扔，掷",
+"tirar"
+],
+"título": ["title",
+"标题"
+],
+"toallas": ["towels",
+"毛巾（复数）",
+"toalla"
+],
+"tocar": ["to play (music), touch",
+"弹奏，摸"
+],
+"tocas": ["you play (music)",
+"你弹奏",
+"tocar"
+],
+"toco": ["I play (music)",
+"我弹奏",
+"tocar"
+],
+"tomaban": ["they used to have",
+"他们（以前）喝，吃",
+"tomar"
+],
+"tomado": ["had, taken",
+"喝了，拿了",
+"tomar"
+],
+"toqué": ["I played (music)",
+"我弹奏了",
+"tocar"
+],
+"torres": ["towers, rooks",
+"塔，车（复数）",
+"torre"
+],
+"tos": ["cough",
+"咳嗽"
+],
+"total": ["total",
+"总共"
+],
+"trabajó": ["he/she worked",
+"他/她工作了",
+"trabajar"
+],
+"traemos": ["we bring",
+"我们带来",
+"traer"
+],
+"tristes": ["sad",
+"难过的（复数）",
+"triste"
+],
+"usaron": ["they used",
+"他们用了",
+"usar"
+],
+"usas": ["you use",
+"你用",
+"usar"
+],
+"usé": ["I used",
+"我用了",
+"usar"
+],
+"uso": ["I use",
+"我用",
+"usar"
+],
+"usó": ["he/she used",
+"他/她用了",
+"usar"
+],
+"útiles": ["useful",
+"有用的（复数）",
+"útil"
+],
+"uva": ["grape",
+"葡萄"
+],
+"vacío": ["empty",
+"空的"
+],
+"veintiún": ["twenty-one",
+"二十一"
+],
+"venden": ["they sell",
+"他们卖",
+"vender"
+],
+"venderlos": ["to sell them",
+"卖它们",
+"vender"
+],
+"viajaron": ["they travelled",
+"他们旅行了",
+"viajar"
+],
+"vimos": ["we saw",
+"我们看到了",
+"ver"
+],
+"viniste": ["you came",
+"你来了",
+"venir"
+],
+"violeta": ["violet",
+"紫色"
+],
+"visitaba": ["he/she used to visit",
+"我/他常去看望",
+"visitar"
+],
+"visitó": ["he/she visited",
+"他/她拜访了",
+"visitar"
+],
+"viví": ["I lived",
+"我住过",
+"vivir"
+],
+"vivido": ["lived",
+"住过",
+"vivir"
+],
+"vivió": ["he/she lived",
+"他/她住过",
+"vivir"
+],
+"volaban": ["they were flying",
+"它们飞着",
+"volar"
+],
+"volvían": ["they were going back",
+"她们往回走",
+"volver"
+],
+"vuelven": ["they return",
+"它们回来",
+"volver"
 ]
 };
 const PHR=[

@@ -73,7 +73,8 @@ const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
 const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 // ---- levels: every scene and text exists once per finished level ----
-const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','B1'];
+const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1'];
+const near=l=>LVS.slice(0,LVS.indexOf(l)+1).filter(x=>READY.includes(x)).pop();
 const curLv=()=>READY.includes(S.lv)?S.lv:'B1',setLv=l=>{S.lv=l;save()};
 const atLv=l=>SCENES.filter(s=>l==='B1'?!s.b:s.lv===l),stLv=l=>STORIES.filter(s=>(s.cl||'B1')===l);
 function home(){
@@ -169,7 +170,7 @@ function makePlan(a){
   const far=s=>Math.abs(LEV.indexOf(s.lv)-LEV.indexOf(want)),fit=s=>{const i=weak.findIndex(w=>TRAIN[s.b||s.id].includes(w));return i<0?3:i};
   const sc3=[...SCENES].sort((x,y)=>fresh(x)-fresh(y)||far(x)-far(y)||fit(x)-fit(y)).slice(0,3);
   const tasks=[];weak.forEach((w,i)=>{tasks.push({t:'d',id:w+(sk[w].miss.length?cl(sk[w].miss[0]):up)});tasks.push({t:'c',id:sc3[i].id})});
-  const ts=stLv(at>1?'B1':'A1'),s=ts.find(s=>!S.read[s.id])||ts[0];tasks.push({t:'s',id:s.id});
+  const ts=stLv(near(lv)),s=ts.find(s=>!S.read[s.id])||ts[0];tasks.push({t:'s',id:s.id});
   return {lv,d:day(),ok:a.filter(x=>x===0).length,by,sk,weak:weak.filter(w=>sk[w].miss.length),tasks,a}}
 const gap=q=>q.q.replace('___','<span class="gap">＿＿＿</span>');
 function test(){
@@ -177,7 +178,7 @@ function test(){
   v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">水平测试</h1><p>第 ${i+1} / 20 题${i?'':'。不计时，不会就点“我不会”，猜对了反而测不准。'}</p></div></div><div class="bar"><i style="width:${i*5}%"></i></div><div class="box">${q.s==='oido'?pl('test-'+i,'再听一遍'):''}<p class="cue" style="margin:0" lang="${q.q.includes('___')?'es':'zh'}">${gap(q)}</p></div>${sh([0,1,2]).map(k=>`<button class="op" data-k="${k}">${q.o[k]}</button>`).join('')}<button class="op idk" data-k="-1">我不会</button>${i?'<button class="b" id="pv">上一题</button>':''}`;
   if(q.s==='oido')say('test-'+i);
   const re=()=>{stop();v.innerHTML='';test();scrollTo(0,0)};
-  $$('.op').forEach(b=>b.onclick=()=>{a.push(+b.dataset.k);if(a.length<20)return re();S.pl=makePlan(a);S.tp=null;S.lv=S.pl.lv==='A1'?'A1':'B1';active();stop();location.hash='plan'});
+  $$('.op').forEach(b=>b.onclick=()=>{a.push(+b.dataset.k);if(a.length<20)return re();S.pl=makePlan(a);S.tp=null;S.lv=near(S.pl.lv);active();stop();location.hash='plan'});
   if(i)$('#pv').onclick=()=>{a.pop();re()}}
 function plan(){const p=S.pl;if(!p){location.hash='test';return}
   const n=p.tasks.findIndex(x=>!isDone(x)),bad=TEST.map((q,i)=>[q,i]).filter(([,i])=>p.a[i]!==0);
