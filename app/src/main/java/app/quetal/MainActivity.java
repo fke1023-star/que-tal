@@ -10,7 +10,7 @@ import android.webkit.*;
 import java.io.*;
 import java.util.*;
 
-/** Shows the offline web app in assets/www. Pages are served only from the APK, never from the network. */
+/** Shows the offline web app in assets/www. Pages come only from the APK; the network is used only for accounts. */
 public class MainActivity extends Activity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final int MIC = 1;
@@ -30,6 +30,8 @@ public class MainActivity extends Activity {
             @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
                 Uri u = r.getUrl();
                 if (!"https".equals(u.getScheme())) return null; // blob: and data:
+                if (u.getHost() != null && u.getHost().endsWith(".supabase.co") && u.getPath() != null
+                        && u.getPath().startsWith("/rest/v1/rpc/qt_")) return null; // account sign-in and progress
                 if (HOST.equals(u.getHost()) && u.getPath() != null) {
                     try {
                         return new WebResourceResponse(mime(u.getPath()), "utf-8", getAssets().open("www" + u.getPath()));

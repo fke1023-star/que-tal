@@ -2,16 +2,36 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const KEY='quetal1',STEPS=['听一听','接上话','连成句','演一演','自由聊'];
 const day=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-// ---- progress (this device only) ----
-let S={done:{},srs:{},days:[],read:{}};
-try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+// ---- account and progress. Without CLOUD there are no accounts and progress stays on this device ----
+const cloud=typeof CLOUD!=='undefined'&&!!CLOUD.url,get=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch{return null}},put=(k,x)=>{try{x==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(x))}catch{}};
+let me=cloud?get('quetalA'):null,S,dirty=0,timer=0,net='';
+const box=()=>me?KEY+':'+me.name:KEY,blank=()=>({done:{},srs:{},days:[],read:{}});
+const load=()=>{S={...blank(),...get(box())}};load();
+const save=()=>{if(cloud&&!me)return;put(box(),S);if(me){dirty=1;clearTimeout(timer);timer=setTimeout(sync,4000)}};
+const rpc=async(f,a)=>{const r=await fetch(CLOUD.url.replace(/\/+$/,'')+'/rest/v1/rpc/qt_'+f,{method:'POST',headers:{apikey:CLOUD.key,'Content-Type':'application/json'},body:JSON.stringify(a)});if(!r.ok)throw Error(r.status);return r.status===204?null:r.json()};
+// two devices, one account: finished work adds up, the newest review result and plan win
+function merge(a,b){const o={...b,...a,done:{...b.done},srs:{...b.srs},read:{...b.read,...a.read},days:[...new Set([...(b.days||[]),...(a.days||[])])].sort().slice(-400)};
+  for(const k in a.done)o.done[k]=[0,1,2,3,4].map(i=>a.done[k][i]||b.done?.[k]?.[i]||0);
+  for(const k in a.srs)if(!o.srs[k]||(a.srs[k].t||0)>=(o.srs[k].t||0))o.srs[k]=a.srs[k];
+  if(b.pl&&(b.pl.t||0)>(a.pl?.t||0))o.pl=b.pl;else if(b.pl&&a.pl&&b.pl.t===a.pl.t)o.pl={...a.pl,tasks:a.pl.tasks.map((x,i)=>b.pl.tasks[i]?.k?{...x,k:1}:x)};
+  return o}
+let busy=null;
+const sync=()=>busy??=(async()=>{const who=me;if(!who)return;clearTimeout(timer);
+  try{const r=await rpc('me',{token:who.token});if(me!==who)return;
+    if(r.error){leave();return}
+    Object.assign(me,{levels:r.levels,admin:r.admin});put('quetalA',me);S={...blank(),...merge(S,r.state||{})};put(box(),S);dirty=0;
+    if(JSON.stringify(r.state)!==JSON.stringify(S)){const w=await rpc('save',{token:who.token,state:S});if(w.error)throw 0}
+    net='ok'}catch{if(me===who){dirty=1;net='off'}}
+  if(!location.hash)home()})().finally(()=>busy=null);
+const enter=r=>{me={name:r.name,token:r.token,levels:r.levels,admin:r.admin};put('quetalA',me);load();S={...blank(),...merge(S,r.state||{})};put(box(),S);dirty=1;sync()};
+const leave=()=>{me=null;dirty=0;clearTimeout(timer);put('quetalA',null);S=blank();location.hash?location.hash='':route()};
+addEventListener('online',()=>{if(dirty)sync()});document.addEventListener('visibilitychange',()=>{if(document.hidden?dirty:me)sync()});
 const active=()=>{if(!S.days.includes(day())){S.days.push(day());S.days=S.days.slice(-400)}save()};
 const finish=(id,k)=>{(S.done[id]??=[0,0,0,0,0])[k]=1;active()};
 const streak=()=>{let n=0,o=S.days.includes(day())?0:-1;while(S.days.includes(day(o-n)))n++;return n};
 // spaced review: right answers come back after 1, 3, 7, 14, 30 days
 const GAP=[0,1,3,7,14,30];
-const rate=(k,ok)=>{const c=S.srs[k]||{b:0};c.b=ok?Math.min(c.b+1,5):0;c.d=day(GAP[c.b]);S.srs[k]=c;active()};
+const rate=(k,ok)=>{const c=S.srs[k]||{b:0};c.b=ok?Math.min(c.b+1,5):0;c.d=day(GAP[c.b]);c.t=Date.now();S.srs[k]=c;active()};
 // ---- sound ----
 let slow=false,cur=null,tok=0;
 const player=new Audio(),clip={},packs={};
@@ -74,13 +94,18 @@ const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0',
 const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 // ---- levels: every scene and text exists once per finished level ----
 const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1'];
-const near=l=>LVS.slice(0,LVS.indexOf(l)+1).filter(x=>READY.includes(x)).pop();
-const curLv=()=>READY.includes(S.lv)?S.lv:'B1',setLv=l=>{S.lv=l;save()};
+// a parent opens levels for each account; without accounts every finished level is open
+const allow=()=>me?me.levels:LVS,can=l=>READY.includes(l)&&allow().includes(l),open=()=>LVS.filter(can);
+const mayC=s=>s.b?can(s.lv):can('B1')||can(s.lv),mayS=s=>can(s.cl||'B1'),mayD=l=>allow().includes(l);
+const near=l=>LVS.slice(0,LVS.indexOf(l)+1).filter(can).pop()||open()[0];
+const curLv=()=>can(S.lv)?S.lv:near('B1'),setLv=l=>{S.lv=l;save()};
 const atLv=l=>SCENES.filter(s=>l==='B1'?!s.b:s.lv===l),stLv=l=>STORIES.filter(s=>(s.cl||'B1')===l);
 function home(){
   const lv=curLv(),pool=atLv(lv),texts=stLv(lv);
-  $('#levels').innerHTML=LVS.map(l=>`<button class="b" data-lv="${l}" aria-pressed="${l===lv}" ${READY.includes(l)?'':'disabled'}>${l}${READY.includes(l)?'':'<small>准备中</small>'}</button>`).join('');
-  $('#street').innerHTML=BARRIO.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>pool.find(s=>(s.b||s.id)===id)).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
+  $('#levels').innerHTML=LVS.map(l=>`<button class="b" data-lv="${l}" aria-pressed="${l===lv}" ${can(l)?'':'disabled'}>${l}${can(l)?'':`<small>${READY.includes(l)?'未开通':'准备中'}</small>`}</button>`).join('')+(lv?'':'<p style="font-weight:700;margin:0">这个账号还没有能用的级别，请家长开通。</p>');
+  $('#goTest').disabled=!lv;const ac=$('#acct');ac.hidden=!me;if(me)ac.textContent=me.name+(net==='off'?'（离线）':'');
+  $('#where').textContent=me?'学习记录存在你的账号里，也留一份在这台设备上；录音不保存、不上传。':'学习记录只保存在这台设备上；录音不保存、不上传。';
+  $('#street').innerHTML=BARRIO.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>pool.find(s=>(s.b||s.id)===id)).filter(Boolean).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
     return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('')}</div></div>`).join('');
   $('#jump').innerHTML=BARRIO.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('')+`<button class="b go" data-ba="8">读文章（${texts.length} 篇）</button>`;
   const card=s=>`<button data-go="story-${s.id}">${s.ic?`<span class="ico">${ART[s.ic]}</span>`:`<img src="img/${s.b||s.id}-0.jpg" alt="" loading="lazy">`}<span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br><small>${s.lv}${S.read[s.id]?'，读完了':''}</small></span></button>`;
@@ -168,10 +193,10 @@ function makePlan(a){
   const order=Object.keys(sk).sort((x,y)=>low(sk[x])-low(sk[y])||sk[x].r/sk[x].n-sk[y].r/sk[y].n);
   const weak=order.slice(0,3),want=lv,fresh=s=>S.done[s.id]?.every(Boolean)?1:0;
   const far=s=>Math.abs(LEV.indexOf(s.lv)-LEV.indexOf(want)),fit=s=>{const i=weak.findIndex(w=>TRAIN[s.b||s.id].includes(w));return i<0?3:i};
-  const sc3=[...SCENES].sort((x,y)=>fresh(x)-fresh(y)||far(x)-far(y)||fit(x)-fit(y)).slice(0,3);
-  const tasks=[];weak.forEach((w,i)=>{tasks.push({t:'d',id:w+(sk[w].miss.length?cl(sk[w].miss[0]):up)});tasks.push({t:'c',id:sc3[i].id})});
-  const ts=stLv(near(lv)),s=ts.find(s=>!S.read[s.id])||ts[0];tasks.push({t:'s',id:s.id});
-  return {lv,d:day(),ok:a.filter(x=>x===0).length,by,sk,weak:weak.filter(w=>sk[w].miss.length),tasks,a}}
+  const sc3=SCENES.filter(mayC).sort((x,y)=>fresh(x)-fresh(y)||far(x)-far(y)||fit(x)-fit(y)).slice(0,3);
+  const tasks=[];weak.forEach((w,i)=>{const dl=sk[w].miss.length?cl(sk[w].miss[0]):up,ok=LEV.filter(mayD).sort((x,y)=>Math.abs(LEV.indexOf(x)-LEV.indexOf(dl))-Math.abs(LEV.indexOf(y)-LEV.indexOf(dl)));if(ok.length)tasks.push({t:'d',id:w+ok[0]});if(sc3[i])tasks.push({t:'c',id:sc3[i].id})});
+  const ts=stLv(near(lv)),s=ts.find(s=>!S.read[s.id])||ts[0];if(s)tasks.push({t:'s',id:s.id});
+  return {lv,t:Date.now(),d:day(),ok:a.filter(x=>x===0).length,by,sk,weak:weak.filter(w=>sk[w].miss.length),tasks,a}}
 const gap=q=>q.q.replace('___','<span class="gap">＿＿＿</span>');
 function test(){
   const a=S.tp??=[],i=a.length,q=TEST[i];save();
@@ -182,11 +207,11 @@ function test(){
   if(i)$('#pv').onclick=()=>{a.pop();re()}}
 function plan(){const p=S.pl;if(!p){location.hash='test';return}
   const n=p.tasks.findIndex(x=>!isDone(x)),bad=TEST.map((q,i)=>[q,i]).filter(([,i])=>p.a[i]!==0);
-  v.innerHTML=`<div class="lvl"><b>${p.lv}</b><div><h1 tabindex="-1">大约是 ${p.lv} 水平</h1><p>20 题答对 ${p.ok} 题。${ABOUT[p.lv]}</p></div></div>
+  v.innerHTML=`<div class="lvl"><b>${p.lv}</b><div><h1 tabindex="-1">大约是 ${p.lv} 水平</h1><p>20 题答对 ${p.ok} 题。${ABOUT[p.lv]}${me&&!mayD(p.lv)?`这个账号还没开通 ${p.lv}，可以请家长打开。`:''}</p></div></div>
 <div class="box"><h2>七项能力</h2>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="win" role="img" aria-label="答对 ${p.sk[k].r} / ${p.sk[k].n}">${Array.from({length:p.sk[k].n},(_,j)=>`<i class="${j<p.sk[k].r?'on':''}"></i>`).join('')}</span></div>`).join('')}<p class="fine">${p.weak.length?`先练：${p.weak.map(w=>SK[w]).join(' · ')}。`:'全部答对！计划里放的是更难的内容。'}</p></div>
 <div class="box"><h2>我的学习计划</h2><p style="margin:0 0 10px">${n<0?'全部完成！隔几个星期再测一次，看看进步。':'按顺序来，一天一两项就够。'}</p>${p.tasks.map((x,i)=>`<button class="task ${isDone(x)?'dn':''} ${i===n?'nx':''}" data-go="${taskHash(x)}"><span>${taskName(x)}</span><em>${isDone(x)?'完成':i===n?'现在做':''}</em></button>`).join('')}</div>
 ${bad.length?`<details class="box"><summary>看看错题（${bad.length}）</summary>${bad.map(([q,i])=>`<div class="wr">${pl('test-'+i,'听正确的句子')}${tri([q.es,q.zh,q.en],{es:1,zh:1})}<p>${q.y}</p></div>`).join('')}</details>`:''}
-<details class="box"><summary>全部专项练习</summary>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="row">${LEV.map(l=>`<button class="b" data-go="drill-${k+l}">${l}</button>`).join('')}</span></div>`).join('')}</details>
+<details class="box"><summary>全部专项练习</summary>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="row">${LEV.filter(mayD).map(l=>`<button class="b" data-go="drill-${k+l}">${l}</button>`).join('')}</span></div>`).join('')}</details>
 <p class="fine">这是 20 题的快速估计，只测语法、用法和听力，不测口语和写作，不能代替正式考试。</p><button class="b" id="again">重新测试</button>`;
   $('#again').onclick=()=>{S.tp=[];save();location.hash='test'}}
 function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)=>[q,i]).filter(([q])=>q.l===l),tot=que.length;let n=0,first=0,again=false;
@@ -200,11 +225,50 @@ function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)
       say(au);$('#nx').onclick=()=>{stop();n++;if(n<que.length){go();scrollTo(0,0)}else end()};$('#q').scrollIntoView({block:'nearest',behavior:'smooth'})})};
   const end=()=>{dropRec();tick('d',id);active();v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">练完了</h1><p>${SK[k]}（${l}）：第一次就答对 ${first} / ${tot} 题。</p></div></div><div class="row"><button class="b go" data-go="${S.pl?'plan':'test'}">${S.pl?'回到我的计划':'测测我的水平'}</button><button class="b" id="rd">再练一遍</button></div>`;$('#rd').onclick=route;scrollTo(0,0)};
   go()}
+// ---- accounts: sign in, first set-up, own account, parent's page ----
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ERR={login:'名字或密码不对。',locked:'试错太多次了，请过十分钟再试。',code:'设置码不对，再核对一下。',done:'家长账号已经建好了，请直接登录。',short:'密码要 6 到 72 位。',name:'名字要 1 到 20 个字。',old:'现在的密码不对。',levels:'至少选一个级别。',session:'登录过期了，请重新登录。',admin:'只有家长账号能做这件事。',full:'账号太多了。',state:'保存失败。'};
+const fld=(id,t,type='text',x='')=>`<label class="fd" for="${id}">${t}<input id="${id}" name="${id}" type="${type}" ${type==='password'?'maxlength="72"':'maxlength="20"'} autocapitalize="none" spellcheck="false" required ${x}></label>`;
+const pwNew='autocomplete="new-password" minlength="6"';
+// runs one form: sends it, shows the error or calls ok
+const form=(f,send,ok)=>f.onsubmit=async e=>{e.preventDefault();const b=$('[type=submit]',f),m=$('.er',f);b.disabled=true;m.textContent='';m.classList.remove('good');let r;
+  try{r=await send()}catch{r={net:1}}if(!f.isConnected)return;b.disabled=false;
+  if(r?.error==='session'&&me)return leave();
+  if(r?.net||r?.error)m.textContent=r.net?'连不上服务器，检查一下网络再试。':ERR[r.error]||'出错了，请再试一次。';else ok(r,m)};
+const fin=(t,cls='')=>`<p class="er ${cls}" role="alert"></p><button class="b go" type="submit">${t}</button>`;
+function login(first){
+  v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">${first?'建家长账号':'登录'}</h1><p>${first?'只需要做一次。以后由这个账号给孩子建账号、开通级别。':'名字和密码由家长设置。'}</p></div></div><form class="box">${first?fld('code','设置码','text','autocomplete="off"'):''}${fld('nm','名字','text','autocomplete="username"')}${fld('pw',first?'密码（至少 6 位）':'密码','password',first?pwNew:'autocomplete="current-password"')}${fin(first?'建好并登录':'登录')}</form><button class="b" id="sw">${first?'已经有账号，去登录':'第一次使用：建家长账号'}</button>`;
+  form($('form',v),()=>rpc(first?'setup':'login',{...(first?{code:$('#code').value}:{}),name:$('#nm').value,pw:$('#pw').value}),r=>{enter(r);location.hash=first?'manage':'';if(!first)route()});
+  $('#sw').onclick=()=>login(!first)}
+function account(){
+  const old=get(KEY),mine=old?.days?.length&&!S.days.length;
+  v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">${esc(me.name)}</h1><p>${me.admin?'家长账号，全部级别都能看。':`已开通：${me.levels.join('、')}`}</p></div></div>
+${me.admin?'<button class="b go" data-go="manage" style="margin-bottom:16px">管理孩子的账号</button>':''}${old?.days?.length?`<div class="box"><h2>以前的进度</h2><p style="margin:0 0 12px">这台设备上有登录功能之前的学习记录（${old.days.length} 天）。${mine?'':'会和这个账号的记录加在一起。'}</p><button class="b" id="mv">放进我的账号</button></div>`:''}
+<form class="box"><h2>换密码</h2><input type="text" autocomplete="username" value="${esc(me.name)}" hidden>${fld('po','现在的密码','password','autocomplete="current-password"')}${fld('pn','新密码（至少 6 位）','password',pwNew)}${fin('换密码')}</form>
+<div class="row"><button class="b" id="out">退出登录</button><span id="st" style="font-weight:700" role="status">${net==='off'?'现在离线，进度先存在这台设备上，联网后自动同步。':''}</span></div>`;
+  form($('form',v),()=>rpc('password',{token:me.token,old:$('#po').value,new:$('#pn').value}),(r,m)=>{$('#po').value=$('#pn').value='';m.classList.add('good');m.textContent='密码换好了，其他设备要重新登录。'});
+  if($('#mv'))$('#mv').onclick=()=>{S={...blank(),...merge(S,old)};put(KEY+'-old',old);put(KEY,null);save();account()};
+  $('#out').onclick=async()=>{const b=$('#out');b.disabled=true;if(dirty)await sync();if(!me)return;
+    if(dirty&&b.dataset.sure==null){b.dataset.sure='';b.disabled=false;b.textContent='仍然退出';$('#st').textContent='还没联网同步。退出后记录留在这台设备上，下次在这里登录会补上。';return}
+    rpc('logout',{token:me.token}).catch(()=>{});leave()}}
+async function manage(){
+  v.innerHTML='<p class="tip">正在打开……</p>';let a;try{a=await rpc('list',{token:me.token})}catch{a=null}
+  if(location.hash!=='#manage'||!me)return;if(a?.error==='session')return leave();
+  if(!a||a.error){v.innerHTML=`<div class="box"><p class="er">${a?ERR[a.error]:'连不上服务器，检查一下网络再试。'}</p><button class="b go" id="re">再试一次</button></div>`;$('#re').onclick=manage;return}
+  const lv=(on,id)=>`<fieldset class="lvs"><legend>能学的级别</legend>${LVS.map(l=>`<label><input type="checkbox" value="${l}" ${on.includes(l)?'checked':''}><span>${l}${READY.includes(l)?'':'<small>准备中</small>'}</span></label>`).join('')}</fieldset>`;
+  const kids=a.filter(x=>!x.admin),got=f=>$$('.lvs input:checked',f).map(x=>x.value);
+  v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">孩子的账号</h1><p>${kids.length?'改完级别，孩子下次联网打开应用就生效。':'还没有孩子的账号，在下面建第一个。'}</p></div></div>${kids.map((x,i)=>`<form class="box" data-i="${i}"><h2>${esc(x.name)}</h2><p style="margin:0 0 10px">${x.seen?`学过 ${x.days} 天，练过 ${x.done} 段对话`:'还没登录过'}</p>${lv(x.levels)}${fld('k'+i,'新密码（不换就空着）','password','autocomplete="new-password" minlength="6"').replace(' required','')}<div class="row">${fin('保存')}<button class="b" type="button" data-del>删除</button></div></form>`).join('')}
+<form class="box" id="add"><h2>新建孩子的账号</h2>${fld('an','名字（用小名就行，不要写全名）','text','autocomplete="off"')}${fld('ap','密码（至少 6 位）','password',pwNew)}${lv(['B1'])}${fin('建账号')}</form>`;
+  $$('form[data-i]',v).forEach(f=>{const x=kids[+f.dataset.i];form(f,()=>rpc('put',{token:me.token,name:x.name,pw:$('[type=password]',f).value||null,levels:got(f)}),(r,m)=>{$('[type=password]',f).value='';m.classList.add('good');m.textContent='保存好了。'});
+    const d=$('[data-del]',f);d.onclick=async()=>{if(d.dataset.sure==null){d.dataset.sure='';d.textContent='确定删除？学习记录也会删掉';d.style.color='var(--hot)';return}
+      try{const r=await rpc('delete',{token:me.token,name:x.name});if(r.error)throw 0;manage()}catch{$('.er',f).textContent='没删成，请再试一次。'}}});
+  form($('#add'),()=>kids.concat(a).some(x=>x.name===$('#an').value.trim().toLowerCase())?{error:'dup'}:rpc('put',{token:me.token,name:$('#an').value,pw:$('#ap').value,levels:got($('#add'))}),()=>manage())}
+ERR.dup='已经有这个名字了，换一个。';
 // ---- routing: #finde-0 … #finde-4, #story-0158, #daily ----
-function route(){shut();stop();dropRec();const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
-  sc=SCENES.find(s=>s.id===m[1]);const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.includes(m[2].slice(-2)),on=!!(sc||st||dr||['daily','test','plan'].includes(h));
+function route(){shut();stop();dropRec();const out=cloud&&!me;$('#back').hidden=$('#slow').hidden=out;if(out){$('#home').hidden=true;$('#app').hidden=false;return login()}const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
+  sc=SCENES.find(s=>s.id===m[1]&&mayC(s));const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]&&mayS(s)),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.includes(m[2].slice(-2))&&mayD(m[2].slice(-2)),ac=me&&(h==='account'||h==='manage'&&me.admin),on=!!(sc||st||dr||ac||['daily','test','plan'].includes(h));
   $('#home').hidden=on;$('#app').hidden=!on;v.innerHTML='';
-  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st){const h0=location.hash;v.innerHTML='<p class="tip">正在打开……</p>';Promise.all([pack(st.id),st.pg?pack(st.b):0]).then(()=>{if(location.hash===h0)story(st)})}else if(dr)drill(m[2]);else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
+  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st){const h0=location.hash;v.innerHTML='<p class="tip">正在打开……</p>';Promise.all([pack(st.id),st.pg?pack(st.b):0]).then(()=>{if(location.hash===h0)story(st)})}else if(dr)drill(m[2]);else if(ac)h==='manage'?manage():account();else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
   scrollTo(0,0);if(on)$('h1',v)?.focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.say)say(d.say);
@@ -222,5 +286,5 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   else if(b.id==='goDaily')location.hash='daily';
   else if(b.id==='slow'){slow=!slow;b.setAttribute('aria-pressed',slow);player.playbackRate=slow?.78:1}});
 window.goBack=()=>{if(location.hash.length>1){location.hash='';return true}return false}; // Android back key
-addEventListener('hashchange',route);route();
+addEventListener('hashchange',route);route();if(me)sync();
 }

@@ -26,3 +26,5 @@ A1、A2、B1 三个完整级别的日常对话练习（B2、C1、C2 陆续补充
 - 图标：OpenMoji 17，CC BY-SA 4.0
 - 语音：Piper `es_ES-davefx`（CC0）、`es_ES-sharvard`（数据 CC BY 3.0，爱丁堡大学）
 - 字体：Lilita One、Nunito，SIL OFL
+
+可选的账号登录：家长建账号、设密码、开通级别，进度在设备间同步。开启方法见 [cloud/README.md](cloud/README.md)。
