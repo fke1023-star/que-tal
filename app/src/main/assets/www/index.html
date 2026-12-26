@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>¿Qué tal? 西语对话街</title>
-<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of sixty-four colourful buildings in eight districts; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and thirty reading texts with audio: illustrated tales and short articles.">
+<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A1 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of sixty-four colourful buildings in eight districts; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and thirty reading texts with audio: illustrated tales and short articles.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-weight:400 900;font-display:swap}
@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-he
 .top h1{font-size:clamp(44px,9vw,76px)}.top p{margin:6px 0 0;max-width:34em;font-weight:600}
 .street{background:var(--road)}.street .g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;background:var(--bg);max-width:1240px;margin:auto}
 .street{background:linear-gradient(var(--bg) calc(100% - 26px),var(--road) 0)}
-.ba{max-width:1160px;margin:0 auto;padding:26px 16px 14px;font-size:30px}.h{display:flex;flex-direction:column;text-align:center;padding:0;border-bottom:26px solid var(--road);position:relative}
+#levels .b{min-width:58px}#levels small{display:block;font-size:13px;line-height:1.2}#levels .b:disabled{opacity:.62;cursor:default;padding-block:5px}.ba{max-width:1160px;margin:0 auto;padding:26px 16px 14px;font-size:30px}.h{display:flex;flex-direction:column;text-align:center;padding:0;border-bottom:26px solid var(--road);position:relative}
 .h .roof{height:18px;margin:0 -1px;background:repeating-linear-gradient(90deg,#b9402b 0 12px,#d9573d 12px 24px);border-radius:5px 5px 0 0}
 .h.f .roof{height:12px;background:light-dark(#fff,#8f86cf);border-radius:0}
 .h .wall{background:var(--c);color:var(--t);padding:14px 10px 0;display:flex;flex-direction:column;gap:10px}
@@ -42,7 +42,7 @@ details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;pa
 <main id="home">
 <div class="w top"><div><h1 tabindex="-1">¿Qué tal?</h1><p>走进一栋房子，练一段在西班牙每天都用得上的对话。练完一步，就亮一扇窗。</p></div>
 <div class="row"><button class="b go" id="goTest">测测我的水平（20 题）</button><button class="b" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
-<div class="w"><div class="row" id="jump"></div></div><div id="street"></div>
+<div class="w"><p style="margin:0 0 8px;font-weight:800">选级别</p><div class="row" id="levels"></div><p style="margin:18px 0 8px;font-weight:800">去哪个街区</p><div class="row" id="jump"></div></div><div id="street"></div>
 <div class="books" id="ba8"><div class="w"><h2>Lecturas 读文章</h2><p style="margin:0;font-weight:600">先听后读，或者先读后听都可以。不认识的词点一下。</p><div id="books"></div>
 <details><summary>内容来源与许可</summary><p>图画故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字有改写（作者见每个故事末尾）。“知识和生活”的短文为本应用原创。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
 </main>

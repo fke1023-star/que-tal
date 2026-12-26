@@ -9295,6 +9295,508 @@ const DICT={
 ],
 "wangari": ["Wangari (a name)",
 "Wangari（人名）"
+],
+"aaah": ["aaah!",
+"啊！"
+],
+"abierta": ["open",
+"开着的",
+"abierto"
+],
+"abrid": ["open! (you all)",
+"你们打开",
+"abrir"
+],
+"abro": ["(I) open",
+"我打开",
+"abrir"
+],
+"adiós": ["goodbye",
+"再见"
+],
+"adónde": ["where to",
+"去哪儿"
+],
+"amargo": ["bitter",
+"苦的"
+],
+"amarilla": ["yellow",
+"黄色的",
+"amarillo"
+],
+"asiento": ["seat",
+"座位"
+],
+"aviones": ["planes",
+"飞机（复数）",
+"avión"
+],
+"azules": ["blue",
+"蓝色的",
+"azul"
+],
+"baila": ["(he/she) dances",
+"他/她跳舞",
+"bailar"
+],
+"bailamos": ["we dance; shall we dance?",
+"我们跳舞",
+"bailar"
+],
+"bailan": ["(they) dance",
+"它们跳舞",
+"bailar"
+],
+"balón": ["ball",
+"球"
+],
+"baltasar": ["Balthazar (one of the Three Kings)",
+"巴尔塔萨（三王之一）"
+],
+"barcas": ["small boats",
+"小船（复数）",
+"barca"
+],
+"bebo": ["(I) drink",
+"我喝",
+"beber"
+],
+"billetes": ["tickets",
+"车票（复数）",
+"billete"
+],
+"blancas": ["white",
+"白色的",
+"blanco"
+],
+"bonita": ["pretty",
+"漂亮的",
+"bonito"
+],
+"bonitas": ["pretty",
+"漂亮的",
+"bonito"
+],
+"bonitos": ["pretty",
+"漂亮的",
+"bonito"
+],
+"bromas": ["jokes",
+"玩笑（复数）",
+"broma"
+],
+"caballos": ["horses; (chess) knights",
+"马（复数）",
+"caballo"
+],
+"camiseta": ["T-shirt",
+"T 恤"
+],
+"canta": ["(he/she) sings",
+"他/她唱歌",
+"cantar"
+],
+"carnaval": ["carnival",
+"狂欢节"
+],
+"casas": ["houses",
+"房子（复数）",
+"casa"
+],
+"cenamos": ["we have dinner",
+"我们吃晚饭",
+"cenar"
+],
+"cenas": ["(you) have dinner",
+"你吃晚饭",
+"cenar"
+],
+"chino": ["Chinese",
+"中文；中国的"
+],
+"cocinamos": ["we cook",
+"我们做饭",
+"cocinar"
+],
+"comen": ["(they) eat",
+"它们吃",
+"comer"
+],
+"conoces": ["(you) know",
+"你认识；知道",
+"conocer"
+],
+"contar": ["to count; to tell",
+"数；讲"
+],
+"corres": ["(you) run",
+"你跑",
+"correr"
+],
+"cuánta": ["how much; so much…!",
+"多少；好多",
+"cuánto"
+],
+"cuántas": ["how many",
+"多少（个）",
+"cuánto"
+],
+"dedo": ["finger",
+"手指"
+],
+"dedos": ["fingers",
+"手指（复数）",
+"dedo"
+],
+"dibujamos": ["we draw",
+"我们画",
+"dibujar"
+],
+"dibujar": ["to draw",
+"画画"
+],
+"dibujas": ["(you) draw",
+"你画",
+"dibujar"
+],
+"doctor": ["doctor",
+"医生"
+],
+"domingo": ["Sunday",
+"星期天"
+],
+"empiezo": ["(I) start",
+"我开始；我先来",
+"empezar"
+],
+"enfadada": ["angry",
+"生气的",
+"enfadado"
+],
+"entradas": ["tickets (cinema)",
+"入场票（复数）",
+"entrada"
+],
+"equipo": ["team",
+"球队；团队"
+],
+"españolas": ["Spanish",
+"西班牙的",
+"español"
+],
+"estamos": ["we are",
+"我们在；处于",
+"estar"
+],
+"estrellas": ["stars",
+"星星（复数）",
+"estrella"
+],
+"estudia": ["(she) studies",
+"她学习",
+"estudiar"
+],
+"estudiamos": ["we study",
+"我们学习",
+"estudiar"
+],
+"euro": ["euro",
+"欧元"
+],
+"farmacia": ["pharmacy",
+"药店"
+],
+"galleta": ["cookie, biscuit",
+"饼干"
+],
+"garganta": ["throat",
+"嗓子"
+],
+"gaspar": ["Caspar (one of the Three Kings)",
+"加斯帕（三王之一）"
+],
+"gatos": ["cats",
+"猫（复数）",
+"gato"
+],
+"goles": ["goals",
+"进球（复数）",
+"gol"
+],
+"goma": ["rubber, eraser",
+"橡皮"
+],
+"gorra": ["cap",
+"帽子"
+],
+"guapa": ["pretty",
+"漂亮的",
+"guapo"
+],
+"guapo": ["handsome",
+"帅的"
+],
+"hablan": ["(they) speak",
+"它们说话",
+"hablar"
+],
+"iglesia": ["church",
+"教堂"
+],
+"inglés": ["English",
+"英语"
+],
+"invierno": ["winter",
+"冬天"
+],
+"juegan": ["(they) play",
+"他们玩",
+"jugar"
+],
+"juegas": ["(you) play",
+"你玩",
+"jugar"
+],
+"juntas": ["together",
+"一起",
+"junto"
+],
+"larga": ["long",
+"长的",
+"largo"
+],
+"largas": ["long",
+"长的",
+"largo"
+],
+"lavo": ["(me lavo) I wash",
+"（me lavo）我洗",
+"lavarse"
+],
+"lees": ["(you) read",
+"你读",
+"leer"
+],
+"lenta": ["slow",
+"慢的",
+"lento"
+],
+"león": ["lion",
+"狮子"
+],
+"levanta": ["raise!",
+"举起",
+"levantar"
+],
+"llamas": ["(te llamas) your name is",
+"（te llamas）你叫",
+"llamarse"
+],
+"lópez": ["López (a surname)",
+"López（姓）"
+],
+"margarita": ["Margarita (a name)",
+"Margarita（人名）"
+],
+"marrón": ["brown",
+"棕色的"
+],
+"matemáticas": ["maths",
+"数学"
+],
+"mayo": ["May",
+"五月"
+],
+"mejores": ["best",
+"最好的（复数）",
+"mejor"
+],
+"melchor": ["Melchior (one of the Three Kings)",
+"梅尔乔（三王之一）"
+],
+"mete": ["(it) scores; puts in",
+"进（球）；放进",
+"meter"
+],
+"miro": ["(I) look",
+"我看",
+"mirar"
+],
+"montas": ["(you) ride",
+"你骑",
+"montar"
+],
+"nadar": ["to swim",
+"游泳"
+],
+"negras": ["black",
+"黑色的",
+"negro"
+],
+"negro": ["black",
+"黑色的"
+],
+"negros": ["black",
+"黑色的",
+"negro"
+],
+"nuevos": ["new",
+"新的",
+"nuevo"
+],
+"páginas": ["pages",
+"页（复数）",
+"página"
+],
+"pantalones": ["trousers",
+"裤子"
+],
+"pasta": ["pasta",
+"意面"
+],
+"patata": ["potato; “cheese!” (for photos)",
+"土豆；（拍照）茄子"
+],
+"patinar": ["to skate",
+"滑旱冰"
+],
+"patines": ["skates",
+"旱冰鞋",
+"patín"
+],
+"pelota": ["ball",
+"球"
+],
+"pierna": ["leg",
+"腿"
+],
+"piezas": ["pieces",
+"棋子（复数）",
+"pieza"
+],
+"pirata": ["pirate",
+"海盗"
+],
+"ponla": ["put it!",
+"把它放",
+"poner"
+],
+"primer": ["first",
+"第一",
+"primero"
+],
+"profe": ["teacher (informal)",
+"老师（口语）"
+],
+"provecho": ["(buen provecho) enjoy your meal",
+"（buen provecho）祝你好胃口"
+],
+"repetir": ["to repeat",
+"重复"
+],
+"rica": ["tasty",
+"好吃的",
+"rico"
+],
+"rojas": ["red",
+"红色的",
+"rojo"
+],
+"rojo": ["red",
+"红色的"
+],
+"rompe": ["(se rompe) breaks",
+"（se rompe）碎了",
+"romperse"
+],
+"rosa": ["pink",
+"粉色"
+],
+"sábados": ["Saturdays",
+"星期六（复数）",
+"sábado"
+],
+"saltan": ["(they) jump",
+"它们跳",
+"saltar"
+],
+"sed": ["thirst",
+"口渴"
+],
+"simpático": ["friendly, nice",
+"好相处的"
+],
+"sois": ["(you all) are",
+"你们是",
+"ser"
+],
+"sombrero": ["hat",
+"帽子"
+],
+"sueño": ["sleepiness; dream",
+"困；梦"
+],
+"tío": ["uncle",
+"叔叔；舅舅"
+],
+"tiritas": ["plasters",
+"创可贴（复数）",
+"tirita"
+],
+"tome": ["here you are (formal)",
+"给您",
+"tomar"
+],
+"tomo": ["(I) have, drink",
+"我吃；我喝",
+"tomar"
+],
+"tose": ["(he) coughs",
+"他咳嗽",
+"toser"
+],
+"trabajas": ["(you) work",
+"你工作；做作业",
+"trabajar"
+],
+"tranquila": ["calm",
+"平静的",
+"tranquilo"
+],
+"treinta": ["thirty",
+"三十"
+],
+"verdi": ["Verdi (a name)",
+"Verdi（名字）"
+],
+"ves": ["(you) see",
+"你看见",
+"ver"
+],
+"vives": ["(you) live",
+"你住",
+"vivir"
+],
+"vivo": ["(I) live",
+"我住",
+"vivir"
+],
+"volcán": ["volcano",
+"火山"
+],
+"vuela": ["(she) flies",
+"她飞",
+"volar"
+],
+"vuelan": ["(they) fly",
+"它们飞",
+"volar"
+],
+"zama": ["Zama (a name)",
+"Zama（人名）"
+],
+"zoo": ["zoo",
+"动物园"
 ]
 };
 const PHR=[
@@ -9622,6 +10124,11 @@ const PHR=[
 "todo recto",
 "straight on",
 "一直往前"
+],
+[
+"desde luego",
+"of course",
+"当然"
 ],
 [
 "me di cuenta",
@@ -10362,5 +10869,55 @@ const PHR=[
 "menudo enfado",
 "how angry he was!",
 "可气坏了！"
+],
+[
+"buen provecho",
+"enjoy your meal",
+"祝你好胃口"
+],
+[
+"qué tal",
+"how are you?",
+"你好吗"
+],
+[
+"otra vez",
+"again",
+"再一次"
+],
+[
+"hasta luego",
+"see you later",
+"回头见"
+],
+[
+"hasta mañana",
+"see you tomorrow",
+"明天见"
+],
+[
+"de nada",
+"you're welcome",
+"不客气"
+],
+[
+"un poco",
+"a little",
+"一点"
+],
+[
+"me encanta",
+"I love it",
+"我非常喜欢"
+],
+[
+"algodón de azúcar",
+"candyfloss",
+"棉花糖"
+],
+[
+"buen viaje",
+"have a good trip",
+"旅途愉快"
 ]
 ];
