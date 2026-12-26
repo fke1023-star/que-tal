@@ -70,10 +70,11 @@ async function recTap(b){
 const v=$('#v');let sc,step,on={};
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
-const BARRIO=[['和朋友','llamada retiro consejo partido juego finde enfado planes'],['吃吃喝喝','menu churros restaurante helado'],['学校和家里','palabra vuelta examen cena pantallas grupo debate revista'],['出门在外','metro tren calle perdido devolver medico libros mascota']];
+const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 function home(){
-  $('#street').innerHTML=BARRIO.map(([t,ids])=>`<h2 class="ba">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>SCENES.find(s=>s.id===id)).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
+  $('#street').innerHTML=BARRIO.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>SCENES.find(s=>s.id===id)).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
     return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('')}</div></div>`).join('');
+  $('#jump').innerHTML=BARRIO.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('');
   $('#books').innerHTML=STORIES.map(s=>`<button data-go="story-${s.id}"><img src="img/${s.id}-0.jpg" alt=""><span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br>${S.read[s.id]?'读完了，再读一遍':s.lv+'，有配音'}</span></button>`).join('');
   const n=streak();$('#streak').textContent=n?`连续 ${n} 天`:'今天开始第一天';
   const p=S.pl,q=S.tp;$('#goTest').textContent=q?`继续水平测试（第 ${q.length+1} 题）`:p?`我的计划 ${p.lv}（${p.tasks.filter(isDone).length} / ${p.tasks.length}）`:'测测我的水平（20 题）';$('#goTest').dataset.go=q||!p?'test':'plan'}
@@ -142,7 +143,7 @@ function story(s){let i=0;
 // ---- placement test, personal plan, targeted drills ----
 const LEV=['A1','A2','B1','B2'],NEED={A1:3,A2:3,B1:4,B2:4};
 const SK={pas:'讲过去的事',subj:'虚拟式',pron:'代词',ser:'ser、estar 和介词',cond:'将来和假设',habla:'对话里怎么说',oido:'听力'};
-const TRAIN={menu:'pron habla ser',churros:'cond habla',llamada:'pas subj',retiro:'pas cond',consejo:'subj cond',partido:'pas cond',juego:'pron habla',vuelta:'habla subj',examen:'pron pas',palabra:'ser habla',cena:'habla pron',metro:'ser cond',helado:'pron habla',calle:'ser habla',finde:'pas',pantallas:'cond subj',grupo:'subj habla',enfado:'pas habla',restaurante:'habla subj',devolver:'pron',medico:'pas cond',tren:'cond ser',planes:'habla cond',libros:'subj',perdido:'pas pron',mascota:'subj pron',debate:'subj cond',revista:'cond pas'};
+const TRAIN={cine:'pron',piscina:'pron habla',museo:'habla ser',atracciones:'cond pas',acampada:'cond subj',patines:'subj pas',fotos:'subj',escape:'pas ser',pizza:'subj habla',fruta:'ser subj',tortilla:'ser pron',bocadillo:'pron habla',excursion:'pron subj',delegado:'subj cond',habitacion:'pron',hermano:'pron habla',perro:'cond pron',enfermo:'subj',llamar:'subj cond',paquete:'pron subj',taxi:'cond habla',avion:'pron ser',hotel:'ser habla',autobus:'subj habla',ropa:'subj pron',farmacia:'subj habla',correos:'pron cond',peluqueria:'pron ser',cumple:'subj pas',uvas:'subj cond',reyes:'pas',carnaval:'pron cond',verbena:'habla pron',inocentes:'habla pron',torneo:'cond ser',teatro:'habla pron',menu:'pron habla ser',churros:'cond habla',llamada:'pas subj',retiro:'pas cond',consejo:'subj cond',partido:'pas cond',juego:'pron habla',vuelta:'habla subj',examen:'pron pas',palabra:'ser habla',cena:'habla pron',metro:'ser cond',helado:'pron habla',calle:'ser habla',finde:'pas',pantallas:'cond subj',grupo:'subj habla',enfado:'pas habla',restaurante:'habla subj',devolver:'pron',medico:'pas cond',tren:'cond ser',planes:'habla cond',libros:'subj',perdido:'pas pron',mascota:'subj pron',debate:'subj cond',revista:'cond pas'};
 const ABOUT={A1:'刚起步：能打招呼、说自己是谁、点简单的东西。',A2:'能应付熟悉的日常小事，比如买东西、问路、说昨天做了什么。',B1:'能讲经历、说看法、处理日常中的小麻烦。',B2:'能比较自如地讨论、假设和说服别人。'};
 const isDone=x=>x.t==='c'?!!S.done[x.id]?.every(Boolean):!!x.k;
 const tick=(t,id)=>{const x=S.pl?.tasks.find(x=>x.t===t&&x.id===id);if(x){x.k=1;save()}};
@@ -202,6 +203,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
     setLg(e,d.lg,on);if(k){S[k]=Object.fromEntries($$('[data-lg]',e).map(x=>[x.dataset.lg,x.getAttribute('aria-pressed')==='true']));save()}
     e.dispatchEvent(new Event('lg',{bubbles:true}))}
   else if(d.go)location.hash=d.go;
+  else if(d.ba)$('#ba'+d.ba).scrollIntoView({behavior:'smooth'});
   else if(d.step!=null){const h=sc.id+'-'+d.step;if(location.hash.slice(1)===h)route();else location.hash=h}
   else if('home' in d||b.id==='back')location.hash='';
   else if('rec' in d)recTap(b);

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>¿Qué tal? 西语对话街</title>
-<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of twenty-eight colourful buildings; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and two illustrated audio stories.">
+<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of sixty-four colourful buildings in eight districts; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and two illustrated audio stories.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-weight:400 900;font-display:swap}
@@ -42,7 +42,7 @@ details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;pa
 <main id="home">
 <div class="w top"><div><h1 tabindex="-1">¿Qué tal?</h1><p>走进一栋房子，练一段在西班牙每天都用得上的对话。练完一步，就亮一扇窗。</p></div>
 <div class="row"><button class="b go" id="goTest">测测我的水平（20 题）</button><button class="b" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
-<div id="street"></div>
+<div class="w"><div class="row" id="jump"></div></div><div id="street"></div>
 <div class="books"><div class="w"><h2>Cuentos 听故事</h2><div class="bk" id="books"></div>
 <details><summary>内容来源与许可</summary><p>故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字略有改写（作者见每个故事末尾）。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
 </main>

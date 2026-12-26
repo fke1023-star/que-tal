@@ -4231,6 +4231,1949 @@ const DICT={
 "zapatos": ["shoes",
 "鞋（复数）",
 "zapato"
+],
+"abajo": ["below, down",
+"下面"
+],
+"abierto": ["opened, open",
+"打开了",
+"abrir"
+],
+"abre": ["(it) opens",
+"打开",
+"abrir"
+],
+"abrigue": ["(that it) keeps warm",
+"保暖",
+"abrigar"
+],
+"acaba": ["(he/she/it) finishes; (acaba de) has just",
+"结束；（acaba de 刚刚）",
+"acabar"
+],
+"acabando": ["finishing",
+"正在完成",
+"acabar"
+],
+"acabar": ["to finish",
+"结束"
+],
+"acabe": ["(when it) ends",
+"（等）结束",
+"acabar"
+],
+"acampada": ["camping trip",
+"露营"
+],
+"acaso": ["(por si acaso) just in case",
+"（por si acaso）以防万一"
+],
+"aceite": ["oil",
+"油"
+],
+"actuado": ["performed",
+"表演过",
+"actuar"
+],
+"admiten": ["(they) accept",
+"（他们）允许",
+"admitir"
+],
+"adoptamos": ["we adopt",
+"我们领养",
+"adoptar"
+],
+"adoptarlo": ["to adopt it",
+"领养它",
+"adoptar"
+],
+"agradezco": ["(I) appreciate, thank",
+"我感谢",
+"agradecer"
+],
+"allá": ["there",
+"那边"
+],
+"alta": ["high, tall",
+"高的",
+"alto"
+],
+"amable": ["kind",
+"和善的；好心的"
+],
+"ambiente": ["atmosphere",
+"气氛"
+],
+"andar": ["to walk",
+"走路"
+],
+"apagad": ["turn off! (you all)",
+"你们关掉",
+"apagar"
+],
+"aparcando": ["parking",
+"正在停车",
+"aparcar"
+],
+"apetece": ["(me apetece) I fancy",
+"（me apetece）我想要",
+"apetecer"
+],
+"aplasten": ["(so they don't) get squashed",
+"压坏",
+"aplastar"
+],
+"aplauden": ["(they) clap",
+"他们鼓掌",
+"aplaudir"
+],
+"aprende": ["(one) learns",
+"学到",
+"aprender"
+],
+"aprender": ["to learn",
+"学习；学会"
+],
+"aprieta": ["(it) is tight",
+"（衣服）紧",
+"apretar"
+],
+"arriba": ["up, at the top",
+"上面"
+],
+"artificiales": ["artificial; (fuegos) fireworks",
+"人造的；（fuegos artificiales 烟花）"
+],
+"atención": ["attention",
+"注意"
+],
+"atracción": ["ride, attraction",
+"游乐项目"
+],
+"atreves": ["(you) dare",
+"你敢",
+"atreverse"
+],
+"autocar": ["coach",
+"大巴"
+],
+"autorización": ["permission slip",
+"同意书"
+],
+"avisar": ["to warn, to tell",
+"提醒；通知"
+],
+"ayudado": ["helped",
+"帮助过",
+"ayudar"
+],
+"ayudas": ["(you) help",
+"你帮",
+"ayudar"
+],
+"ayude": ["(that I) help",
+"帮助",
+"ayudar"
+],
+"bajar": ["to lower; to go down",
+"放低；下来"
+],
+"baratas": ["cheap",
+"便宜的",
+"barato"
+],
+"barato": ["cheap",
+"便宜的"
+],
+"barcelona": ["Barcelona (a city)",
+"巴塞罗那（城市）"
+],
+"bate": ["beat! (eggs)",
+"打（鸡蛋）",
+"batir"
+],
+"beso": ["kiss",
+"吻；亲亲"
+],
+"bicho": ["insect, bug",
+"虫子"
+],
+"bienvenidos": ["welcome",
+"欢迎"
+],
+"blanca": ["white",
+"白的",
+"blanco"
+],
+"blanco": ["white; blank",
+"白色；空白"
+],
+"blandas": ["soft",
+"软的",
+"blando"
+],
+"bocadillo": ["sandwich (baguette)",
+"（长面包）三明治"
+],
+"bolsas": ["bags",
+"袋子（复数）",
+"bolsa"
+],
+"bomba": ["bomb; (pasarlo bomba) have a blast",
+"炸弹；（pasarlo bomba 玩得超开心）"
+],
+"borrosa": ["blurry",
+"模糊的",
+"borroso"
+],
+"botiquín": ["first-aid kit",
+"急救包"
+],
+"brazo": ["arm",
+"胳膊"
+],
+"broma": ["joke",
+"玩笑"
+],
+"búho": ["owl",
+"猫头鹰"
+],
+"buscaba": ["(I) was looking for",
+"我在找",
+"buscar"
+],
+"cabalgata": ["parade",
+"游行"
+],
+"cabe": ["(it) fits",
+"放得下",
+"caber"
+],
+"caben": ["(they) fit",
+"放得下（复数）",
+"caber"
+],
+"cae": ["(se me cae) I'm dropping it; falls",
+"（se me cae）要掉了；掉下",
+"caer"
+],
+"caemos": ["we fall",
+"我们摔倒",
+"caer"
+],
+"caigo": ["(I) fall",
+"我摔倒",
+"caer"
+],
+"caja": ["box",
+"箱子；盒子"
+],
+"calcetín": ["sock",
+"袜子"
+],
+"caldo": ["broth",
+"热汤；清汤"
+],
+"calentito": ["nice and warm",
+"热乎乎的",
+"caliente"
+],
+"calmarte": ["to calm down",
+"让自己平静",
+"calmar"
+],
+"cama": ["bed",
+"床"
+],
+"cambiando": ["changing",
+"正在换",
+"cambiar"
+],
+"camellos": ["camels",
+"骆驼（复数）",
+"camello"
+],
+"campanada": ["chime",
+"钟声"
+],
+"capucha": ["hood",
+"帽兜"
+],
+"cara": ["face",
+"脸"
+],
+"caramelos": ["sweets",
+"糖果（复数）",
+"caramelo"
+],
+"cariño": ["sweetheart, darling",
+"宝贝；亲爱的"
+],
+"carrera": ["race",
+"赛跑；比赛"
+],
+"carta": ["letter",
+"信"
+],
+"cartón": ["cardboard",
+"纸板"
+],
+"cebolla": ["onion",
+"洋葱"
+],
+"celebras": ["(you) celebrate",
+"你庆祝",
+"celebrar"
+],
+"centro": ["centre",
+"中间；中心"
+],
+"china": ["China",
+"中国"
+],
+"chis": ["shh!",
+"嘘！"
+],
+"chulo": ["cool, nice",
+"很棒的；很酷的"
+],
+"cincuenta": ["fifty",
+"五十"
+],
+"clavo": ["(I) fix down, nail",
+"我钉",
+"clavar"
+],
+"cocinar": ["to cook",
+"做饭"
+],
+"código": ["code",
+"密码；代码"
+],
+"cole": ["school (short)",
+"学校（口语）"
+],
+"combina": ["(it) goes with",
+"搭配",
+"combinar"
+],
+"coméis": ["(you all) eat",
+"你们吃",
+"comer"
+],
+"comemos": ["we eat",
+"我们吃",
+"comer"
+],
+"comérmelas": ["to eat them all up",
+"把它们吃完",
+"comer"
+],
+"compra": ["shopping",
+"买的东西"
+],
+"compramos": ["we buy",
+"我们买",
+"comprar"
+],
+"compras": ["(you) buy",
+"你买",
+"comprar"
+],
+"conozcas": ["(that you) know",
+"你知道的",
+"conocer"
+],
+"conseguido": ["achieved, managed",
+"做到了",
+"conseguir"
+],
+"consejo": ["piece of advice",
+"建议"
+],
+"consigo": ["(I) manage, win",
+"我做到；我赢得",
+"conseguir"
+],
+"consigue": ["(he/she) manages",
+"他/她做到",
+"conseguir"
+],
+"contrario": ["opposite",
+"相反"
+],
+"contraseña": ["password",
+"密码"
+],
+"control": ["(security) check",
+"安检；控制"
+],
+"corona": ["crown",
+"王冠"
+],
+"corras": ["(don't) run",
+"（别）跑",
+"correr"
+],
+"corre": ["quick!, run!",
+"快；跑",
+"correr"
+],
+"corte": ["(that) cuts; is sharp",
+"会割伤的；切",
+"cortar"
+],
+"corto": ["short; (I) cut",
+"短的；我切",
+"cortar"
+],
+"cosquillas": ["tickles",
+"痒痒"
+],
+"crecido": ["grown",
+"长高了",
+"crecer"
+],
+"cree": ["(you, formal) think",
+"您觉得",
+"creer"
+],
+"cuadro": ["painting",
+"画"
+],
+"cuántos": ["how many",
+"多少（个）",
+"cuánto"
+],
+"cuarenta": ["forty",
+"四十"
+],
+"cuello": ["neck",
+"脖子"
+],
+"cuéntale": ["tell him/her!",
+"给他/她讲",
+"contar"
+],
+"cuentas": ["(you) tell",
+"你讲",
+"contar"
+],
+"cuento": ["story, tale",
+"故事"
+],
+"cumple": ["(it) comes true",
+"（愿望）实现",
+"cumplirse"
+],
+"curado": ["healed, cured",
+"好了；治好了",
+"curar"
+],
+"curso": ["school year; course",
+"学年；课程"
+],
+"dará": ["(se dará cuenta) will notice",
+"（se dará cuenta）会发现",
+"dar"
+],
+"darle": ["to give him/her/it",
+"给他/她/它",
+"dar"
+],
+"dejan": ["(they) let",
+"他们让",
+"dejar"
+],
+"dejar": ["to stop; to leave; to let",
+"停止；留下；让"
+],
+"déjenos": ["drop us off! (formal)",
+"（您）让我们下车",
+"dejar"
+],
+"delante": ["in front, at the front",
+"前面"
+],
+"delegado": ["class representative",
+"班长"
+],
+"demostrar": ["to show, to prove",
+"证明"
+],
+"desconocido": ["stranger",
+"陌生人"
+],
+"descríbela": ["describe it!",
+"描述它",
+"describir"
+],
+"deseo": ["wish",
+"愿望"
+],
+"devuélveme": ["give me back!",
+"还给我",
+"devolver"
+],
+"dibujo": ["drawing",
+"画；图"
+],
+"dicen": ["(they) say",
+"他们说",
+"decir"
+],
+"diciembre": ["December",
+"十二月"
+],
+"dígame": ["hello? (on the phone); tell me",
+"（接电话）您好；请说",
+"decir"
+],
+"dijiste": ["(you) said",
+"你说了",
+"decir"
+],
+"dio": ["(he/she) gave",
+"他/她给了",
+"dar"
+],
+"dirección": ["address",
+"地址"
+],
+"discutes": ["(you) argue",
+"你争吵",
+"discutir"
+],
+"disfraz": ["costume",
+"化装服"
+],
+"disfrazar": ["to dress up as",
+"扮成",
+"disfrazar"
+],
+"disfrazarías": ["(you) would dress up as",
+"你会扮成",
+"disfrazar"
+],
+"disfruta": ["enjoy!",
+"享受",
+"disfrutar"
+],
+"dobla": ["bend!",
+"弯曲",
+"doblar"
+],
+"doce": ["twelve",
+"十二"
+],
+"docena": ["dozen",
+"一打（十二个）"
+],
+"dormido": ["slept",
+"睡了",
+"dormir"
+],
+"doscientos": ["two hundred",
+"二百"
+],
+"doy": ["(I) give",
+"我给",
+"dar"
+],
+"dragón": ["dragon",
+"龙"
+],
+"échele": ["add to it! (formal)",
+"（您）给它加上",
+"echar"
+],
+"educación": ["manners; education",
+"礼貌；教育"
+],
+"educado": ["polite",
+"有礼貌的"
+],
+"efectivo": ["cash",
+"现金"
+],
+"ejemplos": ["examples",
+"例子（复数）",
+"ejemplo"
+],
+"elijo": ["(I) choose",
+"我选",
+"elegir"
+],
+"embarcáis": ["(you all) board",
+"你们登机",
+"embarcar"
+],
+"empeora": ["(it) gets worse",
+"变严重",
+"empeorar"
+],
+"empezamos": ["we start",
+"我们开始",
+"empezar"
+],
+"empiezan": ["(they) start",
+"（它们）开始",
+"empezar"
+],
+"encarga": ["(se encarga) is in charge",
+"（se encarga）负责",
+"encargarse"
+],
+"encontrado": ["found",
+"找到了",
+"encontrar"
+],
+"encontrar": ["to find",
+"找到"
+],
+"enorme": ["huge",
+"巨大的"
+],
+"enséñame": ["teach me!",
+"教我",
+"enseñar"
+],
+"entere": ["(that she) finds out",
+"得知；发现",
+"enterarse"
+],
+"entrar": ["to go in",
+"进去"
+],
+"enviar": ["to send",
+"寄；发送"
+],
+"equivocado": ["mistaken, wrong",
+"弄错了",
+"equivocarse"
+],
+"eres": ["(you) are",
+"你是",
+"ser"
+],
+"erizo": ["hedgehog",
+"刺猬"
+],
+"escalón": ["step",
+"台阶"
+],
+"escape": ["escape",
+"逃脱"
+],
+"escena": ["stage; scene",
+"舞台；场景"
+],
+"escondidos": ["hidden",
+"藏着的",
+"esconder"
+],
+"escribe": ["write!",
+"写",
+"escribir"
+],
+"escrito": ["written",
+"写了",
+"escribir"
+],
+"escritos": ["written",
+"写着的",
+"escribir"
+],
+"escuchad": ["listen! (you all)",
+"你们听",
+"escuchar"
+],
+"espalda": ["back",
+"背"
+],
+"espejo": ["mirror",
+"镜子"
+],
+"esperar": ["to wait",
+"等"
+],
+"estabais": ["(you all) were",
+"你们（当时）在",
+"estar"
+],
+"estabas": ["(you) were",
+"你（当时）处于",
+"estar"
+],
+"estatua": ["statue",
+"雕像"
+],
+"estómago": ["stomach",
+"胃"
+],
+"estos": ["these",
+"这些"
+],
+"expertos": ["experts",
+"专家（复数）",
+"experto"
+],
+"explicar": ["to explain",
+"解释"
+],
+"exponer": ["to present",
+"做报告；展示"
+],
+"facturar": ["to check in (bags)",
+"托运"
+],
+"fallado": ["missed, failed",
+"没打中；失误了",
+"fallar"
+],
+"faltan": ["(there) are … to go",
+"还差；还有",
+"faltar"
+],
+"fantasmas": ["ghosts",
+"鬼（复数）",
+"fantasma"
+],
+"feliz": ["happy",
+"快乐的"
+],
+"figurita": ["little figure",
+"小人偶",
+"figura"
+],
+"finas": ["thin",
+"薄的",
+"fino"
+],
+"firma": ["signature",
+"签名"
+],
+"firmar": ["to sign",
+"签字"
+],
+"flash": ["flash",
+"闪光灯"
+],
+"fotos": ["photos",
+"照片（复数）",
+"foto"
+],
+"fríelas": ["fry them!",
+"炸它们",
+"freír"
+],
+"frutas": ["fruits",
+"水果（复数）",
+"fruta"
+],
+"fuego": ["heat; fire",
+"火"
+],
+"fuegos": ["(fuegos artificiales) fireworks",
+"（fuegos artificiales）烟花",
+"fuego"
+],
+"funciona": ["(it) works",
+"运转；好用",
+"funcionar"
+],
+"gafas": ["goggles; glasses",
+"泳镜；眼镜"
+],
+"ganaremos": ["we will win",
+"我们会赢",
+"ganar"
+],
+"garcía": ["García (a surname)",
+"García（姓）"
+],
+"gastarías": ["(you) would play (a joke)",
+"你会开（玩笑）",
+"gastar"
+],
+"geniales": ["great",
+"极好的",
+"genial"
+],
+"genio": ["genius",
+"天才"
+],
+"gente": ["people",
+"人们"
+],
+"goya": ["Goya (a street; a painter)",
+"戈雅（街名；画家）"
+],
+"gracia": ["(tener gracia) to be funny",
+"（tener gracia）好笑"
+],
+"grandes": ["big",
+"大的",
+"grande"
+],
+"grave": ["serious",
+"严重的"
+],
+"guardo": ["(I) put away",
+"我存放",
+"guardar"
+],
+"gustó": ["(you) liked it",
+"喜欢（过去）",
+"gustar"
+],
+"habéis": ["(you all) have (done)",
+"你们已经（助动词）",
+"haber"
+],
+"hablado": ["spoken",
+"说过话",
+"hablar"
+],
+"hablaré": ["(I) will talk",
+"我会谈",
+"hablar"
+],
+"hacerlo": ["to do it",
+"做它",
+"hacer"
+],
+"hacia": ["towards",
+"朝；向"
+],
+"haré": ["(I) will do",
+"我会做",
+"hacer"
+],
+"haría": ["(I) would do",
+"我会做（假设）",
+"hacer"
+],
+"hechas": ["done, cooked",
+"熟了的；做好的",
+"hacer"
+],
+"historia": ["story; history",
+"故事；历史"
+],
+"hombros": ["shoulders",
+"肩膀（复数）",
+"hombro"
+],
+"hondo": ["deep, deeply",
+"深；深深地"
+],
+"hotel": ["hotel",
+"酒店"
+],
+"hoteles": ["hotels",
+"酒店（复数）",
+"hotel"
+],
+"huevos": ["eggs",
+"鸡蛋（复数）",
+"huevo"
+],
+"id": ["go! (you all)",
+"你们去",
+"ir"
+],
+"ideal": ["ideal",
+"理想的"
+],
+"importa": ["(it) matters, (you) mind",
+"介意；要紧",
+"importar"
+],
+"improvisa": ["improvise!",
+"即兴发挥",
+"improvisar"
+],
+"increíble": ["incredible, amazing",
+"难以置信的；太棒的"
+],
+"inocente": ["innocent; April fool!",
+"天真的；（愚人节）上当啦"
+],
+"intenta": ["try!",
+"试着",
+"intentar"
+],
+"intentaré": ["(I) will try",
+"我会试试",
+"intentar"
+],
+"intentas": ["(you) try",
+"你试",
+"intentar"
+],
+"inventa": ["invent!",
+"发明；想一个",
+"inventar"
+],
+"irse": ["to leave",
+"离开",
+"irse"
+],
+"ja": ["ha!",
+"哈"
+],
+"jamón": ["ham",
+"火腿"
+],
+"jugado": ["played",
+"打（比赛）了；玩了",
+"jugar"
+],
+"junto": ["together",
+"一起"
+],
+"juro": ["(I) swear",
+"我发誓",
+"jurar"
+],
+"kilo": ["kilo",
+"公斤"
+],
+"lados": ["sides",
+"两边",
+"lado"
+],
+"leche": ["milk",
+"牛奶"
+],
+"leemos": ["we read",
+"我们读",
+"leer"
+],
+"lento": ["slow; (a fuego lento) over a low heat",
+"慢的；（a fuego lento 小火）"
+],
+"libros": ["books",
+"书（复数）",
+"libro"
+],
+"líder": ["leader",
+"领导者"
+],
+"linterna": ["torch",
+"手电筒"
+],
+"líquidos": ["liquids",
+"液体（复数）",
+"líquido"
+],
+"lisa": ["plain",
+"纯色的",
+"liso"
+],
+"lisas": ["plain",
+"纯色的（复数）",
+"liso"
+],
+"listo": ["ready, done",
+"好了；准备好的"
+],
+"llamaba": ["(I) was calling",
+"我打电话（来）",
+"llamar"
+],
+"llaman": ["(they) knock; call",
+"（有人）敲门；叫",
+"llamar"
+],
+"llamaré": ["(I) will call",
+"我会打电话",
+"llamar"
+],
+"llamarme": ["to call me",
+"给我打电话",
+"llamar"
+],
+"llave": ["key",
+"钥匙"
+],
+"llega": ["(it) arrives",
+"到达",
+"llegar"
+],
+"llegado": ["arrived",
+"到了",
+"llegar"
+],
+"llegar": ["to arrive",
+"到达"
+],
+"llegas": ["(you) arrive",
+"你到",
+"llegar"
+],
+"lleguen": ["(when they) arrive",
+"（等）他们到",
+"llegar"
+],
+"llevad": ["bring! (you all)",
+"你们带上",
+"llevar"
+],
+"llevado": ["worn; taken",
+"（发型）留过；带过",
+"llevar"
+],
+"lleváis": ["(you all) are carrying",
+"你们带着",
+"llevar"
+],
+"llevamos": ["we take, carry",
+"我们带",
+"llevar"
+],
+"llevar": ["to take; to wear",
+"带；穿戴"
+],
+"llevarías": ["(you) would take; wear",
+"你会带；你会留（发型）",
+"llevar"
+],
+"llevárnoslo": ["to take it with us",
+"带上它一起走",
+"llevarse"
+],
+"lloviera": ["(even if it) rained",
+"（就算）下雨",
+"llover"
+],
+"logrado": ["managed, achieved",
+"做到了",
+"lograr"
+],
+"luz": ["light",
+"灯；光"
+],
+"macedonia": ["fruit salad",
+"水果沙拉"
+],
+"magos": ["(Reyes Magos) the Three Kings",
+"（Reyes Magos）东方三王",
+"mago"
+],
+"mala": ["bad",
+"坏的",
+"malo"
+],
+"maleta": ["suitcase",
+"行李箱"
+],
+"malo": ["bad; ill",
+"坏的；生病的"
+],
+"mando": ["remote control",
+"遥控器"
+],
+"mantequilla": ["butter",
+"黄油"
+],
+"maravilla": ["(de maravilla) wonderfully",
+"（de maravilla）棒极了"
+],
+"mareas": ["(te mareas) you get travel sick",
+"（te mareas）你晕车",
+"marearse"
+],
+"mareo": ["(me mareo) I get travel sick",
+"（me mareo）我晕车",
+"marearse"
+],
+"mascota": ["pet",
+"宠物"
+],
+"médico": ["doctor",
+"医生"
+],
+"medio": ["middle; half",
+"中间；一半"
+],
+"medir": ["to measure, be … tall",
+"身高有；测量"
+],
+"melocotón": ["peach",
+"桃子"
+],
+"memoria": ["memory",
+"记忆；（de memoria 背下来）"
+],
+"mensaje": ["message",
+"消息"
+],
+"merendabas": ["(you) used to have as a snack",
+"你（以前）吃点心",
+"merendar"
+],
+"meriendas": ["(you) have as a snack",
+"你吃点心",
+"merendar"
+],
+"metes": ["(you) put in",
+"你放进",
+"meter"
+],
+"métete": ["get in!",
+"下水；进来",
+"meterse"
+],
+"meto": ["(I) put in",
+"我放进",
+"meter"
+],
+"mira": ["look!",
+"看",
+"mirar"
+],
+"mirarlo": ["to look at it",
+"看看它",
+"mirar"
+],
+"mitad": ["half",
+"一半"
+],
+"mola": ["cool!",
+"真酷（口语）",
+"molar"
+],
+"molesta": ["(it) bothers",
+"打扰；吵到",
+"molestar"
+],
+"montaña": ["mountain; (rusa) roller coaster",
+"山；（montaña rusa 过山车）"
+],
+"montar": ["to put up; to ride",
+"搭；骑"
+],
+"montón": ["pile; (un montón de) loads of",
+"一堆；（un montón de 一大堆）"
+],
+"mordió": ["(it) bit",
+"咬了",
+"morder"
+],
+"muevan": ["(don't) move",
+"（你们别）动",
+"moverse"
+],
+"muevas": ["(don't) move",
+"（你别）动",
+"moverse"
+],
+"mundo": ["world; (todo el mundo) everybody",
+"世界；（todo el mundo 大家）"
+],
+"muñeco": ["doll, figure",
+"人偶"
+],
+"museo": ["museum",
+"博物馆"
+],
+"música": ["music",
+"音乐"
+],
+"nervios": ["nerves",
+"紧张",
+"nervio"
+],
+"nervioso": ["nervous",
+"紧张的"
+],
+"nevar": ["to snow",
+"下雪"
+],
+"noches": ["nights",
+"晚（复数）",
+"noche"
+],
+"noria": ["big wheel",
+"摩天轮"
+],
+"normalmente": ["normally",
+"通常"
+],
+"nosotros": ["we, us",
+"我们"
+],
+"nubes": ["clouds",
+"云（复数）",
+"nube"
+],
+"nudo": ["knot",
+"结"
+],
+"nueva": ["new",
+"新的",
+"nuevo"
+],
+"nuevo": ["new",
+"新的"
+],
+"números": ["numbers",
+"数字（复数）",
+"número"
+],
+"ochenta": ["eighty",
+"八十"
+],
+"ocurre": ["(se te ocurre) you can think of",
+"（se te ocurre）你想到",
+"ocurrir"
+],
+"ocurrido": ["occurred",
+"想到了；发生了",
+"ocurrir"
+],
+"oído": ["heard",
+"听说了",
+"oír"
+],
+"oigo": ["(I) hear",
+"我听见",
+"oír"
+],
+"ojos": ["eyes",
+"眼睛（复数）",
+"ojo"
+],
+"olvide": ["(so I don't) forget",
+"忘记",
+"olvidar"
+],
+"once": ["eleven",
+"十一"
+],
+"opinan": ["(they) think",
+"他们认为",
+"opinar"
+],
+"ordenada": ["tidy",
+"整齐的",
+"ordenado"
+],
+"ordeno": ["(I) tidy",
+"我收拾",
+"ordenar"
+],
+"organiza": ["organise!",
+"组织",
+"organizar"
+],
+"orgulloso": ["proud",
+"骄傲的"
+],
+"otros": ["others, other",
+"其他的",
+"otro"
+],
+"pagar": ["to pay",
+"付钱"
+],
+"pagas": ["(me la pagas) I'll get you back",
+"（me la pagas）我会报复的",
+"pagar"
+],
+"país": ["country",
+"国家"
+],
+"palomitas": ["popcorn",
+"爆米花"
+],
+"papel": ["paper; part, role",
+"纸；角色"
+],
+"paquete": ["parcel",
+"包裹"
+],
+"par": ["couple, pair",
+"两个；一对"
+],
+"partir": ["to cut, divide",
+"切开"
+],
+"pasan": ["(they) go by, come",
+"经过；（车）来",
+"pasar"
+],
+"pasar": ["to go through; to happen",
+"通过；发生"
+],
+"pasaste": ["(you) had (a time)",
+"你度过",
+"pasar"
+],
+"pase": ["go ahead! (formal); whatever happens",
+"（您）请；（不管）发生",
+"pasar"
+],
+"pasear": ["to go for a walk",
+"散步"
+],
+"pasillo": ["aisle; corridor",
+"过道；走廊"
+],
+"paso": ["step; (paso a paso) step by step",
+"步；（paso a paso 一步一步）"
+],
+"pedido": ["asked for",
+"要了；请求了",
+"pedir"
+],
+"pedir": ["to order; to ask for",
+"点（餐）；请求"
+],
+"pegado": ["stuck",
+"贴着的",
+"pegar"
+],
+"pela": ["peel!",
+"削皮",
+"pelar"
+],
+"pelado": ["peeled",
+"剥了皮",
+"pelar"
+],
+"pelo": ["hair",
+"头发"
+],
+"peluche": ["cuddly toy",
+"毛绒玩具"
+],
+"pensando": ["thinking",
+"正在考虑",
+"pensar"
+],
+"pequeña": ["small",
+"小的",
+"pequeño"
+],
+"pesa": ["(it) weighs, is heavy",
+"重",
+"pesar"
+],
+"pica": ["(it) itches",
+"发痒",
+"picar"
+],
+"picado": ["bitten, stung",
+"叮咬了",
+"picar"
+],
+"picó": ["(it) stung, bit",
+"叮了",
+"picar"
+],
+"piensa": ["think!",
+"想",
+"pensar"
+],
+"piensas": ["(you) think; plan",
+"你想；你打算",
+"pensar"
+],
+"pienso": ["(me lo pienso) I'll think about it",
+"（me lo pienso）我考虑一下",
+"pensar"
+],
+"pierde": ["(one) loses",
+"输；丢失",
+"perder"
+],
+"piernas": ["legs",
+"腿（复数）",
+"pierna"
+],
+"pínchalas": ["prick them!",
+"扎一下它们",
+"pinchar"
+],
+"pintó": ["(he) painted",
+"他画了",
+"pintar"
+],
+"pintor": ["painter",
+"画家"
+],
+"piso": ["floor; flat",
+"楼层；公寓"
+],
+"pista": ["clue",
+"线索"
+],
+"pizzas": ["pizzas",
+"披萨（复数）",
+"pizza"
+],
+"pizzería": ["pizzeria",
+"披萨店"
+],
+"pocas": ["few",
+"很少的",
+"poco"
+],
+"podrían": ["(they) could",
+"他们能（客气）",
+"poder"
+],
+"pon": ["put!",
+"放；调成",
+"poner"
+],
+"ponemos": ["we put",
+"我们放；我们出（钱）",
+"poner"
+],
+"póngame": ["give me! (formal)",
+"请给我来",
+"poner"
+],
+"pongas": ["(that you) put",
+"你放",
+"poner"
+],
+"posible": ["possible",
+"可能的"
+],
+"postal": ["postcard",
+"明信片"
+],
+"pregunta": ["question",
+"问题"
+],
+"pregunto": ["(I) ask",
+"我问",
+"preguntar"
+],
+"preocupes": ["(don't) worry",
+"（别）担心",
+"preocuparse"
+],
+"prepara": ["(he/she) prepares",
+"他/她准备；做",
+"preparar"
+],
+"preparo": ["(I) prepare",
+"我准备；我做",
+"preparar"
+],
+"presentar": ["(presentarse) to stand for; to present",
+"（presentarse）参选；展示"
+],
+"princesa": ["princess",
+"公主"
+],
+"probamos": ["we try",
+"我们试试",
+"probar"
+],
+"probar": ["to try",
+"试"
+],
+"problemas": ["problems",
+"问题（复数）",
+"problema"
+],
+"prometen": ["(they) promise",
+"他们承诺",
+"prometer"
+],
+"propósitos": ["resolutions",
+"目标；决心",
+"propósito"
+],
+"protectora": ["animal shelter",
+"动物救助站"
+],
+"prueba": ["try!, taste!",
+"尝尝；试试",
+"probar"
+],
+"público": ["audience",
+"观众"
+],
+"pueden": ["(they) can",
+"他们能；可以",
+"poder"
+],
+"puesto": ["put on",
+"戴上了；放了",
+"poner"
+],
+"puntería": ["aim, shooting game",
+"瞄准；打靶"
+],
+"quedaba": ["(there) was left",
+"（当时）剩下",
+"quedar"
+],
+"quedarían": ["(they) would look",
+"效果会",
+"quedar"
+],
+"quedarte": ["to stay",
+"（你）留下",
+"quedarse"
+],
+"quedas": ["(you) stay",
+"你待着",
+"quedarse"
+],
+"quejarte": ["to complain",
+"（你）抱怨",
+"quejarse"
+],
+"queréis": ["(you all) want",
+"你们想要",
+"querer"
+],
+"quien": ["who, whoever",
+"谁；……的人"
+],
+"raro": ["strange",
+"奇怪的"
+],
+"rascarme": ["to scratch (myself)",
+"（我）挠",
+"rascarse"
+],
+"rato": ["while",
+"一会儿"
+],
+"rebajada": ["reduced",
+"打折的",
+"rebajado"
+],
+"rebajado": ["reduced",
+"打折的"
+],
+"recepción": ["reception",
+"前台"
+],
+"recibido": ["received",
+"收到了",
+"recibir"
+],
+"recibir": ["to receive",
+"收到"
+],
+"recogen": ["(they) pick up",
+"他们来接",
+"recoger"
+],
+"recogido": ["tidied up",
+"收拾好的",
+"recoger"
+],
+"rellena": ["fill in!",
+"填写",
+"rellenar"
+],
+"repetimos": ["we go again, repeat",
+"我们再来一次",
+"repetir"
+],
+"resbala": ["(it) is slippery",
+"滑",
+"resbalar"
+],
+"reserva": ["booking",
+"预订"
+],
+"resolver": ["to solve",
+"解决"
+],
+"respira": ["breathe!",
+"呼吸",
+"respirar"
+],
+"revés": ["(al revés) backwards",
+"（al revés）反过来"
+],
+"reyes": ["kings",
+"国王（复数）；三王",
+"rey"
+],
+"rico": ["tasty; rich",
+"好吃的；富有的"
+],
+"riquísimo": ["delicious",
+"特别好吃的",
+"rico"
+],
+"risa": ["laughter; (de risa) funny",
+"笑；（de risa 搞笑的）"
+],
+"rodilla": ["knee",
+"膝盖"
+],
+"rodillas": ["knees",
+"膝盖（复数）",
+"rodilla"
+],
+"rojos": ["red",
+"红的",
+"rojo"
+],
+"roma": ["Rome",
+"罗马"
+],
+"ropa": ["clothes",
+"衣服"
+],
+"roscón": ["ring-shaped cake",
+"环形蛋糕"
+],
+"ruido": ["noise",
+"声音；噪音"
+],
+"rusa": ["Russian",
+"俄罗斯的",
+"ruso"
+],
+"saberlo": ["to know it",
+"知道它",
+"saber"
+],
+"sabes": ["(you) know",
+"你知道",
+"saber"
+],
+"sacaría": ["(I) would take out",
+"我会带出去（遛）",
+"sacar"
+],
+"sala": ["room",
+"房间；厅"
+],
+"saldremos": ["we will go out",
+"我们会出去",
+"salir"
+],
+"salen": ["(they) work out; come out",
+"算下来；出来",
+"salir"
+],
+"salga": ["(that it) is in the photo; goes out",
+"（照片里）拍到；出去",
+"salir"
+],
+"salgo": ["(I) go out; (del paso) manage",
+"我出去；（del paso 应付过去）",
+"salir"
+],
+"salimos": ["we leave",
+"我们出发",
+"salir"
+],
+"salvado": ["saved",
+"救了",
+"salvar"
+],
+"sentamos": ["(nos sentamos) we sit",
+"（nos sentamos）我们坐",
+"sentarse"
+],
+"sentarme": ["to sit down",
+"（我）坐下",
+"sentarse"
+],
+"sentirte": ["to feel",
+"（你）感觉",
+"sentirse"
+],
+"sentiste": ["(you) felt",
+"你感觉（过去）",
+"sentirse"
+],
+"será": ["(it) must be; will be",
+"大概是；将是",
+"ser"
+],
+"serán": ["(they) will be",
+"他们将是",
+"ser"
+],
+"serio": ["serious; (en serio) seriously",
+"认真的；（en serio 真的）"
+],
+"siéntate": ["sit down!",
+"坐下",
+"sentarse"
+],
+"siéntese": ["sit down! (formal)",
+"您请坐",
+"sentarse"
+],
+"siete": ["seven",
+"七"
+],
+"silencio": ["silence",
+"安静；静音"
+],
+"sirven": ["(they) will do, are useful",
+"可以用；合适",
+"servir"
+],
+"sitios": ["seats; places",
+"位子；地方（复数）",
+"sitio"
+],
+"sofá": ["sofa",
+"沙发"
+],
+"soltado": ["let go",
+"松开了",
+"soltar"
+],
+"sorpresa": ["surprise",
+"惊喜"
+],
+"sorpresas": ["surprises",
+"惊喜（复数）",
+"sorpresa"
+],
+"sube": ["(he/she) goes up",
+"上去",
+"subir"
+],
+"subimos": ["we go on, go up",
+"我们上去；坐",
+"subir"
+],
+"subir": ["to go up, to get on",
+"上去；上车"
+],
+"sudadera": ["sweatshirt, hoodie",
+"卫衣"
+],
+"sueltes": ["(don't) let go",
+"（别）松手",
+"soltar"
+],
+"sueños": ["dreams",
+"梦（复数）",
+"sueño"
+],
+"sujeta": ["hold!",
+"扶住",
+"sujetar"
+],
+"superarlo": ["to get over it",
+"克服它",
+"superar"
+],
+"talla": ["size",
+"尺码"
+],
+"tampoco": ["not … either, neither",
+"也不"
+],
+"tarda": ["(it) takes (time)",
+"花（时间）",
+"tardar"
+],
+"tardan": ["(they) take (time)",
+"他们花（时间）",
+"tardar"
+],
+"tardará": ["(it) will take (time)",
+"将花（时间）",
+"tardar"
+],
+"tardaremos": ["we will take (time)",
+"我们将花（时间）",
+"tardar"
+],
+"tardaste": ["(you) took (time)",
+"你花了（时间）",
+"tardar"
+],
+"tareas": ["chores, tasks",
+"家务；任务",
+"tarea"
+],
+"tarjetas": ["cards; (boarding) passes",
+"卡；登机牌",
+"tarjeta"
+],
+"tela": ["fabric",
+"布"
+],
+"tener": ["to have",
+"有"
+],
+"teorías": ["theories",
+"说法；理论",
+"teoría"
+],
+"tercero": ["third",
+"第三"
+],
+"tiemblan": ["(they) shake",
+"发抖",
+"temblar"
+],
+"timbre": ["doorbell",
+"门铃"
+],
+"tirarte": ["to jump in, throw yourself",
+"（你）跳下去",
+"tirarse"
+],
+"tiro": ["(me tiro) I jump in",
+"（me tiro）我跳下去",
+"tirarse"
+],
+"tocarlo": ["to touch it",
+"碰它",
+"tocar"
+],
+"toda": ["all, whole",
+"整个的；全部的",
+"todo"
+],
+"todas": ["all",
+"所有的",
+"todo"
+],
+"tomando": ["(tomando el pelo) pulling my leg; taking",
+"（tomando el pelo）逗我；拿",
+"tomar"
+],
+"tomates": ["tomatoes",
+"番茄（复数）",
+"tomate"
+],
+"tosiendo": ["coughing",
+"正在咳嗽",
+"toser"
+],
+"trae": ["(it) brings",
+"带来",
+"traer"
+],
+"traerla": ["to bring it",
+"带来它",
+"traer"
+],
+"tráfico": ["traffic",
+"交通；车流"
+],
+"traigo": ["(I) bring",
+"我带来",
+"traer"
+],
+"trampa": ["cheating; trap",
+"作弊；陷阱"
+],
+"tranqui": ["relax! (informal)",
+"放心（口语）"
+],
+"tuya": ["yours",
+"你的",
+"tuyo"
+],
+"últimamente": ["lately",
+"最近"
+],
+"últimos": ["last",
+"最近的；最后的",
+"último"
+],
+"uniforme": ["uniform",
+"校服；制服"
+],
+"usando": ["using",
+"正在用",
+"usar"
+],
+"usar": ["to use",
+"使用"
+],
+"usted": ["you (formal)",
+"您"
+],
+"uvas": ["grapes",
+"葡萄（复数）",
+"uva"
+],
+"varias": ["several",
+"好几个",
+"vario"
+],
+"ve": ["(se ve) you can see",
+"（se ve）看得到",
+"ver"
+],
+"veintiocho": ["twenty-eight",
+"二十八"
+],
+"veintisiete": ["twenty-seven",
+"二十七"
+],
+"vengo": ["(I) come",
+"我来",
+"venir"
+],
+"venís": ["(you all) come",
+"你们来",
+"venir"
+],
+"ventanilla": ["(car/plane) window",
+"车窗；舷窗"
+],
+"verás": ["(you) will see",
+"你会看到",
+"ver"
+],
+"verde": ["green; unripe",
+"绿色；没熟的"
+],
+"verdes": ["unripe; green",
+"没熟的；绿的",
+"verde"
+],
+"viajes": ["journeys, trips",
+"旅行（复数）",
+"viaje"
+],
+"viejos": ["old",
+"旧的；老的",
+"viejo"
+],
+"viento": ["wind",
+"风"
+],
+"viven": ["(they) live",
+"他们住",
+"vivir"
+],
+"votarías": ["(you) would vote",
+"你会投票",
+"votar"
+],
+"voto": ["vote",
+"选票"
+],
+"vuelo": ["flight",
+"航班"
+],
+"vuelta": ["turn; (dar la vuelta) to flip",
+"转；（dar la vuelta 翻面）"
+],
+"wifi": ["wifi",
+"无线网"
 ]
 };
 const PHR=[
@@ -4690,8 +6633,368 @@ const PHR=[
 "没关系"
 ],
 [
+"no te preocupes",
+"don't worry",
+"别担心"
+],
+[
 "no se preocupe",
 "don't worry (formal)",
 "您别担心"
+],
+[
+"a lo mejor",
+"maybe",
+"也许"
+],
+[
+"montaña rusa",
+"roller coaster",
+"过山车"
+],
+[
+"me lo pienso",
+"I'll think about it",
+"我考虑一下"
+],
+[
+"dentro de un rato",
+"in a little while",
+"过一会儿"
+],
+[
+"hace un rato",
+"a while ago",
+"刚才；一会儿前"
+],
+[
+"de lo que parece",
+"than it looks",
+"比看起来"
+],
+[
+"en serio",
+"really?, seriously",
+"真的；认真地"
+],
+[
+"al revés",
+"backwards, the other way round",
+"反过来"
+],
+[
+"mitad y mitad",
+"half and half",
+"一半一半"
+],
+[
+"a fuego lento",
+"over a low heat",
+"用小火"
+],
+[
+"darle la vuelta",
+"to flip it",
+"给它翻面"
+],
+[
+"se me cae",
+"I'm dropping it",
+"（我手里的）要掉了"
+],
+[
+"para llevar",
+"to take away",
+"带走；外带"
+],
+[
+"en efectivo",
+"in cash",
+"用现金"
+],
+[
+"en punto",
+"on the dot",
+"整（点）"
+],
+[
+"se me ha olvidado",
+"I forgot",
+"我忘了"
+],
+[
+"cuenta con",
+"count on",
+"可以指望"
+],
+[
+"pase lo que pase",
+"whatever happens",
+"不管怎样"
+],
+[
+"lo mejor posible",
+"as well as possible",
+"尽可能好"
+],
+[
+"está a punto de",
+"is about to",
+"马上就要"
+],
+[
+"lo mismo",
+"the same thing",
+"同样的话；同样的"
+],
+[
+"haz sitio",
+"make room",
+"让个位"
+],
+[
+"lo del perro",
+"the dog thing",
+"狗的事"
+],
+[
+"tienes mala cara",
+"you don't look well",
+"你脸色不好"
+],
+[
+"tengo mala cara",
+"I don't look well",
+"我脸色不好"
+],
+[
+"te apetece",
+"do you fancy?",
+"你想不想"
+],
+[
+"se ha equivocado",
+"you've made a mistake (formal)",
+"您弄错了"
+],
+[
+"al contrario",
+"quite the opposite",
+"正相反"
+],
+[
+"a nombre de",
+"in the name of",
+"以……的名字"
+],
+[
+"por cierto",
+"by the way",
+"对了；顺便说一句"
+],
+[
+"de pie",
+"standing up",
+"站着"
+],
+[
+"que yo sepa",
+"as far as I know",
+"据我所知"
+],
+[
+"por si acaso",
+"just in case",
+"以防万一"
+],
+[
+"más o menos",
+"more or less",
+"差不多"
+],
+[
+"un par de",
+"a couple of",
+"两三个"
+],
+[
+"es justo lo que",
+"it's exactly what",
+"正是……的"
+],
+[
+"me hace cosquillas",
+"it tickles",
+"让我发痒"
+],
+[
+"con tal de que",
+"as long as",
+"只要"
+],
+[
+"no me da tiempo",
+"I don't have time",
+"我来不及"
+],
+[
+"un montón de",
+"loads of",
+"一大堆"
+],
+[
+"lo tengo claro",
+"I'm sure about it",
+"我想好了"
+],
+[
+"ni idea",
+"no idea",
+"不知道"
+],
+[
+"se te ocurre",
+"can you think of",
+"你想到"
+],
+[
+"se me habría ocurrido",
+"I would have thought of",
+"我会想到"
+],
+[
+"me lo he pasado bomba",
+"I've had a blast",
+"我玩得超开心"
+],
+[
+"lo pasaste bomba",
+"you had a blast",
+"你玩得超开心"
+],
+[
+"fuegos artificiales",
+"fireworks",
+"烟花"
+],
+[
+"venga ya",
+"come off it!",
+"得了吧！"
+],
+[
+"tomando el pelo",
+"pulling my leg",
+"逗我"
+],
+[
+"esta me la pagas",
+"I'll get you back for this",
+"我会报复回来的"
+],
+[
+"un nudo en el estómago",
+"butterflies in my stomach",
+"紧张得胃打结"
+],
+[
+"de última hora",
+"last-minute",
+"最后时刻的"
+],
+[
+"de maravilla",
+"wonderfully",
+"棒极了"
+],
+[
+"ya verás",
+"you'll see",
+"你看着吧"
+],
+[
+"quedarme en blanco",
+"for my mind to go blank",
+"脑子一片空白"
+],
+[
+"quedado en blanco",
+"(my mind) went blank",
+"脑子一片空白"
+],
+[
+"salgo del paso",
+"I manage somehow",
+"我应付过去"
+],
+[
+"se dará cuenta",
+"will notice",
+"会发现"
+],
+[
+"vamos allá",
+"here we go!",
+"我们上！"
+],
+[
+"todo el mundo",
+"everybody",
+"大家"
+],
+[
+"de memoria",
+"by heart",
+"背下来"
+],
+[
+"paso a paso",
+"step by step",
+"一步一步"
+],
+[
+"reyes magos",
+"the Three Kings",
+"东方三王"
+],
+[
+"ni hablar",
+"no way!",
+"想都别想！"
+],
+[
+"da igual",
+"never mind",
+"没关系；无所谓"
+],
+[
+"qué ganas tengo",
+"I can't wait!",
+"我好期待！"
+],
+[
+"siempre dices lo mismo",
+"you always say the same thing",
+"你每次都这么说"
+],
+[
+"de miedo",
+"scary; (films) horror",
+"吓人的"
+],
+[
+"de risa",
+"funny",
+"搞笑的"
+],
+[
+"hay que",
+"one has to",
+"必须；得"
+],
+[
+"tener que",
+"to have to",
+"必须"
 ]
 ];
