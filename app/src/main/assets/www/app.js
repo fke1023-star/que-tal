@@ -26,7 +26,24 @@ const PI='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r=
 const pl=(id,t='播放')=>`<button class="pl" data-say="${id}">${PI}<span>${t}</span></button>`;
 // ---- one sentence with its own language buttons: x = [es, zh, en], show = {es,zh,en}, ls = languages offered ----
 const LG={es:['原文','es'],zh:['中文','zh-CN'],en:['EN','en']};
-const tri=(x,show,ls=['es','zh','en'],k='')=>`<div class="tri" ${k&&`data-keep="${k}"`}>${ls.map(l=>`<p class="x-${l}" lang="${LG[l][1]}" ${show[l]?'':'hidden'}>${x[['es','zh','en'].indexOf(l)]}</p>`).join('')}<div class="lg">${ls.map(l=>`<button data-lg="${l}" aria-pressed="${!!show[l]}" aria-label="${l==='es'?'西语原文':l==='zh'?'中文翻译':'英文翻译'}">${LG[l][0]}</button>`).join('')}</div></div>`;
+const tri=(x,show,ls=['es','zh','en'],k='')=>`<div class="tri" ${k&&`data-keep="${k}"`}>${ls.map(l=>`<p class="x-${l}" lang="${LG[l][1]}" ${show[l]?'':'hidden'}>${l==='es'?words(x[0]):x[['es','zh','en'].indexOf(l)]}</p>`).join('')}<div class="lg">${ls.map(l=>`<button data-lg="${l}" aria-pressed="${!!show[l]}" aria-label="${l==='es'?'西语原文':l==='zh'?'中文翻译':'英文翻译'}">${LG[l][0]}</button>`).join('')}</div></div>`;
+// ---- tap a Spanish word: meaning in English and Chinese (dict.js) ----
+const WORD=/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+/g,words=s=>s.replace(WORD,'<span class="wd">$&</span>');
+const pop=document.createElement('div');pop.id='pop';pop.hidden=true;pop.setAttribute('role','status');document.body.append(pop);
+const voice=()=>{try{const a=speechSynthesis.getVoices();return a.find(v=>/^es[-_]ES/i.test(v.lang))||a.find(v=>/^es/i.test(v.lang))}catch{}};voice();
+const shut=()=>{pop.hidden=true;$$('.wd.on,.wd.ph').forEach(e=>e.classList.remove('on','ph'))};
+function look(w){const was=w.classList.contains('on');shut();if(was)return;
+  const k=w.textContent.toLowerCase(),d=DICT[k];if(!d)return;
+  const ws=$$('.wd',w.parentElement),i=ws.indexOf(w),low=ws.map(e=>e.textContent.toLowerCase());let best=null;
+  for(const [f,en,zh] of PHR){const q=f.split(' ');if(best&&q.length<=best.n)continue;
+    for(let s=Math.max(0,i-q.length+1);s<=i;s++)if(q.every((x,j)=>low[s+j]===x)&&!(f==='a ver'&&low[s-1]==='ir')){best={s,n:q.length,f,en,zh};break}}
+  w.classList.add('on');if(best)ws.slice(best.s,best.s+best.n).forEach(e=>e.classList.add('ph'));
+  pop.innerHTML=`<div class="ph1"><b lang="es">${k}</b>${d[2]?`<span>原形 <i lang="es">${d[2]}</i></span>`:''}${voice()?'<button id="spk">读一下</button>':''}</div><p lang="en">${d[0]}</p><p lang="zh-CN">${d[1]}</p>${best?`<div class="fx"><span>固定说法</span><b lang="es">${best.f}</b><p lang="en">${best.en}</p><p lang="zh-CN">${best.zh}</p></div>`:''}`;
+  pop.hidden=false;const b=w.getBoundingClientRect(),h=pop.offsetHeight,W=document.documentElement.clientWidth,up=b.bottom+h+12>innerHeight&&b.top>h+12;
+  pop.style.left=Math.max(10,Math.min(W-pop.offsetWidth-10,b.left+b.width/2-pop.offsetWidth/2))+'px';pop.style.top=(scrollY+(up?b.top-h-8:b.bottom+8))+'px';
+  const s=$('#spk');if(s)s.onclick=()=>{stop();const u=new SpeechSynthesisUtterance(k);u.voice=voice();u.lang=u.voice.lang;u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}}
+document.addEventListener('click',e=>{if(e.target.closest('#pop'))return;const w=e.target.closest('.wd');if(w)look(w);else shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 const setLg=(e,l,on)=>{const p=$('.x-'+l,e),b=$(`[data-lg=${l}]`,e);if(p){p.hidden=!on;b.setAttribute('aria-pressed',on)}};
 const L=l=>[l.es,l.zh,l.en],ES={es:1};
 // language choice for the prompts (say it in Spanish) and the stories is remembered
@@ -68,7 +85,7 @@ function scene(){
   [listen,reply,build,act,talk][step]($('#s'))}
 function done(k,extra=''){finish(sc.id,k);$$('.steps button')[k].classList.add('on');const e=document.createElement('div');e.className='box';e.innerHTML=`<p class="msg" role="status">亮了一扇窗！${extra}</p>`+(k<4?`<button class="b go" data-step="${k+1}">下一步：${STEPS[k+1]}</button>`:'<button class="b go" data-home>回到街上</button>');$('#s').append(e);e.scrollIntoView({block:'nearest',behavior:'smooth'})}
 function listen(r){
-  r.innerHTML=`<p class="tip">先不看字，听一遍整段对话。听完再打开原文检查。上面的按钮管整段，每句下面的按钮只管那一句。</p><div class="row" style="margin-bottom:16px"><button class="b go" id="all">播放整段</button><button class="b" id="tes" aria-pressed="false">西语原文</button><button class="b" id="tzh" aria-pressed="false">中文</button><button class="b" id="ten" aria-pressed="false">English</button></div>${sc.t.map((_,i)=>bub(sc,i,{})).join('')}<div class="box"><h2>小讲解</h2><p style="margin:0">${sc.note}</p></div><button class="b go" id="ok">我听懂了</button>`;
+  r.innerHTML=`<p class="tip">先不看字，听一遍整段对话。听完再打开原文检查。上面的按钮管整段，每句下面的按钮只管那一句。原文里不认识的单词，点一下就有英文和中文。</p><div class="row" style="margin-bottom:16px"><button class="b go" id="all">播放整段</button><button class="b" id="tes" aria-pressed="false">西语原文</button><button class="b" id="tzh" aria-pressed="false">中文</button><button class="b" id="ten" aria-pressed="false">English</button></div>${sc.t.map((_,i)=>bub(sc,i,{})).join('')}<div class="box"><h2>小讲解</h2><p style="margin:0">${sc.note}</p></div><button class="b go" id="ok">我听懂了</button>`;
   $('#all').onclick=async()=>{const b=$('#all');if(b.dataset.p){stop();return}b.dataset.p=1;b.textContent='停止';
     for(let i=0;i<8;i++){const m=$$('.m',r)[i];m?.scrollIntoView({block:'center',behavior:'smooth'});if(!await say(sc.id+'-'+i))break;const t=tok;await new Promise(x=>setTimeout(x,350));if(t!==tok)break}
     if(b.isConnected){delete b.dataset.p;b.textContent='再播一遍'}};
@@ -119,7 +136,7 @@ function daily(){
     say(s.id+'-'+(i-1));$('#rev').onclick=e=>{$('#mod').hidden=false;e.currentTarget.hidden=true;setLg($('.m .tri'),'es',true);say(s.id+'-'+i)};
     const nx=g=>{rate(k(due[n]),g);ok+=g;n++;stop();go()};$('#y').onclick=()=>nx(true);$('#no').onclick=()=>nx(false)};go()}
 function story(s){let i=0;
-  const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg"><img src="img/${s.id}-${i}.jpg" alt="">${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}</div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。CC BY，文字略有改写。</p>`:''}`;
+  const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg"><img src="img/${s.id}-${i}.jpg" alt="">${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}<p class="fine" style="margin:8px 0 0">点一下西语单词，看英文和中文。</p></div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。CC BY，文字略有改写。</p>`:''}`;
     if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
 // ---- placement test, personal plan, targeted drills ----
@@ -173,7 +190,7 @@ function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)
   const end=()=>{dropRec();tick('d',id);active();v.innerHTML=`<div class="hd"><div><h1 tabindex="-1">练完了</h1><p>${SK[k]}（${l}）：第一次就答对 ${first} / ${tot} 题。</p></div></div><div class="row"><button class="b go" data-go="${S.pl?'plan':'test'}">${S.pl?'回到我的计划':'测测我的水平'}</button><button class="b" id="rd">再练一遍</button></div>`;$('#rd').onclick=route;scrollTo(0,0)};
   go()}
 // ---- routing: #finde-0 … #finde-4, #story-0158, #daily ----
-function route(){stop();dropRec();const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
+function route(){shut();stop();dropRec();const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
   sc=SCENES.find(s=>s.id===m[1]);const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.slice(1).includes(m[2].slice(-2)),on=!!(sc||st||dr||['daily','test','plan'].includes(h));
   $('#home').hidden=on;$('#app').hidden=!on;v.innerHTML='';
   if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st)story(st);else if(dr)drill(m[2]);else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
