@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <title>¿Qué tal? 西语对话街</title>
-<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of sixty-four colourful buildings in eight districts; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and two illustrated audio stories.">
+<meta name="claude:search" content="A Spanish conversation practice app for children around ten, levels A2 to B2, with a Chinese interface; every sentence can show Spanish, Chinese and English separately, and tapping any Spanish word shows its meaning in English and Chinese. The home screen is an illustrated street of sixty-four colourful buildings in eight districts; each one is an everyday conversation in Spain with listening, replying, sentence building, role play with recording, and free talk. Also has a 20-question level test with a personal study plan and targeted drills, daily review and thirty reading texts with audio: illustrated tales and short articles.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Lilita;src:url(fonts/lilita.woff2);font-weight:400 900;font-display:swap}
@@ -35,7 +35,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-he
 .h svg{width:72px;height:72px;display:block;margin:auto}.h:hover svg{transform:translateY(-3px)}
 @media(max-width:760px){.street .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .books{background:var(--road);color:#fff;padding:34px 0 44px}.books h2{font-size:32px;margin-bottom:16px}
-.bk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.bk button{background:#fff;color:#1d1a3a;border-radius:16px;display:flex;gap:16px;align-items:center;text-align:left;padding:12px}
+.books h3{margin:26px 0 12px;font-size:20px}.books small{font-size:14px;color:#5b5875;font-weight:700}.ico{width:112px;height:112px;flex:none;background:#fff3c4;border-radius:10px;display:grid;place-items:center}.ico svg{width:84px;height:84px}.ico.big{width:100%;height:190px;border-radius:18px}.ico.big svg{width:160px;height:160px}.bk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.bk button{background:#fff;color:#1d1a3a;border-radius:16px;display:flex;gap:16px;align-items:center;text-align:left;padding:12px}
 .bk img{width:112px;height:112px;object-fit:cover;border-radius:10px;flex:none}.bk .es-t{font-size:23px;display:block}
 details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;padding-top:10px;font-weight:800}details a{color:#ffd23f}
 </style>
@@ -43,8 +43,8 @@ details{font-size:15px;margin-top:26px}summary{cursor:pointer;min-height:44px;pa
 <div class="w top"><div><h1 tabindex="-1">¿Qué tal?</h1><p>走进一栋房子，练一段在西班牙每天都用得上的对话。练完一步，就亮一扇窗。</p></div>
 <div class="row"><button class="b go" id="goTest">测测我的水平（20 题）</button><button class="b" id="goDaily">今日快问快答</button><span id="streak" class="b"></span></div></div>
 <div class="w"><div class="row" id="jump"></div></div><div id="street"></div>
-<div class="books"><div class="w"><h2>Cuentos 听故事</h2><div class="bk" id="books"></div>
-<details><summary>内容来源与许可</summary><p>故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字略有改写（作者见每个故事末尾）。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
+<div class="books" id="ba8"><div class="w"><h2>Lecturas 读文章</h2><p style="margin:0;font-weight:600">先听后读，或者先读后听都可以。不认识的词点一下。</p><div id="books"></div>
+<details><summary>内容来源与许可</summary><p>图画故事和插图来自 African Storybook / Global African Storybook Project，CC BY 许可，文字有改写（作者见每个故事末尾）。“知识和生活”的短文为本应用原创。图标来自 <a href="https://openmoji.org">OpenMoji</a>，CC BY-SA 4.0。语音是合成的西班牙本土口音，用 Piper 的 davefx（CC0）和 sharvard（CC BY 3.0，爱丁堡大学 Sharvard 语料库）生成。字体 Lilita One 和 Nunito，OFL 许可。对话、题目和讲解为本应用原创。</p><p>学习记录只保存在这台设备上；录音不保存、不上传。</p></details></div></div>
 </main>
 <style>
 #bar{position:sticky;top:0;z-index:5;background:var(--bg)}#bar .w{display:flex;gap:10px;align-items:center;padding-block:10px}#bar .sp{flex:1}

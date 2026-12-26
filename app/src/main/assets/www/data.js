@@ -8192,6 +8192,1369 @@ const STORIES=[
 "That night my parents and my grandmother called me. I knew why. By the time I went to sleep, I had learned that I would never steal again: not from my grandmother, not from my parents, not from anyone."
 ]
 ]
+},
+{
+"id": "0004",
+"es": "La cabra, el perro y la vaca",
+"zh": "山羊、小狗和奶牛",
+"lv": "8 页",
+"by": "文 Fabian Wakholi · 图 Marleen Visser, Ingrid Schechter · 译 Karina Vásquez",
+"q": [
+"¿Con cuál de los tres animales te identificas más? ¿Por qué?",
+"三个动物里，你觉得自己最像哪一个？为什么？",
+"Which of the three animals are you most like? Why?"
+],
+"seg": [
+[
+"La cabra, el perro y la vaca eran muy buenos amigos. Un día decidieron hacer un viaje en taxi.",
+"山羊、小狗和奶牛是很要好的朋友。有一天，他们决定坐出租车去旅行。",
+"The goat, the dog and the cow were very good friends. One day they decided to go on a trip by taxi."
+],
+[
+"Al final del viaje, el conductor les pidió que pagaran. La vaca pagó su billete enseguida.",
+"到了目的地，司机请他们付钱。奶牛马上付了自己的车费。",
+"At the end of the trip, the driver asked them to pay. The cow paid her fare right away."
+],
+[
+"El perro pagó un poco más, porque no llevaba el dinero justo.",
+"小狗多付了一点，因为他没带正好的零钱。",
+"The dog paid a little more, because he didn't have the exact money."
+],
+[
+"El conductor iba a darle el cambio cuando, de repente, la cabra salió corriendo sin pagar.",
+"司机正要给他找钱，山羊突然没付钱就跑掉了。",
+"The driver was about to give him his change when, suddenly, the goat ran off without paying."
+],
+[
+"El conductor se enfadó tanto que se marchó sin darle el cambio al perro.",
+"司机气得没给小狗找钱就开走了。",
+"The driver got so angry that he drove off without giving the dog his change."
+],
+[
+"Por eso, todavía hoy, el perro corre detrás de los coches: busca al conductor que le debe dinero.",
+"所以直到今天，小狗还追着汽车跑：他在找那个欠他钱的司机。",
+"That's why, even today, the dog runs after cars: he's looking for the driver who owes him money."
+],
+[
+"La cabra, en cambio, huye en cuanto oye un motor. Tiene miedo de que la obliguen a pagar.",
+"山羊却相反，一听到发动机的声音就逃。她怕别人让她付钱。",
+"The goat, on the other hand, runs away as soon as she hears an engine. She's afraid they'll make her pay."
+],
+[
+"¿Y la vaca? La vaca cruza la carretera sin ninguna prisa, porque sabe que ella sí pagó.",
+"那奶牛呢？奶牛不慌不忙地过马路，因为她知道自己付过钱。",
+"And the cow? The cow crosses the road in no hurry at all, because she knows that she did pay."
+]
+]
+},
+{
+"id": "0095",
+"es": "¡Zama es genial!",
+"zh": "赞玛很棒！",
+"lv": "10 页",
+"by": "文 Michael Oguttu · 图 Vusi Malindi · 译 Karina Vásquez",
+"q": [
+"¿Por qué eres genial tú? Cuenta tres cosas que haces bien.",
+"你为什么很棒？说三件你做得好的事。",
+"Why are you great? Tell me three things you do well."
+],
+"seg": [
+[
+"Mi hermano pequeño se despierta muy tarde. Yo, en cambio, me levanto temprano, ¡porque soy genial!",
+"我弟弟总是睡到很晚。我却很早起床，因为我很棒！",
+"My little brother wakes up very late. I, on the other hand, get up early, because I'm great!"
+],
+[
+"Soy yo quien abre la puerta para que entre la luz del sol.",
+"是我打开门，让阳光照进来。",
+"I'm the one who opens the door to let the sunlight in."
+],
+[
+"«Eres mi estrella de la mañana», me dice mamá.",
+"妈妈对我说：“你是我的晨星。”",
+"“You're my morning star,” Mum says to me."
+],
+[
+"Mamá me recuerda que me lave los dientes. «¡Nunca se me olvida!», le contesto.",
+"妈妈提醒我刷牙。我回答：“我从来不会忘！”",
+"Mum reminds me to brush my teeth. “I never forget!” I answer."
+],
+[
+"Después saludo a mi abuelo y a mi tía y les deseo un buen día.",
+"然后我向爷爷和姑妈问好，祝他们一天愉快。",
+"Then I say hello to my grandfather and my aunt and wish them a good day."
+],
+[
+"Luego me visto sin ayuda. «Ya soy mayor, mamá», le digo.",
+"接着我自己穿好衣服。“妈妈，我已经长大了。”我说。",
+"Then I get dressed without help. “I'm grown up now, Mum,” I tell her."
+],
+[
+"Sé abrocharme los botones y atarme los zapatos.",
+"我会自己扣扣子、系鞋带。",
+"I know how to do up my buttons and tie my shoes."
+],
+[
+"De camino al cole, le cuento a mi hermano todas las novedades.",
+"上学的路上，我把所有新鲜事讲给弟弟听。",
+"On the way to school, I tell my brother all the news."
+],
+[
+"En clase, siempre intento hacerlo lo mejor posible.",
+"上课的时候，我总是努力做到最好。",
+"In class, I always try to do my best."
+],
+[
+"Hago todas estas cosas buenas cada día. Pero lo que más me gusta es ¡jugar, jugar y jugar!",
+"这些好事我每天都做。可是我最喜欢的还是玩、玩、玩！",
+"I do all these good things every day. But what I like most is playing, playing and playing!"
+]
+]
+},
+{
+"id": "0296",
+"es": "Tom, el vendedor de plátanos",
+"zh": "卖香蕉的汤姆",
+"lv": "10 页",
+"by": "文 Humphreys Odunga · 图 Zablon Alex Nguku · 译 Karina Vásquez",
+"q": [
+"¿Crees que hay trabajos solo de hombres o solo de mujeres? Explícalo.",
+"你觉得有只属于男人或只属于女人的工作吗？说说看。",
+"Do you think there are jobs only for men or only for women? Explain."
+],
+"seg": [
+[
+"Tom lleva sobre la cabeza una cesta llena de plátanos maduros.",
+"汤姆头上顶着满满一篮熟香蕉。",
+"Tom is carrying a basket full of ripe bananas on his head."
+],
+[
+"Va al mercado, como cada semana, para vender su fruta.",
+"他像每个星期一样，去集市卖水果。",
+"He's going to the market, as he does every week, to sell his fruit."
+],
+[
+"Hay mucha gente comprando, pero nadie se acerca al puesto de Tom.",
+"买东西的人很多，却没有人走近汤姆的摊位。",
+"There are lots of people shopping, but nobody comes near Tom's stall."
+],
+[
+"«Aquí la fruta siempre la han vendido las mujeres», comentan algunos. «¿Qué hace un hombre vendiendo plátanos?».",
+"有人议论说：“我们这儿水果一直是女人卖的。一个男人卖什么香蕉？”",
+"“Here it's always been women who sell fruit,” some people remark. “What's a man doing selling bananas?”"
+],
+[
+"Pero Tom no se rinde. «¡Compren mis plátanos! ¡Dulces y maduros!», grita.",
+"但是汤姆没有放弃。他大喊：“快来买我的香蕉！又甜又熟！”",
+"But Tom doesn't give up. “Buy my bananas! Sweet and ripe!” he shouts."
+],
+[
+"Por fin, una mujer coge un plátano y lo mira con atención.",
+"终于，一位妇女拿起一根香蕉，仔细看了看。",
+"At last, a woman picks up a banana and looks at it carefully."
+],
+[
+"Lo prueba, sonríe y compra un montón. Al verla, otras personas se acercan también.",
+"她尝了尝，笑了，买了一大堆。别人看到她，也走了过来。",
+"She tries it, smiles and buys a whole bunch. When they see her, other people come over too."
+],
+[
+"Al poco rato, la cesta está vacía. Tom cuenta el dinero, muy contento.",
+"不一会儿，篮子就空了。汤姆高高兴兴地数钱。",
+"Before long, the basket is empty. Tom counts the money, very happy."
+],
+[
+"Con lo que ha ganado, compra jabón, azúcar y pan.",
+"他用赚来的钱买了肥皂、糖和面包。",
+"With what he has earned, he buys soap, sugar and bread."
+],
+[
+"Luego vuelve a casa pensando que ha valido la pena insistir.",
+"然后他一边回家一边想，坚持下来真值得。",
+"Then he goes home thinking that it was worth keeping at it."
+]
+]
+},
+{
+"id": "0006",
+"es": "Anansi y la sabiduría",
+"zh": "阿南西和智慧",
+"lv": "6 页",
+"by": "加纳民间故事 · 图 Wiehan de Jager · 译 Felipe Bañados Schwerter",
+"q": [
+"¿Qué has aprendido de alguien más pequeño que tú?",
+"你从比你小的人那里学到过什么？",
+"What have you learned from someone younger than you?"
+],
+"seg": [
+[
+"Hace muchísimo tiempo, la gente no sabía cultivar la tierra ni fabricar herramientas. Toda la sabiduría del mundo la tenía el dios del cielo, guardada en una vasija de barro.",
+"很久很久以前，人们不会种地，也不会做工具。世界上所有的智慧都在天神那里，装在一个陶罐里。",
+"A very long time ago, people didn't know how to farm the land or make tools. All the wisdom in the world belonged to the sky god, who kept it in a clay pot."
+],
+[
+"Un día, el dios decidió regalarle la vasija a Anansi, la araña. Cada vez que Anansi miraba dentro, aprendía algo nuevo. ¡Era increíble!",
+"有一天，天神决定把陶罐送给蜘蛛阿南西。阿南西每次往里看，都能学到新东西。真是不可思议！",
+"One day, the god decided to give the pot to Anansi, the spider. Every time Anansi looked inside, he learned something new. It was incredible!"
+],
+[
+"Pero Anansi era muy egoísta. «La esconderé en lo alto de un árbol, para que sea solo mía», pensó. Se ató la vasija a la barriga y empezó a trepar, pero le golpeaba las rodillas todo el rato.",
+"可是阿南西很自私。他想：“我要把它藏到树顶上，只归我一个人。”他把陶罐绑在肚子上往上爬，可是陶罐老是撞他的膝盖。",
+"But Anansi was very selfish. “I'll hide it at the top of a tree, so that it's only mine,” he thought. He tied the pot to his belly and began to climb, but it kept hitting his knees."
+],
+[
+"Su hijo pequeño lo miraba desde abajo. «Papá, ¿no sería más fácil si te la ataras a la espalda?». Anansi lo intentó y, efectivamente, era mucho más fácil.",
+"他的小儿子在下面看着。“爸爸，绑在背上不是更容易吗？”阿南西试了试，果然容易多了。",
+"His little son was watching from below. “Dad, wouldn't it be easier if you tied it to your back?” Anansi tried it and, indeed, it was much easier."
+],
+[
+"Al llegar arriba, se quedó pensando: «Se supone que yo tengo toda la sabiduría, ¡pero mi hijo ha sido más listo que yo!». Se enfadó tanto que tiró la vasija al suelo.",
+"到了树顶，他想：“按说所有智慧都在我这儿，可是我儿子比我还聪明！”他气得把陶罐扔到了地上。",
+"When he got to the top, he started thinking: “I'm supposed to have all the wisdom, but my son was cleverer than me!” He got so angry that he threw the pot to the ground."
+],
+[
+"La vasija se rompió en mil pedazos y la sabiduría se repartió por todas partes. Por eso, hoy todos sabemos algo, pero nadie lo sabe todo.",
+"陶罐摔得粉碎，智慧散落到各个地方。所以今天，每个人都懂一点，但没有人什么都懂。",
+"The pot broke into a thousand pieces and the wisdom spread everywhere. That's why today we all know something, but nobody knows everything."
+]
+]
+},
+{
+"id": "0027",
+"es": "La decisión",
+"zh": "决定",
+"lv": "9 页",
+"by": "文 Ursula Nafula · 图 Vusi Malindi · 译 Karina Vásquez",
+"q": [
+"¿Qué te gustaría mejorar en tu barrio? ¿Cómo lo harías?",
+"你想改善你们小区的什么？怎么做？",
+"What would you like to improve in your neighbourhood? How would you do it?"
+],
+"seg": [
+[
+"En mi pueblo teníamos muchos problemas. Para conseguir agua, había que hacer una cola larguísima.",
+"我们村子有很多问题。为了打水，要排很长的队。",
+"In my village we had a lot of problems. To get water, you had to stand in a very long queue."
+],
+[
+"Muchos niños dejaban la escuela y los jóvenes no encontraban trabajo.",
+"很多孩子不上学了，年轻人也找不到工作。",
+"Many children left school and the young people couldn't find work."
+],
+[
+"Cuando soplaba el viento, la basura volaba por todas partes y se quedaba en los árboles.",
+"刮风的时候，垃圾到处飞，挂在树上。",
+"When the wind blew, the rubbish flew everywhere and got stuck in the trees."
+],
+[
+"Hasta que un día abrimos el grifo y no salió ni una gota.",
+"直到有一天，我们打开水龙头，一滴水也没有。",
+"Until one day we turned on the tap and not a single drop came out."
+],
+[
+"Mi padre fue de casa en casa para pedir a los vecinos que vinieran a una reunión.",
+"我爸爸挨家挨户地请邻居来开会。",
+"My father went from house to house to ask the neighbours to come to a meeting."
+],
+[
+"Nos sentamos todos debajo de un árbol enorme. «Si no trabajamos juntos, nada va a cambiar», dijo mi padre.",
+"大家坐在一棵大树下。爸爸说：“如果我们不一起努力，什么都不会改变。”",
+"We all sat under an enormous tree. “If we don't work together, nothing is going to change,” said my father."
+],
+[
+"Entonces Juma, que solo tenía ocho años, gritó: «¡Yo puedo ayudar a limpiar!».",
+"这时，只有八岁的 Juma 喊道：“我可以帮忙打扫！”",
+"Then Juma, who was only eight, shouted: “I can help clean up!”"
+],
+[
+"Una mujer propuso cultivar verduras. Un hombre se ofreció a construir un pozo.",
+"一位妇女提议种蔬菜，一个男人主动说要挖一口井。",
+"A woman suggested growing vegetables. A man offered to build a well."
+],
+[
+"Aquel día tomamos una decisión: cambiar nuestra vida entre todos. Y así empezó todo.",
+"那天我们做了一个决定：大家一起改变生活。一切就这样开始了。",
+"That day we made a decision: to change our lives together. And that's how it all began."
+]
+]
+},
+{
+"id": "0066",
+"es": "Nozibele y los tres pelos",
+"zh": "诺孜贝儿和三根头发",
+"lv": "10 页",
+"by": "文 Tessa Welch · 图 Wiehan de Jager · 译 Karina Vásquez",
+"q": [
+"¿Qué habrías hecho tú para escapar de la casa del perro?",
+"如果是你，你会怎么从狗的房子里逃出来？",
+"What would you have done to escape from the dog's house?"
+],
+"seg": [
+[
+"Hace mucho tiempo, tres amigas fueron a buscar leña. Como hacía calor, se bañaron en el río y jugaron un buen rato.",
+"很久以前，三个好朋友去捡柴。因为天热，她们在河里游泳，玩了好一会儿。",
+"A long time ago, three friends went to look for firewood. Since it was hot, they swam in the river and played for a good while."
+],
+[
+"De repente, se dieron cuenta de que era muy tarde y volvieron corriendo al pueblo.",
+"突然，她们发现已经很晚了，就跑回村子。",
+"Suddenly, they realised it was very late and ran back to the village."
+],
+[
+"Cerca de casa, Nozibele se tocó el cuello. ¡Había olvidado su collar! Sus amigas no quisieron acompañarla, así que volvió sola al río.",
+"快到家时，诺孜贝儿摸了摸脖子。她忘了拿项链！朋友们不愿陪她去，她只好一个人回到河边。",
+"Near home, Nozibele touched her neck. She had forgotten her necklace! Her friends didn't want to go with her, so she went back to the river alone."
+],
+[
+"Encontró el collar, pero se perdió en la oscuridad. A lo lejos vio la luz de una casa y corrió hacia ella.",
+"她找到了项链，却在黑暗中迷了路。她看到远处有一座房子的灯光，就跑了过去。",
+"She found the necklace, but got lost in the dark. In the distance she saw the light of a house and ran towards it."
+],
+[
+"Para su sorpresa, abrió la puerta un perro. «¿Qué quieres?», preguntó. «Me he perdido y necesito un sitio para dormir». «¡Entra, o te muerdo!», dijo el perro.",
+"让她吃惊的是，开门的是一只狗。“你要干什么？”它问。“我迷路了，需要一个地方睡觉。”“进来，不然我咬你！”狗说。",
+"To her surprise, a dog opened the door. “What do you want?” it asked. “I'm lost and I need somewhere to sleep.” “Come in, or I'll bite you!” said the dog."
+],
+[
+"El perro la obligó a cocinar, a limpiar y a hacerle la cama, un día tras otro.",
+"狗逼她做饭、打扫、铺床，一天又一天。",
+"The dog made her cook, clean and make its bed, day after day."
+],
+[
+"Una mañana, el perro salió a visitar a unos amigos. «Quiero que todo esté limpio cuando vuelva», le ordenó.",
+"一天早上，狗要出门看朋友。它命令说：“我回来时，一切都要干干净净。”",
+"One morning, the dog went out to visit some friends. “I want everything to be clean when I come back,” it ordered."
+],
+[
+"En cuanto se fue, Nozibele se arrancó tres pelos. Puso uno debajo de la cama, otro detrás de la puerta y otro en el patio. Luego echó a correr.",
+"狗一走，诺孜贝儿就拔下三根头发，一根放在床下，一根放在门后，一根放在院子里。然后她拔腿就跑。",
+"As soon as it left, Nozibele pulled out three hairs. She put one under the bed, another behind the door and another in the yard. Then she started running."
+],
+[
+"Cuando el perro volvió, la llamó. «¡Estoy debajo de la cama!», dijo un pelo. «¡No, detrás de la puerta!», dijo otro. «¡Estoy en el patio!», gritó el tercero.",
+"狗回来后，喊她的名字。一根头发说：“我在床底下！”另一根说：“不，在门后面！”第三根喊：“我在院子里！”",
+"When the dog came back, it called her. “I'm under the bed!” said one hair. “No, behind the door!” said another. “I'm in the yard!” shouted the third."
+],
+[
+"El perro comprendió que lo había engañado y corrió hasta el pueblo. Pero allí lo esperaban los hermanos de Nozibele. El perro dio media vuelta y nadie volvió a verlo jamás.",
+"狗明白自己上当了，一直追到村子。可是诺孜贝儿的哥哥们在那儿等着它。狗转身就跑，再也没有人见过它。",
+"The dog understood that she had tricked it and ran all the way to the village. But Nozibele's brothers were waiting for it there. The dog turned round and nobody ever saw it again."
+]
+]
+},
+{
+"id": "0072",
+"es": "La venganza del pájaro de la miel",
+"zh": "指蜜鸟的复仇",
+"lv": "9 页",
+"by": "祖鲁民间故事 · 图 Wiehan de Jager · 译 Karina Vásquez",
+"q": [
+"¿Te parece justa la venganza del pájaro? ¿Qué habrías hecho tú en su lugar?",
+"你觉得小鸟的复仇公平吗？换成你会怎么做？",
+"Do you think the bird's revenge was fair? What would you have done in its place?"
+],
+"seg": [
+[
+"Ngede es un pájaro muy especial: sabe dónde está la miel. Un día, un joven llamado Gingile oyó su canto y, con la boca hecha agua, decidió seguirlo.",
+"恩格德是一只很特别的鸟：它知道哪里有蜂蜜。有一天，一个叫金吉勒的年轻人听到它的歌声，馋得流口水，就跟着它走。",
+"Ngede is a very special bird: it knows where the honey is. One day, a young man called Gingile heard its song and, with his mouth watering, decided to follow it."
+],
+[
+"Después de media hora, llegaron a un árbol gigante. «¡Aquí es! ¿Por qué tardas tanto?», parecía decir el pájaro.",
+"半小时后，他们来到一棵巨大的树前。小鸟好像在说：“就是这儿！你怎么这么慢？”",
+"After half an hour, they came to a giant tree. “This is it! What's taking you so long?” the bird seemed to say."
+],
+[
+"Gingile hizo un pequeño fuego y encendió un palo que echaba mucho humo. Luego trepó al árbol con el palo entre los dientes.",
+"金吉勒生了一小堆火，点着一根冒浓烟的木棍，然后用牙咬着它爬上树。",
+"Gingile made a small fire and lit a stick that gave off a lot of smoke. Then he climbed the tree with the stick between his teeth."
+],
+[
+"Las abejas odian el humo, así que salieron volando muy enfadadas, no sin antes picarle varias veces. Gingile metió la mano y sacó la miel.",
+"蜜蜂讨厌烟，气呼呼地飞走了，走之前还蜇了他好几下。金吉勒伸手取出了蜂蜜。",
+"Bees hate smoke, so they flew away very angry, though not before stinging him several times. Gingile put his hand in and took out the honey."
+],
+[
+"Ngede lo miraba todo desde una rama. Esperaba su parte, como manda la tradición.",
+"恩格德在树枝上看着这一切。它在等自己的那一份，这是传统。",
+"Ngede watched everything from a branch. It was waiting for its share, as tradition demands."
+],
+[
+"Pero Gingile se echó a reír: «¿Tú quieres miel? ¡Si todo el trabajo lo he hecho yo!». Y se marchó sin darle nada. Ngede no lo olvidó.",
+"可是金吉勒大笑起来：“你想要蜂蜜？活儿全是我干的！”他什么也没给就走了。恩格德记住了这件事。",
+"But Gingile burst out laughing: “You want honey? I did all the work!” And he went off without giving it anything. Ngede did not forget."
+],
+[
+"Unas semanas más tarde, el joven volvió a oír el canto. Siguió al pájaro hasta otro árbol y empezó a trepar, muy seguro de sí mismo.",
+"几个星期后，年轻人又听到了那歌声。他跟着鸟来到另一棵树下，信心满满地往上爬。",
+"A few weeks later, the young man heard the song again. He followed the bird to another tree and began to climb, very sure of himself."
+],
+[
+"«¡Qué raro! No se oye ninguna abeja», pensó. Y entonces se encontró cara a cara con un leopardo, que se despertó de muy mal humor.",
+"他想：“真奇怪！怎么听不到蜜蜂的声音？”就在这时，他和一只豹子撞了个面对面，豹子被吵醒了，心情很坏。",
+"“How strange! I can't hear any bees,” he thought. And then he found himself face to face with a leopard, which woke up in a very bad mood."
+],
+[
+"Gingile bajó tan deprisa que se cayó y se torció el tobillo, pero consiguió escapar. Desde aquel día, sus hijos y sus nietos siempre dejan el trozo más grande de miel para el pájaro.",
+"金吉勒下来得太快，摔了一跤，扭伤了脚踝，不过总算逃掉了。从那天起，他的儿孙们总是把最大的一块蜂蜜留给那只鸟。",
+"Gingile came down so fast that he fell and twisted his ankle, but he managed to escape. Since that day, his children and grandchildren always leave the biggest piece of honey for the bird."
+]
+]
+},
+{
+"id": "0089",
+"es": "Khalai habla con las plantas",
+"zh": "和植物聊天的卡莱",
+"lv": "8 页",
+"by": "文 Ursula Nafula · 图 Jesse Pietersen · 译 Karina Vásquez",
+"q": [
+"Si las plantas pudieran hablar, ¿qué crees que nos dirían?",
+"如果植物会说话，你觉得它们会对我们说什么？",
+"If plants could talk, what do you think they would say to us?"
+],
+"seg": [
+[
+"Esta es Khalai. Tiene siete años y su nombre significa «la que es buena» en su idioma.",
+"这是卡莱。她七岁，她的名字在她的语言里是“善良的人”。",
+"This is Khalai. She is seven and her name means “the good one” in her language."
+],
+[
+"Cada mañana, Khalai habla con el naranjo: «Por favor, crece mucho y danos naranjas dulces».",
+"每天早上，卡莱都和橙子树说话：“请你长得高高的，给我们甜甜的橙子。”",
+"Every morning, Khalai talks to the orange tree: “Please grow big and give us sweet oranges.”"
+],
+[
+"De camino al colegio, habla con la hierba: «Por favor, crece muy verde y no te seques nunca».",
+"上学的路上，她和小草说话：“请你长得绿绿的，永远不要干枯。”",
+"On the way to school, she talks to the grass: “Please grow very green and never dry up.”"
+],
+[
+"Luego saluda a las flores: «Por favor, no dejéis de florecer, para que pueda ponerme una en el pelo».",
+"然后她向花儿问好：“请你们一直开花，好让我戴一朵在头发上。”",
+"Then she says hello to the flowers: “Please don't stop blooming, so that I can wear one in my hair.”"
+],
+[
+"En el colegio hay un árbol en medio del patio. Khalai le dice: «Ojalá tengas ramas muy grandes, para que podamos leer a tu sombra».",
+"学校操场中间有一棵树。卡莱对它说：“希望你长出大大的树枝，让我们能在你的树荫下读书。”",
+"At school there's a tree in the middle of the playground. Khalai says to it: “I hope you grow very big branches, so that we can read in your shade.”"
+],
+[
+"También habla con los arbustos que rodean la escuela: «Creced fuertes y cuidad de nosotros».",
+"她还和围着学校的灌木说话：“你们要长得壮壮的，保护我们。”",
+"She also talks to the bushes that surround the school: “Grow strong and take care of us.”"
+],
+[
+"Por la tarde, al volver a casa, le pregunta al naranjo: «¿Ya están maduras tus naranjas?».",
+"下午回到家，她问橙子树：“你的橙子熟了吗？”",
+"In the afternoon, when she gets home, she asks the orange tree: “Are your oranges ripe yet?”"
+],
+[
+"«Todavía están verdes», dice Khalai suspirando. «Hasta mañana, naranjo. ¡A lo mejor mañana tienes una naranja madura para mí!».",
+"“还是绿的呢。”卡莱叹了口气说，“明天见，橙子树。也许明天你就有一个熟橙子给我了！”",
+"“They're still green,” says Khalai with a sigh. “See you tomorrow, orange tree. Maybe tomorrow you'll have a ripe orange for me!”"
+]
+]
+},
+{
+"id": "0110",
+"es": "Una pequeña semilla: Wangari Maathai",
+"zh": "一粒小种子：旺加里·马塔伊",
+"lv": "11 页",
+"by": "文 Nicola Rijsdijk · 图 Maya Marshak · 译 Karina Vásquez",
+"q": [
+"¿Qué idea pequeña podría cambiar tu colegio o tu ciudad?",
+"什么小小的主意可以改变你的学校或城市？",
+"What small idea could change your school or your city?"
+],
+"seg": [
+[
+"En un pueblo de Kenia, en África, una niña llamada Wangari trabajaba en el campo con su madre.",
+"在非洲肯尼亚的一个村庄里，有个叫旺加里的小女孩和妈妈一起在田里干活。",
+"In a village in Kenya, in Africa, a girl called Wangari worked in the fields with her mother."
+],
+[
+"Le encantaba estar al aire libre y plantar semillas en la tierra templada.",
+"她很喜欢待在户外，把种子种进温暖的泥土里。",
+"She loved being outdoors and planting seeds in the warm earth."
+],
+[
+"Wangari quería ir a la escuela, pero sus padres necesitaban su ayuda. Cuando cumplió siete años, su hermano mayor los convenció para que la dejaran estudiar.",
+"旺加里想上学，可是父母需要她帮忙。她七岁时，哥哥说服了父母让她读书。",
+"Wangari wanted to go to school, but her parents needed her help. When she turned seven, her older brother convinced them to let her study."
+],
+[
+"Aprendía muy deprisa. Le fue tan bien que la invitaron a estudiar en Estados Unidos.",
+"她学得很快，成绩好到被邀请去美国留学。",
+"She learned very quickly. She did so well that she was invited to study in the United States."
+],
+[
+"En la universidad estudió cómo crecen las plantas, y se acordaba de los bosques donde jugaba de pequeña.",
+"她在大学里研究植物怎么生长，也常想起小时候玩耍的森林。",
+"At university she studied how plants grow, and she remembered the forests where she used to play as a child."
+],
+[
+"Cuanto más aprendía, más echaba de menos su país y a su gente.",
+"她学得越多，就越想念自己的国家和人民。",
+"The more she learned, the more she missed her country and its people."
+],
+[
+"Al volver a Kenia, casi no lo reconoció. Habían cortado muchísimos árboles y la gente pasaba hambre.",
+"回到肯尼亚，她几乎认不出来了。大量树木被砍掉，人们在挨饿。",
+"When she returned to Kenya, she hardly recognised it. A huge number of trees had been cut down and people were going hungry."
+],
+[
+"Wangari sabía qué hacer. Enseñó a las mujeres a plantar árboles, y con el dinero que ganaban podían cuidar de sus familias.",
+"旺加里知道该做什么。她教妇女们种树，她们用赚来的钱照顾家人。",
+"Wangari knew what to do. She taught the women to plant trees, and with the money they earned they could take care of their families."
+],
+[
+"Con el tiempo, los árboles se convirtieron en bosques y los ríos volvieron a llevar agua. Hoy hay millones de árboles que nacieron de aquella idea.",
+"慢慢地，树变成了森林，河里又有了水。今天有几百万棵树都来自当年的那个想法。",
+"Over time, the trees turned into forests and the rivers ran with water again. Today there are millions of trees that came from that idea."
+],
+[
+"En 2004, Wangari recibió el Premio Nobel de la Paz. Fue la primera mujer africana en conseguirlo.",
+"2004 年，旺加里获得了诺贝尔和平奖。她是第一位得到这个奖的非洲女性。",
+"In 2004, Wangari received the Nobel Peace Prize. She was the first African woman to win it."
+],
+[
+"Murió en 2011, pero podemos recordarla cada vez que vemos un árbol bonito.",
+"她在 2011 年去世，但每当我们看到一棵美丽的树，都可以想起她。",
+"She died in 2011, but we can remember her every time we see a beautiful tree."
+]
+]
+},
+{
+"id": "0111",
+"es": "¿Por qué los hipopótamos no tienen pelo?",
+"zh": "为什么河马没有毛？",
+"lv": "8 页",
+"by": "文 Basilio Gimo, David Ker · 图 Carol Liddiment · 译 Karina Vásquez",
+"q": [
+"Inventa otra explicación: ¿por qué tienen el cuello tan largo las jirafas?",
+"再编一个解释：为什么长颈鹿的脖子那么长？",
+"Invent another explanation: why do giraffes have such long necks?"
+],
+"seg": [
+[
+"Un día, un conejo paseaba tranquilamente por la orilla del río.",
+"有一天，一只兔子在河边悠闲地散步。",
+"One day, a rabbit was walking calmly along the river bank."
+],
+[
+"Allí estaba también el hipopótamo, comiendo hierba fresca. En aquella época tenía un pelo precioso.",
+"河马也在那儿吃着新鲜的草。那时候，他有一身漂亮的毛。",
+"The hippopotamus was there too, eating fresh grass. At that time he had beautiful hair."
+],
+[
+"Sin querer, el hipopótamo le pisó una pata al conejo. «¡Ay! ¿Es que no miras por dónde vas?», gritó el conejo.",
+"河马不小心踩了兔子的脚。“哎哟！你走路不看路吗？”兔子大叫。",
+"By accident, the hippopotamus stepped on the rabbit's foot. “Ouch! Don't you look where you're going?” shouted the rabbit."
+],
+[
+"«Perdóname, no te había visto», se disculpó el hipopótamo. Pero el conejo no lo creyó: «¡Lo has hecho a propósito! ¡Me las pagarás!».",
+"“对不起，我没看见你。”河马道歉说。可是兔子不信：“你是故意的！我会跟你算账的！”",
+"“Forgive me, I hadn't seen you,” the hippopotamus apologised. But the rabbit didn't believe him: “You did it on purpose! You'll pay for this!”"
+],
+[
+"El conejo fue a hablar con el fuego y le pidió que quemara al hipopótamo la próxima vez que saliera del agua.",
+"兔子去找火，请它等河马下次上岸时烧他。",
+"The rabbit went to talk to the fire and asked it to burn the hippopotamus the next time he came out of the water."
+],
+[
+"Al día siguiente, mientras el hipopótamo comía lejos del río, el fuego lo rodeó y le quemó todo el pelo.",
+"第二天，河马在离河很远的地方吃草，火把他围住，烧光了他的毛。",
+"The next day, while the hippopotamus was eating far from the river, the fire surrounded him and burned off all his hair."
+],
+[
+"El pobre animal corrió hasta el agua llorando: «¡Mi pelo! ¡Mi precioso pelo!».",
+"可怜的河马哭着跑进水里：“我的毛！我漂亮的毛！”",
+"The poor animal ran to the water crying: “My hair! My beautiful hair!”"
+],
+[
+"Desde entonces, el hipopótamo no tiene pelo y, por miedo al fuego, nunca se aleja mucho del agua.",
+"从那以后，河马就没有毛了。因为怕火，他从来不离开水太远。",
+"Since then, the hippopotamus has had no hair and, for fear of fire, he never goes far from the water."
+]
+]
+},
+{
+"id": "0141",
+"es": "El pollo y el milpiés",
+"zh": "鸡和千足虫",
+"lv": "11 页",
+"by": "文 Winny Asara · 图 Magriet Brink · 译 Karina Vásquez",
+"q": [
+"¿Sabes perder? Cuenta una vez que perdiste y cómo reaccionaste.",
+"你输得起吗？讲一次你输了的经历，你是什么反应。",
+"Are you a good loser? Tell me about a time you lost and how you reacted."
+],
+"seg": [
+[
+"El pollo y el milpiés eran amigos, pero siempre estaban compitiendo. Un día decidieron jugar al fútbol para ver quién era mejor.",
+"鸡和千足虫是朋友，但总是比来比去。有一天，他们决定踢足球，看谁更厉害。",
+"The chicken and the millipede were friends, but they were always competing. One day they decided to play football to see who was better."
+],
+[
+"El pollo era rápido, pero el milpiés era más rápido todavía. El pollo chutaba lejos, pero el milpiés chutaba más lejos aún.",
+"鸡跑得快，千足虫却更快。鸡踢得远，千足虫踢得更远。",
+"The chicken was fast, but the millipede was even faster. The chicken kicked the ball far, but the millipede kicked it even further."
+],
+[
+"«Vamos a tirar penaltis», propuso el pollo. Primero se puso de portero el milpiés, y el pollo solo metió un gol.",
+"“我们来罚点球吧。”鸡提议说。千足虫先当守门员，鸡只进了一个球。",
+"“Let's take penalties,” suggested the chicken. First the millipede was goalkeeper, and the chicken only scored one goal."
+],
+[
+"Luego le tocó al milpiés: con el pie, con la cabeza, de lado… ¡Metió cinco!",
+"然后轮到千足虫：用脚、用头、从侧面……他进了五个！",
+"Then it was the millipede's turn: with his foot, with his head, from the side… He scored five!"
+],
+[
+"El pollo no sabía perder. Estaba furioso, y a su amigo le dio la risa.",
+"鸡输不起，气坏了，他的朋友却笑了起来。",
+"The chicken was a bad loser. He was furious, and his friend got the giggles."
+],
+[
+"Entonces, sin pensarlo, el pollo abrió el pico y… ¡se tragó al milpiés!",
+"这时，鸡想都没想，张开嘴……一口把千足虫吞了下去！",
+"Then, without thinking, the chicken opened his beak and… swallowed the millipede!"
+],
+[
+"De camino a casa se encontró con la madre del milpiés. «¿Has visto a mi hijo?», le preguntó. El pollo no contestó.",
+"回家的路上，他遇到了千足虫妈妈。“你看见我儿子了吗？”她问。鸡没有回答。",
+"On the way home he met the millipede's mother. “Have you seen my son?” she asked him. The chicken didn't answer."
+],
+[
+"De pronto se oyó una vocecita: «¡Mamá, ayúdame!». ¡Venía de dentro del pollo!",
+"突然传来一个细小的声音：“妈妈，救我！”声音是从鸡的肚子里传来的！",
+"Suddenly a tiny voice was heard: “Mum, help me!” It was coming from inside the chicken!"
+],
+[
+"«¡Usa tu poder especial, hijo!», gritó la madre. Los milpiés pueden echar un olor y un sabor horribles. El pollo empezó a encontrarse fatal.",
+"“用你的特殊本领，儿子！”妈妈喊道。千足虫能放出很难闻、很难吃的东西。鸡开始觉得难受极了。",
+"“Use your special power, son!” shouted the mother. Millipedes can give off a horrible smell and taste. The chicken began to feel awful."
+],
+[
+"Tosió, estornudó y volvió a toser, hasta que el milpiés salió volando.",
+"他咳嗽，打喷嚏，又咳嗽，直到千足虫飞了出来。",
+"He coughed, sneezed and coughed again, until the millipede came flying out."
+],
+[
+"Desde aquel día, los milpiés se esconden en los árboles, y los pollos y ellos ya no son amigos.",
+"从那天起，千足虫都躲在树上，鸡和他们再也不是朋友了。",
+"Since that day, millipedes hide in the trees, and they and the chickens are no longer friends."
+]
+]
+},
+{
+"id": "0243",
+"es": "De vacaciones con la abuela",
+"zh": "和奶奶一起过暑假",
+"lv": "11 页",
+"by": "文 Violet Otieno · 图 Catherine Groenewald · 译 Karina Vásquez",
+"q": [
+"¿Prefieres vivir en una ciudad o en un pueblo? Da tres razones.",
+"你喜欢住在城市还是乡村？说三个理由。",
+"Would you rather live in a city or a village? Give three reasons."
+],
+"seg": [
+[
+"Odongo y Apiyo vivían en la ciudad con su padre. Estaban deseando que llegaran las vacaciones para ir a ver a su abuela, que vivía en un pueblo junto a un gran lago.",
+"奥东戈和阿皮约跟爸爸住在城里。他们盼着放假，好去看奶奶，奶奶住在一个大湖边的村子里。",
+"Odongo and Apiyo lived in the city with their father. They were looking forward to the holidays so they could go and see their grandmother, who lived in a village by a big lake."
+],
+[
+"La noche antes del viaje hicieron las maletas, pero estaban tan emocionados que no pudieron dormir.",
+"出发前一晚，他们收拾好行李，兴奋得睡不着。",
+"The night before the trip they packed their bags, but they were so excited that they couldn't sleep."
+],
+[
+"Salieron muy temprano en el coche de su padre. Por el camino vieron montañas y animales salvajes, y cantaron hasta quedarse dormidos.",
+"他们一大早就坐爸爸的车出发。一路上看到了高山和野生动物，唱着歌睡着了。",
+"They left very early in their father's car. On the way they saw mountains and wild animals, and they sang until they fell asleep."
+],
+[
+"Cuando llegaron, la abuela estaba descansando debajo de un árbol. Al verlos, se levantó y se puso a bailar de alegría.",
+"他们到的时候，奶奶正在树下休息。一看到他们，她就站起来，高兴得跳起了舞。",
+"When they arrived, their grandmother was resting under a tree. When she saw them, she got up and started dancing for joy."
+],
+[
+"Los niños le habían traído regalos. «¡Abre primero el mío!», dijo Odongo. «¡No, el mío!», dijo Apiyo.",
+"孩子们给她带了礼物。“先打开我的！”奥东戈说。“不，先开我的！”阿皮约说。",
+"The children had brought her presents. “Open mine first!” said Odongo. “No, mine!” said Apiyo."
+],
+[
+"Pasaban los días subiendo a los árboles y bañándose en el lago. Por la noche estaban tan cansados que se dormían antes de terminar la cena.",
+"他们每天爬树、在湖里游泳。到了晚上，累得晚饭没吃完就睡着了。",
+"They spent the days climbing trees and swimming in the lake. At night they were so tired that they fell asleep before finishing dinner."
+],
+[
+"La abuela les enseñó a cocinar pescado con arroz y coco.",
+"奶奶教他们用米饭和椰子做鱼。",
+"Their grandmother taught them to cook fish with rice and coconut."
+],
+[
+"Un día, Odongo llevó las vacas a comer, pero se despistó y las vacas se metieron en el campo del vecino. ¡Menudo enfado!",
+"有一天，奥东戈带牛去吃草，一不留神，牛跑进了邻居的田里。邻居可气坏了！",
+"One day, Odongo took the cows out to eat, but he got distracted and the cows went into the neighbour's field. He was so angry!"
+],
+[
+"Otro día ayudaron a la abuela en el mercado. Apiyo decía los precios y Odongo preparaba las bolsas.",
+"还有一天，他们在集市上帮奶奶的忙。阿皮约报价钱，奥东戈装袋子。",
+"Another day they helped their grandmother at the market. Apiyo said the prices and Odongo packed the bags."
+],
+[
+"Pero las vacaciones pasaron volando. «Ven con nosotros a la ciudad», le pidieron. Ella sonrió: «Ya soy muy mayor para la ciudad. Aquí os esperaré siempre».",
+"可是假期过得飞快。“跟我们去城里吧。”他们请求说。奶奶笑了：“我年纪大了，不适合城里。我会一直在这儿等你们。”",
+"But the holidays flew by. “Come to the city with us,” they asked her. She smiled: “I'm too old for the city now. I'll always be waiting for you here.”"
+],
+[
+"De vuelta en el colegio, contaron todo a sus amigos. Unos preferían la ciudad y otros el pueblo, pero todos estaban de acuerdo en una cosa: ¡qué abuela tan maravillosa!",
+"回到学校，他们把一切讲给朋友听。有人喜欢城市，有人喜欢乡村，但大家都同意一点：多好的奶奶啊！",
+"Back at school, they told their friends everything. Some preferred the city and others the village, but they all agreed on one thing: what a wonderful grandmother!"
+]
+]
+},
+{
+"id": "pulpo",
+"ic": "1F419",
+"es": "El pulpo, un genio del mar",
+"zh": "章鱼，海里的天才",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Si pudieras tener una habilidad del pulpo, ¿cuál elegirías y para qué la usarías?",
+"如果能拥有章鱼的一种本领，你选哪个？用来做什么？",
+"If you could have one of the octopus's abilities, which would you choose and what would you use it for?"
+],
+"seg": [
+[
+"¿Sabías que el pulpo tiene tres corazones y la sangre azul? Parece un animal inventado, pero vive en casi todos los mares del mundo.",
+"你知道章鱼有三颗心脏、血是蓝色的吗？它看起来像虚构的动物，却生活在世界上几乎所有的海里。",
+"Did you know that the octopus has three hearts and blue blood? It seems like a made-up animal, but it lives in almost all the seas in the world."
+],
+[
+"Su cuerpo no tiene huesos. Por eso, aunque sea grande, puede pasar por un agujero muy pequeño. Lo único duro que tiene es la boca, que se parece al pico de un loro.",
+"它身上没有骨头，所以就算个头很大，也能钻过很小的洞。它唯一坚硬的地方是嘴，长得像鹦鹉的喙。",
+"Its body has no bones. That's why, even if it's big, it can get through a very small hole. The only hard part it has is its mouth, which looks like a parrot's beak."
+],
+[
+"Cuando está en peligro, cambia de color en menos de un segundo y se confunde con las rocas. Si eso no funciona, echa una nube de tinta negra y escapa.",
+"遇到危险时，它不到一秒就能变色，和岩石混在一起。如果不管用，它就喷出一团黑色的墨汁逃走。",
+"When it's in danger, it changes colour in less than a second and blends in with the rocks. If that doesn't work, it squirts a cloud of black ink and escapes."
+],
+[
+"También es muy inteligente. En algunos acuarios, los pulpos han aprendido a abrir botes para sacar la comida. ¡Y alguno se ha escapado por la noche!",
+"它还非常聪明。在一些水族馆里，章鱼学会了打开罐子拿食物。有的甚至在夜里逃跑过！",
+"It's also very intelligent. In some aquariums, octopuses have learned to open jars to get the food out. And one or two have escaped at night!"
+],
+[
+"Lo más curioso es que gran parte de sus neuronas está en los brazos. Es como si cada brazo pudiera pensar por su cuenta.",
+"最奇妙的是，它的神经细胞有很大一部分在腕足里，就好像每条腕足都能自己思考。",
+"The most curious thing is that a large part of its neurons are in its arms. It's as if each arm could think for itself."
+]
+]
+},
+{
+"id": "lince",
+"ic": "1F43E",
+"es": "El regreso del lince",
+"zh": "猞猁回来了",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué animal en peligro protegerías tú? ¿Qué harías?",
+"你会保护哪种濒危动物？你会怎么做？",
+"Which endangered animal would you protect? What would you do?"
+],
+"seg": [
+[
+"El lince ibérico es un gato salvaje que solo vive en España y Portugal. Tiene las orejas acabadas en punta, una especie de barba y unos ojos amarillos preciosos.",
+"伊比利亚猞猁是一种野猫，只生活在西班牙和葡萄牙。它耳朵尖尖的，好像长着胡子，还有一双漂亮的黄眼睛。",
+"The Iberian lynx is a wild cat that only lives in Spain and Portugal. It has pointed ears, a kind of beard and beautiful yellow eyes."
+],
+[
+"Hace unos veinte años estuvo a punto de desaparecer: quedaban menos de cien. Había dos problemas. El lince come sobre todo conejos, y los conejos se estaban muriendo por una enfermedad. Además, muchos linces morían atropellados.",
+"大约二十年前，它差点灭绝：只剩不到一百只。当时有两个问题。猞猁主要吃兔子，而兔子因为生病大量死亡。另外，很多猞猁被汽车撞死。",
+"About twenty years ago it nearly disappeared: there were fewer than a hundred left. There were two problems. The lynx mainly eats rabbits, and the rabbits were dying from a disease. What's more, many lynxes were killed by cars."
+],
+[
+"Entonces, científicos, agricultores y vecinos decidieron trabajar juntos. Criaron linces en centros especiales, les enseñaron a cazar y los soltaron en el campo.",
+"于是，科学家、农民和当地居民决定一起行动。他们在专门的中心养大猞猁，教它们捕猎，再把它们放回野外。",
+"Then scientists, farmers and local people decided to work together. They raised lynxes in special centres, taught them to hunt and released them into the countryside."
+],
+[
+"También construyeron pasos por debajo de las carreteras para que pudieran cruzar sin peligro.",
+"他们还在公路下面修了通道，让猞猁安全通过。",
+"They also built passages under the roads so that they could cross safely."
+],
+[
+"Hoy hay más de dos mil linces. Todavía hay que protegerlos, pero su historia demuestra que, a veces, llegamos a tiempo.",
+"今天有两千多只猞猁。它们仍然需要保护，但这个故事说明，有时候我们还来得及。",
+"Today there are more than two thousand lynxes. They still need protecting, but their story shows that, sometimes, we get there in time."
+]
+]
+},
+{
+"id": "abejas",
+"ic": "1F41D",
+"es": "El baile de las abejas",
+"zh": "蜜蜂的舞蹈",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Explica con gestos y palabras cómo llegar a tu lugar favorito.",
+"用动作和语言说明怎么去你最喜欢的地方。",
+"Explain with gestures and words how to get to your favourite place."
+],
+"seg": [
+[
+"Imagina que encuentras la mejor heladería de la ciudad y quieres decírselo a tus amigos, pero no puedes hablar ni usar el móvil. ¿Cómo lo harías? Las abejas tienen una solución: bailar.",
+"想象一下，你发现了城里最好的冰淇淋店，想告诉朋友，但不能说话，也不能用手机。你怎么办？蜜蜂有个办法：跳舞。",
+"Imagine you find the best ice cream shop in the city and want to tell your friends, but you can't talk or use your phone. How would you do it? Bees have a solution: dancing."
+],
+[
+"Cuando una abeja descubre un campo de flores, vuelve a la colmena y empieza a moverse dibujando una especie de ocho. Las demás se acercan y la siguen con mucha atención.",
+"一只蜜蜂发现花田后，会回到蜂巢，开始走一个“8”字。其他蜜蜂围过来，认真地跟着它。",
+"When a bee discovers a field of flowers, it goes back to the hive and starts moving in a kind of figure of eight. The others come closer and follow it very carefully."
+],
+[
+"La dirección del baile indica hacia dónde hay que volar, tomando el sol como guía. Y cuanto más dura el movimiento, más lejos están las flores.",
+"舞蹈的方向说明该往哪儿飞，用太阳当向导。动作持续得越久，花就越远。",
+"The direction of the dance shows which way to fly, using the sun as a guide. And the longer the movement lasts, the further away the flowers are."
+],
+[
+"Este lenguaje lo descubrió un científico que pasó años observando colmenas. Al principio, mucha gente no lo creía, pero al final recibió el Premio Nobel.",
+"发现这种语言的科学家花了很多年观察蜂巢。起初很多人不相信他，但他最后得了诺贝尔奖。",
+"This language was discovered by a scientist who spent years observing hives. At first, many people didn't believe him, but in the end he received the Nobel Prize."
+],
+[
+"Las abejas no solo hacen miel. Al ir de flor en flor, ayudan a que nazcan muchas de las frutas y verduras que comemos. Una sola abeja produce menos de una cucharadita de miel en toda su vida, así que ¡no la desperdicies!",
+"蜜蜂不只是酿蜜。它们从一朵花飞到另一朵花，帮助长出很多我们吃的水果和蔬菜。一只蜜蜂一辈子酿的蜜还不到一小勺，所以别浪费哦！",
+"Bees don't only make honey. By going from flower to flower, they help many of the fruits and vegetables we eat to grow. A single bee makes less than a teaspoon of honey in its whole life, so don't waste it!"
+]
+]
+},
+{
+"id": "bostezo",
+"ic": "1F971",
+"es": "¿Por qué se pegan los bostezos?",
+"zh": "打哈欠为什么会传染？",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué otras cosas se contagian entre amigos? Pon ejemplos.",
+"朋友之间还有什么会互相“传染”？举几个例子。",
+"What other things are contagious between friends? Give examples."
+],
+"seg": [
+[
+"Vas en el autobús, el señor de enfrente bosteza y, sin darte cuenta, tú también abres la boca. ¿Te suena? Incluso es posible que estés bostezando ahora mismo, solo por leer esto.",
+"你坐在公交车上，对面的先生打了个哈欠，你不知不觉也张开了嘴。熟悉吗？说不定你现在光是读到这里，就已经在打哈欠了。",
+"You're on the bus, the man opposite yawns and, without realising it, you open your mouth too. Sound familiar? You may even be yawning right now, just from reading this."
+],
+[
+"Antes se pensaba que bostezábamos porque nos faltaba oxígeno, pero los experimentos demostraron que no era verdad.",
+"以前人们以为打哈欠是因为缺氧，但实验证明并不是这样。",
+"People used to think we yawned because we lacked oxygen, but experiments showed that this wasn't true."
+],
+[
+"Algunos científicos creen que sirve para enfriar el cerebro, igual que el ventilador de un ordenador. Otros piensan que nos ayuda a estar más despiertos. La verdad es que todavía no se sabe seguro.",
+"有些科学家认为，打哈欠是为了给大脑降温，就像电脑的风扇一样。另一些人认为它能让我们更清醒。其实现在还没有确定的答案。",
+"Some scientists believe it serves to cool the brain, just like a computer's fan. Others think it helps us to be more awake. The truth is that nobody knows for sure yet."
+],
+[
+"Lo que sí se sabe es que se contagia, sobre todo entre personas que se quieren. Se nos pega antes el bostezo de un amigo que el de un desconocido.",
+"可以确定的是，哈欠会传染，特别是在亲近的人之间。比起陌生人，朋友的哈欠更容易传给我们。",
+"What we do know is that it's contagious, especially between people who are close. We catch a friend's yawn more easily than a stranger's."
+],
+[
+"Y no solo nos pasa a nosotros: algunos perros bostezan cuando ven bostezar a su dueño. Haz la prueba… ¡si no te duermes antes!",
+"而且不只是我们会这样：有些狗看到主人打哈欠，也会跟着打。你试试看……如果你没先睡着的话！",
+"And it doesn't only happen to us: some dogs yawn when they see their owner yawn. Try it… if you don't fall asleep first!"
+]
+]
+},
+{
+"id": "cielo",
+"ic": "1F308",
+"es": "¿Por qué el cielo es azul?",
+"zh": "天空为什么是蓝色的？",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué pregunta de ciencias te gustaría que alguien te explicara?",
+"你希望有人给你解释哪个科学问题？",
+"What science question would you like someone to explain to you?"
+],
+"seg": [
+[
+"Es una de las preguntas que más hacen los niños, y muchos adultos no saben contestarla. Vamos a intentarlo.",
+"这是孩子们最常问的问题之一，很多大人都答不上来。我们来试一试。",
+"It's one of the questions children ask most, and many adults don't know how to answer it. Let's give it a try."
+],
+[
+"La luz del sol parece blanca, pero en realidad es una mezcla de todos los colores. Lo puedes comprobar cuando sale el arcoíris: las gotas de agua separan la luz y vemos los colores uno al lado del otro.",
+"阳光看起来是白色的，其实是所有颜色的混合。彩虹出现时你就能看到：水滴把光分开，颜色一个挨着一个。",
+"Sunlight looks white, but in fact it's a mixture of all the colours. You can check this when a rainbow comes out: the drops of water separate the light and we see the colours side by side."
+],
+[
+"Cuando esa luz atraviesa el aire, choca con partículas pequeñísimas. La luz roja pasa casi sin desviarse. La azul, en cambio, rebota en todas direcciones.",
+"这些光穿过空气时，会撞上非常小的微粒。红光几乎不拐弯就过去了，蓝光却向四面八方弹开。",
+"When that light passes through the air, it hits extremely small particles. Red light goes through almost without changing direction. Blue light, on the other hand, bounces in all directions."
+],
+[
+"Por eso, miremos donde miremos, nos llega luz azul.",
+"所以不管往哪儿看，都有蓝光照到我们眼里。",
+"That's why, wherever we look, blue light reaches us."
+],
+[
+"¿Y por la tarde? El sol está más bajo y su luz tiene que cruzar mucho más aire. La azul se pierde por el camino y solo nos llegan los rojos y los naranjas. Así que un atardecer es, en realidad, la luz que ha hecho el viaje más largo.",
+"那傍晚呢？太阳更低，光要穿过更多的空气。蓝光在路上散掉了，只剩下红色和橙色照到我们。所以晚霞其实是走了最长路程的光。",
+"And in the evening? The sun is lower and its light has to cross much more air. The blue gets lost on the way and only the reds and oranges reach us. So a sunset is really the light that has made the longest journey."
+]
+]
+},
+{
+"id": "luna",
+"ic": "1F319",
+"es": "Huellas en la Luna",
+"zh": "月球上的脚印",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué objeto dejarías tú en la Luna? ¿Por qué?",
+"你会在月球上留下什么东西？为什么？",
+"What object would you leave on the Moon? Why?"
+],
+"seg": [
+[
+"Si dejas una huella en la playa, el mar la borra en unos minutos. En la Luna, en cambio, las huellas de los astronautas siguen allí más de cincuenta años después.",
+"如果你在沙滩上留下脚印，海水几分钟就把它冲掉了。可是在月球上，宇航员的脚印五十多年后还在那里。",
+"If you leave a footprint on the beach, the sea wipes it away in a few minutes. On the Moon, however, the astronauts' footprints are still there more than fifty years later."
+],
+[
+"La razón es sencilla: en la Luna no hay viento ni lluvia que las borre. Podrían durar millones de años.",
+"原因很简单：月球上没有风，也没有雨来把它们抹掉。它们可能会保留几百万年。",
+"The reason is simple: on the Moon there's no wind or rain to wipe them away. They could last for millions of years."
+],
+[
+"Entre 1969 y 1972, doce personas caminaron por la Luna. Allí todo pesa seis veces menos que en la Tierra. Si aquí saltas medio metro, ¡imagina hasta dónde llegarías allí!",
+"1969 年到 1972 年，有十二个人在月球上走过。那里的东西比地球上轻六倍。如果你在这里能跳半米高，想象一下在那里能跳多高！",
+"Between 1969 and 1972, twelve people walked on the Moon. There, everything weighs six times less than on Earth. If you can jump half a metre here, imagine how high you'd get there!"
+],
+[
+"Los astronautas trajeron casi cuatrocientos kilos de piedras para estudiarlas. También dejaron cosas: banderas, aparatos, botas… e incluso una foto de familia.",
+"宇航员带回了将近四百公斤石头来研究。他们也留下了一些东西：旗子、仪器、靴子……甚至还有一张全家福。",
+"The astronauts brought back almost four hundred kilos of rocks to study. They also left things behind: flags, instruments, boots… and even a family photo."
+],
+[
+"Y un último dato: la Luna se aleja de nosotros unos cuatro centímetros cada año. No hay prisa, pero ¡despídete bien esta noche!",
+"最后一个小知识：月球每年离我们远大约四厘米。不用着急，不过今晚好好跟它说声再见吧！",
+"And one last fact: the Moon moves about four centimetres away from us every year. There's no hurry, but say goodbye properly tonight!"
+]
+]
+},
+{
+"id": "cacao",
+"ic": "1F36B",
+"es": "El viaje del chocolate",
+"zh": "巧克力的旅行",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Imagina que inventas un chocolate nuevo. ¿A qué sabe y cómo se llama?",
+"想象你发明了一种新巧克力。它是什么味道？叫什么名字？",
+"Imagine you invent a new chocolate. What does it taste like and what is it called?"
+],
+"seg": [
+[
+"Hoy el chocolate es dulce y se come en cualquier parte, pero durante siglos fue una bebida amarga, con agua y a veces con picante.",
+"今天的巧克力是甜的，到处都能吃到。可是几百年里，它一直是一种苦味的饮料，用水冲，有时还加辣椒。",
+"Today chocolate is sweet and is eaten everywhere, but for centuries it was a bitter drink, made with water and sometimes with chilli."
+],
+[
+"Los pueblos de México y Centroamérica cultivaban el cacao hace miles de años. Para los aztecas era tan valioso que usaban las semillas como dinero.",
+"墨西哥和中美洲的人们几千年前就种可可。对阿兹特克人来说，它非常珍贵，可可豆甚至当钱用。",
+"The peoples of Mexico and Central America were growing cacao thousands of years ago. For the Aztecs it was so valuable that they used the seeds as money."
+],
+[
+"En el siglo dieciséis, los españoles lo llevaron a Europa. Allí le añadieron azúcar, y se puso de moda entre los ricos. Durante un tiempo, España intentó guardar el secreto.",
+"十六世纪，西班牙人把它带到欧洲，在里面加了糖，很快在有钱人中流行起来。有一段时间，西班牙还想保守这个秘密。",
+"In the sixteenth century, the Spanish took it to Europe. There they added sugar to it, and it became fashionable among the rich. For a while, Spain tried to keep the secret."
+],
+[
+"La tableta que conocemos hoy es mucho más moderna: se inventó en el siglo diecinueve, en Inglaterra.",
+"我们今天熟悉的巧克力板要现代得多：它是十九世纪在英国发明的。",
+"The chocolate bar we know today is much more modern: it was invented in the nineteenth century, in England."
+],
+[
+"En Madrid todavía se toma el chocolate a la antigua: caliente, muy espeso y con churros. Eso sí, por suerte, ¡con azúcar!",
+"在马德里，人们现在还按老办法喝巧克力：热的，很浓，配油条。不过幸好，加了糖！",
+"In Madrid people still drink chocolate the old-fashioned way: hot, very thick and with churros. But luckily, with sugar!"
+]
+]
+},
+{
+"id": "arabe",
+"ic": "1F4DC",
+"es": "Palabras viajeras",
+"zh": "会旅行的单词",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué palabra de otro idioma te gusta mucho? Explica por qué.",
+"你特别喜欢哪个外语单词？说说为什么。",
+"Which word from another language do you really like? Explain why."
+],
+"seg": [
+[
+"Cada vez que pides azúcar, te comes una naranja o apoyas la cabeza en la almohada, estás usando palabras que vienen del árabe.",
+"每次你要糖、吃橙子，或者把头靠在枕头上，你用的都是来自阿拉伯语的单词。",
+"Every time you ask for sugar, eat an orange or rest your head on the pillow, you're using words that come from Arabic."
+],
+[
+"¿Cómo llegaron al español? En el año 711, los musulmanes entraron en la península ibérica, y se quedaron casi ochocientos años. Durante ese tiempo convivieron personas que hablaban lenguas distintas, y las palabras pasaban de unas a otras.",
+"它们是怎么进入西班牙语的？公元 711 年，穆斯林来到伊比利亚半岛，待了将近八百年。那时，说不同语言的人生活在一起，单词就从一种语言传到另一种。",
+"How did they get into Spanish? In the year 711, Muslims entered the Iberian Peninsula, and they stayed for almost eight hundred years. During that time people who spoke different languages lived side by side, and words passed from one to another."
+],
+[
+"Hay un truco para reconocerlas: muchas empiezan por «al», que en árabe significa «el» o «la». Por ejemplo: alfombra, algodón, alcalde o almohada.",
+"有个小窍门可以认出它们：很多词以 al 开头，在阿拉伯语里就是“这个”的意思。比如 alfombra（地毯）、algodón（棉花）、alcalde（市长）和 almohada（枕头）。",
+"There's a trick for recognising them: many begin with “al”, which in Arabic means “the”. For example: alfombra (carpet), algodón (cotton), alcalde (mayor) or almohada (pillow)."
+],
+[
+"Mi favorita es «ojalá». Viene de una expresión que significaba «si Dios quiere». Hoy la usamos para hablar de lo que deseamos: ¡ojalá no haya examen!",
+"我最喜欢的是 ojalá（但愿）。它来自一句意思是“如果真主愿意”的话。今天我们用它来说自己的愿望：但愿不考试！",
+"My favourite is “ojalá”. It comes from an expression that meant “if God wills”. Today we use it to talk about what we wish for: I hope there's no exam!"
+],
+[
+"Los idiomas son así: viajan, se mezclan y cambian. Seguro que tú también mezclas palabras de vez en cuando.",
+"语言就是这样：会旅行，会混合，会变化。你肯定有时候也会把单词混着用。",
+"Languages are like that: they travel, they mix and they change. I'm sure you mix words sometimes too."
+]
+]
+},
+{
+"id": "ajedrez",
+"ic": "265F",
+"es": "La reina que aprendió a correr",
+"zh": "学会奔跑的王后",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Si pudieras añadir una pieza nueva al ajedrez, ¿cómo se movería?",
+"如果能给国际象棋加一个新棋子，它怎么走？",
+"If you could add a new piece to chess, how would it move?"
+],
+"seg": [
+[
+"El ajedrez nació en la India hace unos mil quinientos años. De allí pasó a Persia, y los árabes lo trajeron a España.",
+"国际象棋大约一千五百年前诞生在印度，后来传到波斯，又由阿拉伯人带到了西班牙。",
+"Chess was born in India about one thousand five hundred years ago. From there it passed to Persia, and the Arabs brought it to Spain."
+],
+[
+"Cuando ganas, dices «jaque mate». Viene de una expresión persa que quiere decir, más o menos, «el rey no puede escapar».",
+"赢的时候你会说“将死”（jaque mate）。它来自波斯语，大意是“国王逃不掉了”。",
+"When you win, you say “checkmate”. It comes from a Persian expression that means, more or less, “the king cannot escape”."
+],
+[
+"Al principio, la reina no existía. En su lugar había un consejero que solo podía moverse una casilla. ¡Las partidas duraban muchísimo!",
+"一开始并没有王后。那个位置是一位顾问，每次只能走一格。一盘棋要下很久很久！",
+"At first, the queen didn't exist. In her place there was an adviser who could only move one square. Games lasted for ages!"
+],
+[
+"Todo cambió a finales del siglo quince. En Valencia, unos jugadores escribieron un poema con reglas nuevas, y la reina se convirtió en la pieza más poderosa del tablero.",
+"十五世纪末，一切都变了。在瓦伦西亚，几位棋手写了一首介绍新规则的诗，王后从此成了棋盘上最厉害的棋子。",
+"Everything changed at the end of the fifteenth century. In Valencia, some players wrote a poem with new rules, and the queen became the most powerful piece on the board."
+],
+[
+"Mucha gente cree que esa reina tan fuerte estaba inspirada en Isabel la Católica, que mandaba en aquella época. No se sabe seguro, pero es una buena historia.",
+"很多人认为，这个强大的王后是受当时执政的伊莎贝拉女王启发的。这并不确定，不过是个好故事。",
+"Many people believe that this strong queen was inspired by Queen Isabella, who ruled at that time. It isn't certain, but it's a good story."
+]
+]
+},
+{
+"id": "volante",
+"ic": "1F3F8",
+"es": "El deporte más rápido",
+"zh": "最快的运动",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Explica las reglas de tu deporte favorito a alguien que no lo conoce.",
+"给一个不了解的人讲讲你最喜欢的运动的规则。",
+"Explain the rules of your favourite sport to someone who doesn't know it."
+],
+"seg": [
+[
+"¿Cuál es el deporte de raqueta más rápido del mundo? No es el tenis: es el bádminton. En un buen remate, el volante puede superar los cuatrocientos kilómetros por hora.",
+"世界上最快的球拍运动是什么？不是网球，是羽毛球。一记好的扣杀，球速能超过每小时四百公里。",
+"What's the fastest racket sport in the world? It isn't tennis: it's badminton. In a good smash, the shuttlecock can go over four hundred kilometres an hour."
+],
+[
+"Eso sí, pierde velocidad enseguida, porque las plumas lo frenan. Los volantes de competición llevan dieciséis plumas, casi siempre de ganso.",
+"不过它很快就会慢下来，因为羽毛会产生阻力。比赛用球有十六根羽毛，几乎都是鹅毛。",
+"However, it slows down right away, because the feathers brake it. Competition shuttlecocks have sixteen feathers, almost always goose feathers."
+],
+[
+"El juego moderno nació en la India, donde lo practicaban los soldados británicos. Al volver a su país, lo presentaron en una casa de campo llamada Badminton House, y de ahí viene el nombre.",
+"现代羽毛球起源于印度，英国士兵在那里玩。他们回国后，在一座叫 Badminton House 的庄园里介绍了这种运动，名字就是这么来的。",
+"The modern game was born in India, where British soldiers played it. When they returned to their country, they introduced it at a country house called Badminton House, and that's where the name comes from."
+],
+[
+"Es deporte olímpico desde los Juegos de Barcelona de 1992. Durante años, casi todas las medallas fueron para países de Asia. Por eso fue una gran sorpresa que en 2016 ganara el oro una española, Carolina Marín.",
+"从 1992 年巴塞罗那奥运会起，它成为正式奥运项目。多年来，奖牌几乎都归亚洲国家。所以 2016 年西班牙选手卡罗琳娜·马林夺得金牌时，大家都很惊讶。",
+"It has been an Olympic sport since the 1992 Barcelona Games. For years, almost all the medals went to Asian countries. That's why it was a big surprise when a Spanish player, Carolina Marín, won gold in 2016."
+],
+[
+"Lo mejor es que para empezar no hace falta mucho: dos raquetas, un volante y un amigo con ganas de correr.",
+"最棒的是，开始玩并不需要很多东西：两只球拍、一个球，还有一个愿意跑的朋友。",
+"The best thing is that you don't need much to start: two rackets, a shuttlecock and a friend who feels like running."
+]
+]
+},
+{
+"id": "camino",
+"ic": "1F97E",
+"es": "Siguiendo las flechas amarillas",
+"zh": "跟着黄色箭头走",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Harías un viaje de un mes andando? ¿Con quién irías?",
+"你愿意走一个月的路吗？和谁一起去？",
+"Would you go on a month-long journey on foot? Who would you go with?"
+],
+"seg": [
+[
+"Si viajas por el norte de España, verás flechas amarillas pintadas en árboles, piedras y paredes. Todas señalan el mismo lugar: Santiago de Compostela.",
+"如果你在西班牙北部旅行，会看到树上、石头上和墙上画着黄色箭头。它们都指向同一个地方：圣地亚哥-德孔波斯特拉。",
+"If you travel through northern Spain, you'll see yellow arrows painted on trees, stones and walls. They all point to the same place: Santiago de Compostela."
+],
+[
+"Desde hace más de mil años, miles de personas caminan hasta esa ciudad. Antes lo hacían por motivos religiosos. Ahora hay quien va por deporte, por la naturaleza o para pensar con calma.",
+"一千多年来，成千上万的人徒步走到那座城市。以前大多是因为宗教。现在有人是为了运动、为了大自然，或者为了静静地想一想。",
+"For more than a thousand years, thousands of people have walked to that city. In the past they did it for religious reasons. Now some people go for the exercise, for nature or to think in peace."
+],
+[
+"La ruta más famosa tiene casi ochocientos kilómetros. Se tarda más o menos un mes en hacerla entera, aunque mucha gente solo camina la última semana.",
+"最有名的路线将近八百公里，走完全程大约要一个月，不过很多人只走最后一个星期。",
+"The most famous route is almost eight hundred kilometres long. It takes about a month to do the whole thing, although many people only walk the last week."
+],
+[
+"Los peregrinos llevan una concha en la mochila y duermen en albergues sencillos. Cada día conocen a gente de todo el mundo, y es costumbre saludarse diciendo «¡Buen camino!».",
+"朝圣者的背包上挂着一个贝壳，住在简单的旅舍里。他们每天都会认识来自世界各地的人，见面时习惯说一声“一路顺利！”",
+"Pilgrims carry a shell on their backpack and sleep in simple hostels. Every day they meet people from all over the world, and it's the custom to greet each other by saying “¡Buen camino!”"
+],
+[
+"Muchos dicen que lo más difícil no son las piernas, sino la cabeza: los días de lluvia dan ganas de abandonar. Pero al llegar a la plaza, casi todos lloran o se abrazan.",
+"很多人说，最难的不是腿，而是心：下雨天真想放弃。可是走到广场的那一刻，几乎每个人都会流泪或拥抱。",
+"Many say that the hardest part isn't the legs but the mind: rainy days make you want to give up. But on reaching the square, almost everyone cries or hugs."
+]
+]
+},
+{
+"id": "gaudi",
+"ic": "26EA",
+"es": "El arquitecto que copiaba a los árboles",
+"zh": "向大树学习的建筑师",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Diseña un edificio inspirado en un animal o una planta. ¿Cómo es?",
+"设计一座灵感来自动物或植物的建筑。它是什么样的？",
+"Design a building inspired by an animal or a plant. What is it like?"
+],
+"seg": [
+[
+"Antoni Gaudí era un niño que pasaba mucho tiempo enfermo y no podía correr con los demás. Así que se sentaba en el campo y observaba: las hojas, los caracoles, las ramas.",
+"安东尼·高迪小时候常常生病，不能和别的孩子一起跑。于是他坐在田野里观察：树叶、蜗牛、树枝。",
+"Antoni Gaudí was a child who was often ill and couldn't run with the others. So he used to sit in the countryside and observe: the leaves, the snails, the branches."
+],
+[
+"De mayor fue arquitecto, y decía que su maestro era un árbol. En sus edificios casi no hay líneas rectas, porque en la naturaleza tampoco las hay.",
+"长大后他成了建筑师，他说自己的老师是一棵树。他的建筑里几乎没有直线，因为大自然里也没有。",
+"As an adult he was an architect, and he used to say that his teacher was a tree. In his buildings there are hardly any straight lines, because there aren't any in nature either."
+],
+[
+"También reciclaba. Para decorar bancos y techos usaba trozos de platos y azulejos rotos. En el Parque Güell, en Barcelona, hay un dragón de colores hecho así.",
+"他还会废物利用，用打碎的盘子和瓷砖来装饰长椅和屋顶。巴塞罗那的桂尔公园里，有一条彩色的龙就是这样做的。",
+"He also recycled. To decorate benches and ceilings he used pieces of broken plates and tiles. In Park Güell, in Barcelona, there's a colourful dragon made like this."
+],
+[
+"Su obra más famosa es la Sagrada Familia. Las columnas parecen árboles gigantes y, cuando entra el sol, da la sensación de estar en un bosque.",
+"他最有名的作品是圣家堂。柱子像巨大的树，阳光照进来时，感觉就像在森林里。",
+"His most famous work is the Sagrada Familia. The columns look like giant trees and, when the sun comes in, it feels like being in a forest."
+],
+[
+"Las obras empezaron en 1882, y Gaudí sabía que no la vería terminada. Cuando le preguntaban por qué tardaba tanto, contestaba con humor que su cliente no tenía prisa. Se refería a Dios.",
+"工程从 1882 年开始，高迪知道自己看不到它完工。别人问他为什么这么慢，他幽默地回答说，他的客户不着急。他指的是上帝。",
+"The work began in 1882, and Gaudí knew he wouldn't see it finished. When people asked him why it was taking so long, he answered with humour that his client was in no hurry. He was referring to God."
+]
+]
+},
+{
+"id": "horario",
+"ic": "1F558",
+"es": "¿Por qué cenan tan tarde los españoles?",
+"zh": "西班牙人为什么这么晚吃晚饭？",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"Compara el horario de tu familia con el de una familia española.",
+"比较一下你们家和西班牙家庭的作息时间。",
+"Compare your family's daily schedule with that of a Spanish family."
+],
+"seg": [
+[
+"A las siete de la tarde, en muchos países ya están cenando. En España, a esa hora, algunos niños acaban de merendar y todavía están en el parque.",
+"晚上七点，很多国家的人已经在吃晚饭了。而在西班牙，这个时候有些孩子刚吃完下午点心，还在公园里玩。",
+"At seven in the evening, in many countries people are already having dinner. In Spain, at that time, some children have just had their afternoon snack and are still in the park."
+],
+[
+"Normalmente se come entre las dos y las tres, y se cena entre las nueve y las diez. A los turistas les sorprende encontrar los restaurantes cerrados a las seis.",
+"通常午饭在两点到三点之间，晚饭在九点到十点之间。游客发现餐厅六点还关着门，都很惊讶。",
+"People usually have lunch between two and three, and dinner between nine and ten. Tourists are surprised to find restaurants closed at six."
+],
+[
+"Una de las razones es el reloj. En 1940, España adelantó una hora para tener la misma que Alemania, y nunca volvió a cambiarla. Según el sol, los españoles no cenan tan tarde: es el reloj el que va adelantado.",
+"原因之一是时钟。1940 年，西班牙把时间拨快一小时，和德国一样，后来再也没有改回来。按太阳来算，西班牙人吃晚饭并不晚，是钟走快了。",
+"One of the reasons is the clock. In 1940, Spain moved an hour ahead to have the same time as Germany, and never changed it back. Going by the sun, the Spanish don't have dinner so late: it's the clock that's running fast."
+],
+[
+"¿Y la siesta? Es verdad que existe, sobre todo en verano y los fines de semana, pero la mayoría de la gente no la duerme cada día. ¡Ya les gustaría!",
+"那午睡呢？确实有，特别是在夏天和周末，不过大多数人并不是每天都睡。他们倒是想呢！",
+"And the siesta? It's true that it exists, especially in summer and at weekends, but most people don't have one every day. They wish!"
+],
+[
+"Lo que no cambia es la costumbre de quedarse hablando en la mesa después de comer. Tiene hasta nombre propio: la sobremesa. A veces dura más que la comida.",
+"不变的是饭后留在桌边聊天的习惯。它还有个专门的名字：sobremesa。有时候聊得比吃饭的时间还长。",
+"What doesn't change is the custom of staying at the table to talk after eating. It even has its own name: la sobremesa. Sometimes it lasts longer than the meal."
+]
+]
+},
+{
+"id": "carta",
+"ic": "1F48C",
+"es": "Una carta desde Madrid",
+"zh": "来自马德里的信",
+"lv": "5 页",
+"by": "本应用原创短文，人物为虚构",
+"q": [
+"Contesta a Lucía. Cuéntale cómo es tu vida ahora.",
+"给 Lucía 回信。告诉她你现在的生活。",
+"Reply to Lucía. Tell her what your life is like now."
+],
+"seg": [
+[
+"¡Hola! ¿Qué tal todo por allí? Me puse muy contenta cuando vi tu carta en el buzón. ¡Ya nadie escribe cartas de papel! La he leído tres veces.",
+"你好！你那边一切都好吗？在信箱里看到你的信，我特别开心。现在没人写纸质信啦！我读了三遍。",
+"Hi! How's everything over there? I was so happy when I saw your letter in the letterbox. Nobody writes paper letters any more! I've read it three times."
+],
+[
+"Por aquí han cambiado muchas cosas desde que te fuiste. Han arreglado el patio del cole y ahora hay una pista de baloncesto nueva. La tienda de chuches de la esquina ha cerrado, qué pena. ¿Te acuerdas de cuando nos gastábamos allí toda la paga?",
+"你走以后，这里变了很多。学校的操场修好了，现在有个新篮球场。街角的糖果店关门了，真可惜。你还记得我们把零花钱全花在那里吗？",
+"A lot of things have changed here since you left. They've done up the school playground and now there's a new basketball court. The sweet shop on the corner has closed, what a shame. Do you remember when we used to spend all our pocket money there?"
+],
+[
+"Pablo sigue igual de bromista. La semana pasada le puso sal al bizcocho en lugar de azúcar. Nadie se atrevía a decir nada, hasta que el profesor lo probó. ¡Tenías que haber visto su cara!",
+"Pablo 还是那么爱开玩笑。上个星期他在蛋糕里放了盐，没放糖。谁都不敢说话，直到老师尝了一口。你真该看看他的表情！",
+"Pablo is still just as much of a joker. Last week he put salt in the cake instead of sugar. Nobody dared to say anything, until the teacher tried it. You should have seen his face!"
+],
+[
+"Mi madre dice que, si vienes en verano, puedes quedarte en casa. Podríamos ir a la piscina por las mañanas y al Retiro por las tardes. No hace falta que hables perfecto, ¿eh? Nos entenderemos como siempre.",
+"我妈妈说，如果你夏天来，可以住在我们家。我们可以上午去游泳，下午去 Retiro 公园。你不用说得很完美，知道吗？我们会像以前一样互相听得懂的。",
+"My mum says that if you come in the summer, you can stay at our house. We could go to the pool in the mornings and to the Retiro in the afternoons. You don't need to speak perfectly, OK? We'll understand each other like always."
+],
+[
+"Escríbeme pronto y cuéntame cómo es tu colegio. Te mando un abrazo enorme. Tu amiga, Lucía. P. D.: Todavía guardo la pulsera que me regalaste.",
+"快点给我写信，告诉我你的学校是什么样的。给你一个大大的拥抱。你的朋友 Lucía。又及：你送我的手链我还留着。",
+"Write to me soon and tell me what your school is like. I'm sending you a huge hug. Your friend, Lucía. P.S.: I still have the bracelet you gave me."
+]
+]
+},
+{
+"id": "sinmovil",
+"ic": "1F4F5",
+"es": "Un día sin pantallas",
+"zh": "没有屏幕的一天",
+"lv": "5 页",
+"by": "本应用原创短文",
+"q": [
+"¿Qué harías tú en un día entero sin pantallas?",
+"如果一整天没有屏幕，你会做什么？",
+"What would you do on a whole day without screens?"
+],
+"seg": [
+[
+"Todo empezó con una apuesta. «No eres capaz de pasar un día entero sin pantallas», me dijo mi hermana. «Claro que sí», contesté. A los cinco minutos ya me había arrepentido.",
+"一切都是从一个赌开始的。“你不可能一整天不看屏幕。”姐姐对我说。“当然可能。”我回答。五分钟后我就后悔了。",
+"It all started with a bet. “You can't go a whole day without screens,” my sister told me. “Of course I can,” I answered. Five minutes later I already regretted it."
+],
+[
+"Por la mañana fue horrible. Cada dos por tres metía la mano en el bolsillo buscando el móvil. En el autobús no sabía qué hacer, así que miré por la ventanilla. Descubrí que en mi calle hay una casa con un gallo de metal en el tejado. ¡Llevo años viviendo allí y nunca lo había visto!",
+"早上太难熬了。我动不动就把手伸进口袋找手机。在公交车上不知道做什么，只好看窗外。我发现我们街上有座房子，屋顶上有只金属公鸡。我在那儿住了好多年，从来没看到过！",
+"The morning was horrible. Every five minutes I put my hand in my pocket looking for my phone. On the bus I didn't know what to do, so I looked out of the window. I discovered that on my street there's a house with a metal cockerel on the roof. I've been living there for years and I'd never seen it!"
+],
+[
+"Después de comer me aburrí muchísimo. Tanto, que acabé jugando a las cartas con mi abuelo. Resulta que hace trampas, y que cuenta unas historias divertidísimas de cuando era joven.",
+"午饭后我无聊透了，无聊到最后和爷爷打起了牌。原来他会耍赖，还会讲年轻时特别好笑的故事。",
+"After lunch I got extremely bored. So bored that I ended up playing cards with my grandfather. It turns out that he cheats, and that he tells really funny stories about when he was young."
+],
+[
+"Por la noche, mi hermana me devolvió el móvil. Tenía ochenta y tres mensajes. Los leí todos en cuatro minutos. ¿Sabes cuántos eran importantes? Uno.",
+"晚上，姐姐把手机还给我。有八十三条消息，我四分钟就全看完了。你知道有几条是重要的吗？一条。",
+"In the evening, my sister gave me back my phone. I had eighty-three messages. I read them all in four minutes. Do you know how many were important? One."
+],
+[
+"No voy a decir que ahora odio las pantallas, porque sería mentira. Pero he apuntado una idea en mi agenda: los domingos, cartas con el abuelo.",
+"我不会说现在讨厌屏幕了，那是骗人的。不过我在记事本上写下了一个主意：每个星期天，和爷爷打牌。",
+"I'm not going to say that I hate screens now, because that would be a lie. But I've written down an idea in my diary: on Sundays, cards with Grandpa."
+]
+]
+},
+{
+"id": "ladron",
+"ic": "1F575",
+"es": "El ladrón de bocadillos",
+"zh": "三明治小偷",
+"lv": "5 页",
+"by": "本应用原创短文，人物为虚构",
+"q": [
+"Inventa otro caso para estos detectives. ¿Qué desaparece y quién es el culpable?",
+"给这几位小侦探编一个新案子。什么东西不见了？谁干的？",
+"Invent another case for these detectives. What disappears and who's to blame?"
+],
+"seg": [
+[
+"El lunes desapareció el bocadillo de Marta. El martes, el de Pablo. El miércoles, el mío, que era de tortilla. Aquello ya era grave: en la clase de sexto había un ladrón.",
+"星期一，Marta 的三明治不见了。星期二，Pablo 的。星期三，轮到我的，还是土豆蛋饼馅的。这下可严重了：六年级教室里有小偷。",
+"On Monday Marta's sandwich disappeared. On Tuesday, Pablo's. On Wednesday, mine, which was a tortilla one. This was serious now: there was a thief in the Year 6 classroom."
+],
+[
+"Decidimos investigar. Marta hizo una lista de sospechosos, Pablo buscó huellas y yo dibujé un plano de la clase. Había tres pistas: migas en el suelo, la ventana entreabierta y un ruido raro durante la clase de música.",
+"我们决定调查。Marta 列了嫌疑人名单，Pablo 找脚印，我画了教室的平面图。一共有三条线索：地上的面包屑、半开的窗户，还有音乐课时的奇怪声音。",
+"We decided to investigate. Marta made a list of suspects, Pablo looked for footprints and I drew a plan of the classroom. There were three clues: crumbs on the floor, the half-open window and a strange noise during music class."
+],
+[
+"El jueves pusimos una trampa. Dejamos un bocadillo de jamón encima de la mesa y nos escondimos en el armario. Pasaron diez minutos. A Pablo le entró la risa. «¡Chis!», dijo Marta.",
+"星期四，我们设了个陷阱。我们把火腿三明治放在桌上，躲进柜子里。十分钟过去了，Pablo 忍不住要笑。“嘘！”Marta 说。",
+"On Thursday we set a trap. We left a ham sandwich on the table and hid in the cupboard. Ten minutes went by. Pablo got the giggles. “Shh!” said Marta."
+],
+[
+"De repente, la ventana se movió. Apareció una pata. Luego otra. Y después, un gato gordísimo de color naranja, que cruzó la clase tan tranquilo, cogió el bocadillo y se marchó por donde había venido.",
+"突然，窗户动了。出现了一只爪子，又一只。接着，一只胖乎乎的橘猫不慌不忙地穿过教室，叼起三明治，原路走了。",
+"Suddenly, the window moved. A paw appeared. Then another. And then a very fat orange cat, which crossed the classroom as calm as anything, took the sandwich and left the way it had come."
+],
+[
+"Lo seguimos hasta el jardín. Detrás de un arbusto había cuatro gatitos muertos de hambre. Nos miramos sin decir nada. Desde aquel día, en la clase de sexto siempre sobra, qué casualidad, un bocadillo.",
+"我们跟着它来到花园。灌木丛后面有四只饿坏了的小猫。我们互相看了看，什么也没说。从那天起，六年级教室里总是“碰巧”多出一个三明治。",
+"We followed it to the garden. Behind a bush there were four starving kittens. We looked at each other without saying a word. Since that day, in the Year 6 classroom there's always, what a coincidence, one sandwich too many."
+]
+]
 }
 ];
 const TEST=[

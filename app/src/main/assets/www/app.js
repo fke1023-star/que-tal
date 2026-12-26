@@ -16,7 +16,8 @@ const rate=(k,ok)=>{const c=S.srs[k]||{b:0};c.b=ok?Math.min(c.b+1,5):0;c.d=day(G
 let slow=false,cur=null,tok=0;
 const player=new Audio(),clip={},packs={};
 // each audio/<scene>.js calls PACK({clipId: base64 mp3}); script tags also work offline and from file://
-window.PACK=o=>{for(const k in o)clip[k]=URL.createObjectURL(new Blob([Uint8Array.from(atob(o[k]),c=>c.charCodeAt(0))],{type:'audio/mpeg'}))};
+const pics={},blob=(s,type)=>URL.createObjectURL(new Blob([Uint8Array.from(atob(s),c=>c.charCodeAt(0))],{type}));
+window.PACK=(o,im={})=>{for(const k in o)clip[k]=blob(o[k],'audio/mpeg');for(const k in im)pics[k]=blob(im[k],'image/jpeg')};
 const pack=p=>packs[p]??=new Promise(res=>{const s=document.createElement('script');s.src='audio/'+p+'.js';s.onload=res;s.onerror=()=>{delete packs[p];res()};document.head.append(s)});
 async function src(id){await pack(id.slice(0,id.lastIndexOf('-')));return clip[id]}
 const stop=()=>{tok++;player.pause();if(cur){cur();cur=null}};
@@ -74,8 +75,10 @@ const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes
 function home(){
   $('#street').innerHTML=BARRIO.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>SCENES.find(s=>s.id===id)).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
     return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('')}</div></div>`).join('');
-  $('#jump').innerHTML=BARRIO.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('');
-  $('#books').innerHTML=STORIES.map(s=>`<button data-go="story-${s.id}"><img src="img/${s.id}-0.jpg" alt=""><span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br>${S.read[s.id]?'读完了，再读一遍':s.lv+'，有配音'}</span></button>`).join('');
+  $('#jump').innerHTML=BARRIO.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('')+`<button class="b go" data-ba="8">读文章（${STORIES.length} 篇）</button>`;
+  const card=s=>`<button data-go="story-${s.id}">${s.ic?`<span class="ico">${ART[s.ic]}</span>`:`<img src="img/${s.id}-0.jpg" alt="" loading="lazy">`}<span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br><small>${s.lv}${S.read[s.id]?'，读完了':''}</small></span></button>`;
+  const got=a=>a.filter(s=>S.read[s.id]).length,A=STORIES.filter(s=>!s.ic),B=STORIES.filter(s=>s.ic);
+  $('#books').innerHTML=[['图画故事',A],['知识和生活',B]].map(([h,a])=>`<h3>${h}（读完 ${got(a)} / ${a.length}）</h3><div class="bk">${a.map(card).join('')}</div>`).join('');
   const n=streak();$('#streak').textContent=n?`连续 ${n} 天`:'今天开始第一天';
   const p=S.pl,q=S.tp;$('#goTest').textContent=q?`继续水平测试（第 ${q.length+1} 题）`:p?`我的计划 ${p.lv}（${p.tasks.filter(isDone).length} / ${p.tasks.length}）`:'测测我的水平（20 题）';$('#goTest').dataset.go=q||!p?'test':'plan'}
 const bub=(s,i,show=ES)=>`<div class="m ${i%2?'y':''}"><div><small>${i%2?'你':s.who}</small>${pl(s.id+'-'+i,'听这句')}${tri(L(s.t[i]),show)}</div></div>`;
@@ -137,7 +140,7 @@ function daily(){
     say(s.id+'-'+(i-1));$('#rev').onclick=e=>{$('#mod').hidden=false;e.currentTarget.hidden=true;setLg($('.m .tri'),'es',true);say(s.id+'-'+i)};
     const nx=g=>{rate(k(due[n]),g);ok+=g;n++;stop();go()};$('#y').onclick=()=>nx(true);$('#no').onclick=()=>nx(false)};go()}
 function story(s){let i=0;
-  const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg"><img src="img/${s.id}-${i}.jpg" alt="">${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}<p class="fine" style="margin:8px 0 0">点一下西语单词，看英文和中文。</p></div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。CC BY，文字略有改写。</p>`:''}`;
+  const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg">${s.ic?`<div class="ico big">${ART[s.ic]}</div>`:`<img src="${pics[s.id+'-'+i]||`img/${s.id}-${i}.jpg`}" alt="">`}${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}<p class="fine" style="margin:8px 0 0">点一下西语单词，看英文和中文。</p></div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。${s.ic?'':'CC BY，文字有改写。'}</p>`:''}`;
     if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
 // ---- placement test, personal plan, targeted drills ----
@@ -147,7 +150,7 @@ const TRAIN={cine:'pron',piscina:'pron habla',museo:'habla ser',atracciones:'con
 const ABOUT={A1:'刚起步：能打招呼、说自己是谁、点简单的东西。',A2:'能应付熟悉的日常小事，比如买东西、问路、说昨天做了什么。',B1:'能讲经历、说看法、处理日常中的小麻烦。',B2:'能比较自如地讨论、假设和说服别人。'};
 const isDone=x=>x.t==='c'?!!S.done[x.id]?.every(Boolean):!!x.k;
 const tick=(t,id)=>{const x=S.pl?.tasks.find(x=>x.t===t&&x.id===id);if(x){x.k=1;save()}};
-const taskName=x=>x.t==='d'?`专项练习：${SK[x.id.slice(0,-2)]}（${x.id.slice(-2)}）`:x.t==='c'?(s=>`对话：${s.zh}（${s.lv}）`)(SCENES.find(s=>s.id===x.id)):`故事：${STORIES.find(s=>s.id===x.id).zh}`;
+const taskName=x=>x.t==='d'?`专项练习：${SK[x.id.slice(0,-2)]}（${x.id.slice(-2)}）`:x.t==='c'?(s=>`对话：${s.zh}（${s.lv}）`)(SCENES.find(s=>s.id===x.id)):`阅读：${STORIES.find(s=>s.id===x.id).zh}`;
 const taskHash=x=>(x.t==='d'?'drill-':x.t==='s'?'story-':'')+x.id;
 function makePlan(a){
   const by={},sk={};TEST.forEach((q,i)=>{const ok=a[i]===0;by[q.l]=(by[q.l]||0)+ok;const k=sk[q.s]??={r:0,n:0,miss:[]};k.n++;ok?k.r++:k.miss.push(q.l)});
@@ -194,7 +197,7 @@ function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)
 function route(){shut();stop();dropRec();const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
   sc=SCENES.find(s=>s.id===m[1]);const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.slice(1).includes(m[2].slice(-2)),on=!!(sc||st||dr||['daily','test','plan'].includes(h));
   $('#home').hidden=on;$('#app').hidden=!on;v.innerHTML='';
-  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st)story(st);else if(dr)drill(m[2]);else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
+  if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st){const h0=location.hash;v.innerHTML='<p class="tip">正在打开……</p>';pack(st.id).then(()=>{if(location.hash===h0)story(st)})}else if(dr)drill(m[2]);else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
   scrollTo(0,0);if(on)$('h1',v)?.focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
   if(d.say)say(d.say);
