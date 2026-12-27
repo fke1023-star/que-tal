@@ -38,7 +38,7 @@ const player=new Audio(),clip={},packs={};
 // each audio/<scene>.js calls PACK({clipId: base64 mp3}); script tags also work offline and from file://
 const pics={},blob=(s,type)=>URL.createObjectURL(new Blob([Uint8Array.from(atob(s),c=>c.charCodeAt(0))],{type}));
 window.PACK=(o,im={})=>{for(const k in o)clip[k]=blob(o[k],'audio/mpeg');for(const k in im)pics[k]=blob(im[k],'image/jpeg')};
-const pack=p=>packs[p]??=new Promise(res=>{const s=document.createElement('script');s.src='audio/'+p+'.js';s.onload=res;s.onerror=()=>{delete packs[p];res()};document.head.append(s)});
+const pack=p=>(p=GRP[p]||p,packs[p]??=new Promise(res=>{const s=document.createElement('script');s.src='audio/'+p+'.js';s.onload=res;s.onerror=()=>{delete packs[p];res()};document.head.append(s)}));
 async function src(id){await pack(id.slice(0,id.lastIndexOf('-')));return clip[id]}
 const stop=()=>{tok++;player.pause();if(cur){cur();cur=null}};
 function playUrl(u){return new Promise(res=>{cur=()=>res(false);player.onended=()=>{cur=null;res(true)};player.onerror=()=>{cur=null;res(false)};player.src=u;player.preservesPitch=true;player.playbackRate=slow?.78:1;player.play().catch(()=>{cur=null;res(false)})})}
