@@ -93,7 +93,7 @@ const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
 const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 // ---- levels: every scene and text exists once per finished level ----
-const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1','B2','C1'];
+const LVS=['A1','A2','B1','B2','C1','C2'],READY=LVS;
 // a parent opens levels for each account; without accounts every finished level is open
 const allow=()=>me?me.levels:LVS,can=l=>READY.includes(l)&&allow().includes(l),open=()=>LVS.filter(can);
 const mayC=s=>s.b?can(s.lv):can('B1')||can(s.lv),mayS=s=>can(s.cl||'B1'),mayD=l=>allow().includes(l);
@@ -176,7 +176,7 @@ function story(s){let i=0;
     if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
 // ---- placement test, personal plan, targeted drills ----
-const LEV=['A1','A2','B1','B2'],DLV=[...LEV,'C1'],NEED={A1:3,A2:3,B1:4,B2:4};
+const LEV=['A1','A2','B1','B2'],DLV=[...LEV,'C1','C2'],NEED={A1:3,A2:3,B1:4,B2:4};
 const SK={pas:'讲过去的事',subj:'虚拟式',pron:'代词',ser:'ser、estar 和介词',cond:'将来和假设',habla:'对话里怎么说',oido:'听力'};
 const TRAIN={cine:'pron',piscina:'pron habla',museo:'habla ser',atracciones:'cond pas',acampada:'cond subj',patines:'subj pas',fotos:'subj',escape:'pas ser',pizza:'subj habla',fruta:'ser subj',tortilla:'ser pron',bocadillo:'pron habla',excursion:'pron subj',delegado:'subj cond',habitacion:'pron',hermano:'pron habla',perro:'cond pron',enfermo:'subj',llamar:'subj cond',paquete:'pron subj',taxi:'cond habla',avion:'pron ser',hotel:'ser habla',autobus:'subj habla',ropa:'subj pron',farmacia:'subj habla',correos:'pron cond',peluqueria:'pron ser',cumple:'subj pas',uvas:'subj cond',reyes:'pas',carnaval:'pron cond',verbena:'habla pron',inocentes:'habla pron',torneo:'cond ser',teatro:'habla pron',menu:'pron habla ser',churros:'cond habla',llamada:'pas subj',retiro:'pas cond',consejo:'subj cond',partido:'pas cond',juego:'pron habla',vuelta:'habla subj',examen:'pron pas',palabra:'ser habla',cena:'habla pron',metro:'ser cond',helado:'pron habla',calle:'ser habla',finde:'pas',pantallas:'cond subj',grupo:'subj habla',enfado:'pas habla',restaurante:'habla subj',devolver:'pron',medico:'pas cond',tren:'cond ser',planes:'habla cond',libros:'subj',perdido:'pas pron',mascota:'subj pron',debate:'subj cond',revista:'cond pas'};
 const ABOUT={A1:'刚起步：能打招呼、说自己是谁、点简单的东西。',A2:'能应付熟悉的日常小事，比如买东西、问路、说昨天做了什么。',B1:'能讲经历、说看法、处理日常中的小麻烦。',B2:'能比较自如地讨论、假设和说服别人。'};
