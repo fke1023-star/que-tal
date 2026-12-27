@@ -16031,6 +16031,6300 @@ const DICT={
 "vuelvan": ["to return; to become (they, subjunctive)",
 "回来；变得（虚拟式，他们）",
 "volver"
+],
+"absoluto": ["absolute (en absoluto: not at all)",
+"绝对的（en absoluto：一点也不）"
+],
+"absurdo": ["absurd",
+"荒唐的"
+],
+"aburrimiento": ["boredom",
+"无聊"
+],
+"accesible": ["accessible",
+"无障碍的"
+],
+"accidente": ["accident",
+"意外，事故"
+],
+"acordeón": ["accordion",
+"手风琴"
+],
+"acto": ["act (acto seguido: straight afterwards)",
+"行为；幕（acto seguido：紧接着）"
+],
+"acueducto": ["aqueduct",
+"引水渠"
+],
+"aerolínea": ["airline",
+"航空公司"
+],
+"agente": ["officer",
+"警官"
+],
+"agosto": ["August",
+"八月"
+],
+"ajeno": ["someone else's",
+"别人的"
+],
+"aleluya": ["hallelujah",
+"谢天谢地"
+],
+"alma": ["soul",
+"灵魂"
+],
+"aludido": ["(darse por aludido) to take the hint",
+"（darse por aludido）听出是在说自己"
+],
+"américa": ["America",
+"美洲"
+],
+"amor": ["love",
+"爱"
+],
+"amplio": ["broad",
+"大的，广泛的"
+],
+"anaranjado": ["orange-coloured",
+"橘色的"
+],
+"anatomía": ["anatomy",
+"解剖学"
+],
+"ánimo": ["mood; spirits",
+"情绪；劲头"
+],
+"anticitera": ["Antikythera",
+"安提基特拉"
+],
+"anuncio": ["advert",
+"广告"
+],
+"aparato": ["device",
+"装置"
+],
+"apellido": ["surname",
+"姓"
+],
+"aposta": ["on purpose",
+"故意"
+],
+"aproximadamente": ["approximately",
+"大约"
+],
+"arce": ["maple",
+"枫树"
+],
+"argel": ["Algiers",
+"阿尔及尔"
+],
+"argumento": ["argument",
+"论据，理由"
+],
+"arpón": ["harpoon",
+"鱼叉"
+],
+"arranque": ["start, opening",
+"开头"
+],
+"artificial": ["artificial",
+"人工的"
+],
+"artista": ["artist",
+"艺术家"
+],
+"asombroso": ["astonishing",
+"惊人的"
+],
+"atajo": ["shortcut",
+"捷径"
+],
+"atasco": ["traffic jam",
+"堵车"
+],
+"atrevió": ["he/she dared",
+"他/她敢于",
+"atrever"
+],
+"aturdido": ["groggy",
+"昏沉的"
+],
+"aurora": ["Aurora (name)",
+"奥罗拉（人名）"
+],
+"ausencia": ["absence",
+"缺少，不在"
+],
+"australia": ["Australia",
+"澳大利亚"
+],
+"auténtico": ["genuine",
+"真正的"
+],
+"autor": ["author",
+"作者"
+],
+"aventura": ["adventure",
+"冒险"
+],
+"avería": ["breakdown",
+"故障"
+],
+"azar": ["chance (al azar: at random)",
+"偶然（al azar：随手）"
+],
+"babilonio": ["Babylonian",
+"巴比伦人"
+],
+"bajísimo": ["very low",
+"极低的"
+],
+"baldosa": ["tile",
+"瓷砖"
+],
+"balmis": ["Balmis (name)",
+"巴尔米斯（人名）"
+],
+"balonazo": ["a hit with a ball",
+"被球砸一下"
+],
+"bandada": ["flock",
+"鸟群"
+],
+"bando": ["side, faction",
+"一派"
+],
+"banquero": ["banker",
+"银行家"
+],
+"bañador": ["swimsuit",
+"泳衣"
+],
+"barco": ["ship",
+"船"
+],
+"barranco": ["ravine",
+"深谷"
+],
+"base": ["base (a base de: on the basis of)",
+"基础（a base de：靠）"
+],
+"bastidores": ["(entre bastidores) backstage",
+"（entre bastidores）后台"
+],
+"begoña": ["Begoña (name)",
+"贝戈尼娅（人名）"
+],
+"belleza": ["beauty",
+"美"
+],
+"bibliotecaria": ["librarian",
+"图书管理员"
+],
+"biografía": ["life story",
+"生平"
+],
+"bisonte": ["bison",
+"野牛"
+],
+"bloque": ["block",
+"块"
+],
+"bocina": ["horn",
+"喇叭"
+],
+"boda": ["wedding",
+"婚礼"
+],
+"bombo": ["bass drum",
+"大鼓"
+],
+"borde": ["edge; rude person",
+"边；没礼貌的人"
+],
+"brahmagupta": ["Brahmagupta (name)",
+"婆罗摩笈多（人名）"
+],
+"brevedad": ["brevity",
+"简短"
+],
+"breve": ["short",
+"简短的"
+],
+"bronce": ["bronze",
+"青铜"
+],
+"buceador": ["diver",
+"潜水员"
+],
+"buey": ["ox",
+"牛"
+],
+"bulo": ["hoax",
+"假消息"
+],
+"caballería": ["chivalry (novelas de caballerías)",
+"骑士（小说）"
+],
+"caballero": ["knight, gentleman",
+"骑士；先生"
+],
+"cabezada": ["nap",
+"打盹"
+],
+"cachivache": ["piece of junk",
+"坛坛罐罐，小玩意儿"
+],
+"cajal": ["Cajal (name)",
+"卡哈尔（人名）"
+],
+"cajón": ["drawer",
+"抽屉"
+],
+"calendario": ["calendar",
+"日历"
+],
+"cámara": ["camera",
+"相机"
+],
+"camillo": ["Camillo (name)",
+"卡米洛（人名）"
+],
+"caminata": ["long walk",
+"长途步行"
+],
+"camisa": ["shirt",
+"衬衫"
+],
+"campanario": ["bell tower",
+"钟楼"
+],
+"canal": ["channel",
+"频道"
+],
+"canario": ["Canary (from the Canary Islands)",
+"加那利的"
+],
+"cantabria": ["Cantabria",
+"坎塔布里亚"
+],
+"cañón": ["cannon",
+"大炮"
+],
+"captura": ["screenshot; capture",
+"截图"
+],
+"carece": ["he/she lacks",
+"他/她缺少",
+"carecer"
+],
+"caribe": ["Caribbean",
+"加勒比"
+],
+"carpintero": ["carpenter",
+"木匠"
+],
+"carrito": ["cart, pushchair",
+"小车"
+],
+"cartailhac": ["Cartailhac (name)",
+"卡尔塔亚克（人名）"
+],
+"cartógrafo": ["mapmaker",
+"制图师"
+],
+"castaña": ["chestnut",
+"栗子"
+],
+"casualmente": ["by coincidence",
+"碰巧"
+],
+"catálogo": ["catalogue",
+"目录"
+],
+"catorce": ["fourteen",
+"十四"
+],
+"causa": ["cause",
+"原因"
+],
+"cautivo": ["captive",
+"俘虏"
+],
+"célebre": ["famous",
+"著名的"
+],
+"célula": ["cell",
+"细胞"
+],
+"ceremonia": ["ceremony",
+"典礼"
+],
+"cero": ["zero",
+"零"
+],
+"certeza": ["certainty",
+"确信"
+],
+"cervantes": ["Cervantes (writer)",
+"塞万提斯（作家）"
+],
+"chabris": ["Chabris (name)",
+"查布利斯（人名）"
+],
+"chamusquina": ["singeing (oler a chamusquina: smell fishy)",
+"焦味（oler a chamusquina：不对劲）"
+],
+"chasco": ["let-down",
+"失望"
+],
+"chaval": ["kid",
+"小孩，年轻人"
+],
+"chiste": ["joke",
+"笑话"
+],
+"christopher": ["Christopher (name)",
+"克里斯托弗（人名）"
+],
+"cicatriz": ["scar",
+"疤"
+],
+"ciego": ["blind (a ciegas: blindly)",
+"瞎的（a ciegas：摸黑）"
+],
+"cigüeña": ["stork",
+"白鹳"
+],
+"cinturón": ["belt",
+"带子，安全带"
+],
+"claqué": ["tap dancing",
+"踢踏舞"
+],
+"clarito": ["nice and clear",
+"清清楚楚的"
+],
+"clima": ["climate",
+"气候"
+],
+"cobertura": ["signal, coverage",
+"信号"
+],
+"cocido": ["stew",
+"炖菜"
+],
+"codo": ["elbow (hablar por los codos: talk non-stop)",
+"胳膊肘（hablar por los codos：话多）"
+],
+"colmo": ["(para colmo) to top it all",
+"（para colmo）更糟的是"
+],
+"comedero": ["feeding bowl",
+"喂食盆"
+],
+"comercial": ["commercial (centro comercial: shopping centre)",
+"商业的（centro comercial：商场）"
+],
+"comerciante": ["merchant",
+"商人"
+],
+"comienzo": ["beginning",
+"开始"
+],
+"compañera": ["classmate (girl)",
+"女同学"
+],
+"compañía": ["company",
+"公司；剧团"
+],
+"comparación": ["comparison",
+"比较，比喻"
+],
+"compensación": ["compensation",
+"赔偿"
+],
+"conclusión": ["conclusion",
+"结论"
+],
+"condición": ["condition",
+"条件"
+],
+"confianza": ["trust",
+"信任"
+],
+"confusión": ["confusion",
+"误会，混淆"
+],
+"conocimiento": ["knowledge",
+"知识"
+],
+"consciente": ["aware",
+"意识到的"
+],
+"consonante": ["consonant",
+"辅音"
+],
+"conspiranoico": ["conspiracy-minded",
+"阴谋论的"
+],
+"constancia": ["perseverance",
+"坚持"
+],
+"contexto": ["context",
+"上下文"
+],
+"continuo": ["continuous",
+"连续的"
+],
+"contradicción": ["contradiction",
+"矛盾"
+],
+"contratiempo": ["setback",
+"意外的麻烦"
+],
+"conversador": ["conversationalist",
+"会聊天的人"
+],
+"copo": ["tuft of wool; flake",
+"一团羊毛；一片"
+],
+"coqueto": ["cute, cosy",
+"小巧可爱的"
+],
+"corazón": ["heart",
+"心"
+],
+"cordón": ["cord",
+"细绳"
+],
+"cordura": ["sanity",
+"理智"
+],
+"correo": ["mail, email",
+"邮件"
+],
+"corriente": ["electricity; current",
+"电流"
+],
+"corroído": ["corroded",
+"锈蚀的"
+],
+"cortesía": ["politeness",
+"礼貌"
+],
+"coruña": ["(La) Coruña",
+"拉科鲁尼亚"
+],
+"costa": ["coast; (a mi costa) at my expense",
+"海岸；（a mi costa）靠我"
+],
+"costoso": ["costly, hard",
+"费力的"
+],
+"creativo": ["creative",
+"有创意的"
+],
+"cristal": ["glass",
+"玻璃"
+],
+"crítica": ["criticism",
+"批评"
+],
+"crítico": ["critic",
+"批评者"
+],
+"cualidad": ["quality",
+"品质"
+],
+"cuanta": ["the more",
+"越……",
+"cuanto"
+],
+"cubo": ["bin, bucket",
+"桶"
+],
+"cuerdo": ["sane",
+"神志清醒的"
+],
+"cueva": ["cave",
+"洞窟"
+],
+"cultura": ["culture",
+"文化"
+],
+"cuñado": ["brother-in-law",
+"姐夫，妹夫，小舅子"
+],
+"cuyo": ["whose",
+"……的（关系词）"
+],
+"dalí": ["Dalí (painter)",
+"达利（画家）"
+],
+"daniel": ["Daniel (name)",
+"丹尼尔（人名）"
+],
+"décima": ["tenth of a point",
+"零点一分"
+],
+"defecto": ["flaw",
+"缺点"
+],
+"defensiva": ["defensive",
+"防御"
+],
+"delgado": ["thin",
+"薄的，瘦的"
+],
+"dentado": ["toothed",
+"有齿的"
+],
+"departamento": ["department",
+"部门"
+],
+"descendiente": ["descendant",
+"后代"
+],
+"desconcertante": ["baffling",
+"令人困惑的"
+],
+"descubrimiento": ["discovery",
+"发现"
+],
+"despisto": ["I throw off",
+"我甩掉，骗过",
+"despistar"
+],
+"desván": ["attic",
+"阁楼"
+],
+"deuda": ["debt",
+"债"
+],
+"diferencia": ["difference",
+"区别"
+],
+"digno": ["worthy",
+"值得的"
+],
+"dilema": ["dilemma",
+"两难"
+],
+"discusión": ["argument",
+"争论"
+],
+"diverso": ["various",
+"各种各样的"
+],
+"documento": ["document",
+"文档"
+],
+"dudoso": ["doubtful",
+"不确定的"
+],
+"duende": ["spirit, magic (in art)",
+"魂，打动人的力量"
+],
+"eclipse": ["eclipse",
+"日食，月食"
+],
+"ecuador": ["equator",
+"赤道"
+],
+"efecto": ["effect",
+"效应"
+],
+"egipto": ["Egypt",
+"埃及"
+],
+"ejem": ["ahem",
+"咳咳"
+],
+"eladio": ["Eladio (name)",
+"埃拉迪奥（人名）"
+],
+"eléctrico": ["electric",
+"电动的"
+],
+"elizabeth": ["Elizabeth (name)",
+"伊丽莎白（人名）"
+],
+"elogio": ["praise",
+"赞美"
+],
+"elvira": ["Elvira (name)",
+"埃尔维拉（人名）"
+],
+"embarazoso": ["embarrassing",
+"令人尴尬的"
+],
+"émile": ["Émile (name)",
+"埃米尔（人名）"
+],
+"emoción": ["emotion",
+"感情"
+],
+"empedrado": ["paved",
+"铺了石头的"
+],
+"empresario": ["businessman",
+"商人，企业家"
+],
+"empresa": ["company",
+"公司"
+],
+"energía": ["energy",
+"力气，能量"
+],
+"enero": ["January",
+"一月"
+],
+"enfermera": ["nurse",
+"护士"
+],
+"engranaje": ["gear",
+"齿轮"
+],
+"entrenador": ["coach",
+"教练"
+],
+"entretanto": ["meanwhile",
+"在此期间"
+],
+"enunciado": ["wording of a question",
+"题目"
+],
+"envejecido": ["aged",
+"变老的，过时的"
+],
+"eñe": ["the letter ñ",
+"字母 ñ"
+],
+"escalera": ["stairs",
+"楼梯"
+],
+"escalofrío": ["shiver",
+"哆嗦"
+],
+"escaloncito": ["little step",
+"小台阶"
+],
+"escoba": ["broom",
+"扫帚"
+],
+"escritorio": ["desk",
+"书桌"
+],
+"escudero": ["squire",
+"侍从"
+],
+"escultura": ["sculpture",
+"雕像"
+],
+"esfera": ["sphere",
+"球体"
+],
+"esfuerzo": ["effort",
+"努力"
+],
+"espacial": ["space (adj.)",
+"太空的"
+],
+"espacio": ["space",
+"空间；一段时间"
+],
+"espectáculo": ["show",
+"表演"
+],
+"espectador": ["spectator",
+"观众"
+],
+"espíritu": ["spirit",
+"精神"
+],
+"estafador": ["swindler",
+"骗子"
+],
+"estantería": ["bookcase",
+"书架"
+],
+"estribillo": ["chorus (of a song)",
+"副歌"
+],
+"estrictamente": ["strictly",
+"严格地"
+],
+"expedición": ["expedition",
+"远征队"
+],
+"experiencia": ["experience",
+"经验"
+],
+"experimento": ["experiment",
+"实验"
+],
+"experto": ["expert",
+"专家"
+],
+"extinción": ["extinction",
+"灭绝"
+],
+"extranjero": ["foreign",
+"外国的"
+],
+"extremo": ["extreme",
+"极端"
+],
+"facilísimo": ["very easy",
+"特别容易的"
+],
+"factura": ["bill",
+"账单"
+],
+"faena": ["nuisance; job",
+"倒霉事；活儿"
+],
+"fantasma": ["ghost",
+"鬼"
+],
+"faro": ["lighthouse",
+"灯塔"
+],
+"fecha": ["date",
+"日期"
+],
+"feo": ["ugly",
+"丑的"
+],
+"fibra": ["fibre (tocar la fibra: touch deeply)",
+"纤维（tocar la fibra：触动内心）"
+],
+"fidelidad": ["loyalty",
+"忠诚"
+],
+"fiel": ["faithful",
+"忠实的"
+],
+"filipinas": ["Philippines",
+"菲律宾"
+],
+"filosofía": ["philosophy",
+"哲学"
+],
+"filtro": ["filter",
+"滤镜"
+],
+"fino": ["fine",
+"精细的"
+],
+"flaco": ["skinny",
+"瘦的"
+],
+"florencia": ["Florence",
+"佛罗伦萨"
+],
+"folio": ["sheet of paper",
+"一页纸"
+],
+"fórmula": ["formula",
+"配方"
+],
+"fortuna": ["fortune",
+"一大笔钱"
+],
+"francamente": ["frankly",
+"实在，坦白地"
+],
+"francia": ["France",
+"法国"
+],
+"francisco": ["Francisco (name)",
+"弗朗西斯科（人名）"
+],
+"franqueza": ["frankness",
+"坦率"
+],
+"frasco": ["jar",
+"瓶子"
+],
+"frecuente": ["frequent",
+"常见的"
+],
+"fresco": ["fresh",
+"新鲜的"
+],
+"fuerza": ["strength",
+"力气"
+],
+"función": ["performance; function",
+"演出；作用"
+],
+"furgoneta": ["van",
+"小货车"
+],
+"gabardina": ["raincoat",
+"风衣"
+],
+"garabato": ["scrawl",
+"乱涂乱画"
+],
+"gasolina": ["petrol",
+"汽油"
+],
+"gasto": ["expense",
+"费用"
+],
+"generación": ["generation",
+"一代人"
+],
+"gerardus": ["Gerardus (name)",
+"杰拉杜斯（人名）"
+],
+"gimnasio": ["gym",
+"健身房"
+],
+"gn": ["the letters gn",
+"字母 gn"
+],
+"golf": ["golf",
+"高尔夫"
+],
+"golgi": ["Golgi (name)",
+"高尔基（人名）"
+],
+"golondrina": ["swallow",
+"燕子"
+],
+"gomera": ["(La) Gomera",
+"戈梅拉岛"
+],
+"gorila": ["gorilla",
+"大猩猩"
+],
+"goteo": ["dripping (riego por goteo)",
+"滴（riego por goteo：滴灌）"
+],
+"gotera": ["leak",
+"漏水"
+],
+"grabación": ["recording",
+"录像"
+],
+"grado": ["degree",
+"度"
+],
+"gráfico": ["vivid",
+"形象的"
+],
+"griego": ["Greek",
+"希腊的"
+],
+"groenlandia": ["Greenland",
+"格陵兰"
+],
+"guiso": ["stew",
+"炖菜"
+],
+"habitante": ["inhabitant",
+"居民"
+],
+"hablante": ["speaker",
+"说话人"
+],
+"hallazgo": ["find, stroke of genius",
+"发现，妙笔"
+],
+"haylo": ["there is one (haberlo, haylo)",
+"有的（haberlo, haylo）",
+"haber"
+],
+"herencia": ["inheritance",
+"遗产"
+],
+"hermoso": ["beautiful",
+"美丽的"
+],
+"héroe": ["hero",
+"英雄"
+],
+"herramienta": ["tool",
+"工具"
+],
+"hidalgo": ["gentleman (of old Spain)",
+"绅士（旧时）"
+],
+"hierbabuena": ["mint",
+"薄荷"
+],
+"hierro": ["iron (quitar hierro: play down)",
+"铁（quitar hierro：大事化小）"
+],
+"hoja": ["leaf; sheet",
+"叶子；纸"
+],
+"homologado": ["certified",
+"认证合格的"
+],
+"horroroso": ["hideous",
+"丑极了的"
+],
+"hueco": ["gap",
+"空位"
+],
+"huérfano": ["orphan",
+"孤儿"
+],
+"humanidad": ["humanity",
+"人类"
+],
+"humedad": ["damp",
+"潮气"
+],
+"imagen": ["image",
+"图像"
+],
+"imaginación": ["imagination",
+"想象"
+],
+"imaginario": ["imaginary",
+"想象的"
+],
+"impaciente": ["impatient",
+"没耐心的"
+],
+"impecable": ["flawless",
+"无可挑剔的"
+],
+"imprenta": ["printing",
+"印刷"
+],
+"incendio": ["fire",
+"火灾"
+],
+"incluido": ["included",
+"包含的"
+],
+"incompleto": ["incomplete",
+"不完整的"
+],
+"independiente": ["independent",
+"独立的"
+],
+"indignado": ["outraged",
+"气愤的"
+],
+"indignante": ["outrageous",
+"气人的"
+],
+"indiscreción": ["indiscretion",
+"冒昧"
+],
+"infiel": ["unfaithful",
+"不忠实的"
+],
+"infinito": ["infinite",
+"无限的"
+],
+"ingenioso": ["ingenious",
+"巧妙的"
+],
+"injusto": ["unfair",
+"不公平的"
+],
+"inmediato": ["immediate",
+"马上的"
+],
+"inmejorable": ["unbeatable",
+"再好不过的"
+],
+"inquietante": ["unsettling",
+"令人不安的"
+],
+"inseguridad": ["insecurity",
+"没把握"
+],
+"inspector": ["inspector",
+"检查员"
+],
+"instituto": ["secondary school",
+"中学"
+],
+"intacto": ["intact",
+"完好的"
+],
+"inteligencia": ["intelligence",
+"智能，聪明"
+],
+"interés": ["interest",
+"兴趣；利息"
+],
+"intimidad": ["privacy",
+"隐私"
+],
+"inútil": ["useless",
+"没用的"
+],
+"investigador": ["researcher",
+"研究人员"
+],
+"ironía": ["irony",
+"反话，讽刺"
+],
+"isla": ["island",
+"岛"
+],
+"jarrón": ["vase",
+"花瓶"
+],
+"javier": ["Javier (name)",
+"哈维尔（人名）"
+],
+"jefe": ["boss",
+"老板"
+],
+"jersey": ["jumper",
+"毛衣"
+],
+"jirafa": ["giraffe",
+"长颈鹿"
+],
+"joya": ["jewel",
+"珠宝，宝贝"
+],
+"justicia": ["justice",
+"公道"
+],
+"labio": ["lip",
+"嘴唇"
+],
+"lágrima": ["tear",
+"眼泪"
+],
+"lamentablemente": ["unfortunately",
+"很遗憾"
+],
+"lamento": ["I'm sorry",
+"我很遗憾",
+"lamentar"
+],
+"lastre": ["ballast, baggage",
+"包袱"
+],
+"lata": ["tin",
+"罐头"
+],
+"lavadora": ["washing machine",
+"洗衣机"
+],
+"lección": ["lesson",
+"教训，课"
+],
+"lector": ["reader",
+"读者"
+],
+"lepanto": ["Lepanto",
+"勒班陀"
+],
+"letrero": ["sign",
+"招牌"
+],
+"ley": ["law",
+"法律"
+],
+"liadísimo": ["snowed under",
+"忙疯了的"
+],
+"libreta": ["notebook",
+"本子"
+],
+"libretita": ["little notebook",
+"小本子"
+],
+"licencia": ["licence, liberty",
+"自由发挥"
+],
+"límite": ["limit",
+"界限，局限"
+],
+"limonada": ["lemonade",
+"柠檬水"
+],
+"lingüista": ["linguist",
+"语言学家"
+],
+"líquido": ["liquid",
+"液体"
+],
+"listón": ["bar, standard",
+"标准，门槛"
+],
+"literalmente": ["literally",
+"按字面"
+],
+"llanto": ["crying",
+"哭声"
+],
+"local": ["premises",
+"店铺"
+],
+"loco": ["mad",
+"疯的"
+],
+"loftus": ["Loftus (name)",
+"洛夫特斯（人名）"
+],
+"lomo": ["spine (of a book)",
+"书脊"
+],
+"luminoso": ["bright",
+"明亮的"
+],
+"lunario": ["“moonary” (a made-up word)",
+"“月历子”（编出来的词）"
+],
+"magnífico": ["magnificent",
+"极好的"
+],
+"maletín": ["briefcase",
+"公文包"
+],
+"mancha": ["stain",
+"污渍"
+],
+"manivela": ["handle, crank",
+"手柄"
+],
+"manuel": ["Manuel (name)",
+"曼努埃尔（人名）"
+],
+"mapa": ["map",
+"地图"
+],
+"maquinista": ["train driver",
+"火车司机"
+],
+"marcelino": ["Marcelino (name)",
+"马塞利诺（人名）"
+],
+"maría": ["María (name)",
+"玛丽亚（人名）"
+],
+"marinero": ["sailor; (tela marinera) something else",
+"水手；（tela marinera）不得了"
+],
+"matiz": ["nuance",
+"细微差别"
+],
+"mea": ["(mea culpa) my fault",
+"（mea culpa）是我的错"
+],
+"mediador": ["mediator",
+"调解人"
+],
+"melodía": ["melody",
+"旋律"
+],
+"mente": ["mind",
+"头脑"
+],
+"mercator": ["Mercator (name)",
+"墨卡托（人名）"
+],
+"mérito": ["merit",
+"功劳，本事"
+],
+"método": ["method",
+"方法"
+],
+"mías": ["mine",
+"我的（复数）",
+"mío"
+],
+"microscopio": ["microscope",
+"显微镜"
+],
+"mili": ["military service",
+"兵役"
+],
+"mínimo": ["least",
+"最少的"
+],
+"misterioso": ["mysterious",
+"神秘的"
+],
+"modesto": ["modest",
+"普通的，谦虚的"
+],
+"molestia": ["bother",
+"麻烦"
+],
+"monstruo": ["monster",
+"怪物"
+],
+"monumento": ["monument",
+"名胜"
+],
+"mote": ["nickname",
+"外号"
+],
+"motivo": ["reason",
+"原因"
+],
+"moto": ["motorbike",
+"摩托车"
+],
+"mudanza": ["move (of house)",
+"搬家"
+],
+"muestra": ["sample",
+"样本"
+],
+"murmullo": ["murmur",
+"嘀咕声"
+],
+"muro": ["wall",
+"墙"
+],
+"narrador": ["narrator",
+"讲故事的人"
+],
+"navegación": ["sailing",
+"航行"
+],
+"necesario": ["necessary",
+"必要的"
+],
+"negativo": ["negative",
+"否定的"
+],
+"neurociencia": ["neuroscience",
+"神经科学"
+],
+"nh": ["the letters nh",
+"字母 nh"
+],
+"novela": ["novel",
+"小说"
+],
+"noventa": ["ninety",
+"九十"
+],
+"obligatorio": ["compulsory",
+"强制的"
+],
+"observación": ["observation",
+"观察"
+],
+"octubre": ["October",
+"十月"
+],
+"oferta": ["offer",
+"优惠，提议"
+],
+"oficio": ["trade, craft",
+"行当，手艺"
+],
+"olivo": ["olive tree",
+"橄榄树"
+],
+"ópera": ["opera",
+"歌剧"
+],
+"oportunamente": ["conveniently",
+"恰好"
+],
+"optimista": ["optimist",
+"乐观的"
+],
+"orbital": ["orbital",
+"轨道的"
+],
+"orden": ["order",
+"秩序"
+],
+"orfanato": ["orphanage",
+"孤儿院"
+],
+"orientadora": ["school counsellor",
+"辅导老师"
+],
+"origen": ["origin",
+"来源"
+],
+"ostras": ["gosh, crikey",
+"哎呀"
+],
+"otoño": ["autumn",
+"秋天"
+],
+"oxidado": ["rusty",
+"生锈的"
+],
+"oyente": ["listener",
+"听众"
+],
+"pacífico": ["Pacific",
+"太平洋"
+],
+"pacto": ["deal",
+"约定"
+],
+"palencia": ["Palencia",
+"帕伦西亚"
+],
+"pálido": ["pale",
+"苍白的"
+],
+"paliza": ["beating; exhausting thing",
+"一顿打；累人的事"
+],
+"panadero": ["baker",
+"面包师"
+],
+"pantuflas": ["slippers",
+"拖鞋（复数）",
+"pantufla"
+],
+"paño": ["cloth",
+"布"
+],
+"papeleo": ["paperwork",
+"手续"
+],
+"paradójicamente": ["paradoxically",
+"矛盾的是"
+],
+"pared": ["wall",
+"墙"
+],
+"participante": ["participant",
+"参与者"
+],
+"partidazo": ["great match",
+"精彩比赛"
+],
+"pascuas": ["(y santas pascuas) and that's that",
+"（y santas pascuas）就这么完了"
+],
+"patada": ["kick",
+"一脚"
+],
+"patrimonio": ["heritage",
+"遗产"
+],
+"pausa": ["pause",
+"停顿"
+],
+"pecador": ["sinner",
+"罪人"
+],
+"pecas": ["you are guilty of being (pecas de)",
+"你有点过于（pecas de）",
+"pecar"
+],
+"pecho": ["chest",
+"胸口"
+],
+"pedal": ["pedal",
+"脚踏板"
+],
+"pelearse": ["to fight",
+"吵架",
+"pelear"
+],
+"pensamiento": ["thought",
+"想法"
+],
+"pereza": ["laziness",
+"懒惰"
+],
+"perezoso": ["lazy",
+"懒人"
+],
+"periodista": ["journalist",
+"记者"
+],
+"perjuicio": ["harm (sin perjuicio de: without prejudice to)",
+"损害（sin perjuicio de：不影响）"
+],
+"pescador": ["fisherman",
+"渔民"
+],
+"piedra": ["stone",
+"石头"
+],
+"piel": ["skin",
+"皮"
+],
+"pintarrajeado": ["scribbled on",
+"被乱涂的"
+],
+"pintura": ["painting; paint",
+"画；颜料"
+],
+"pío": ["(no decir ni pío) not a word",
+"（no decir ni pío）一声不吭"
+],
+"piropo": ["compliment",
+"夸奖"
+],
+"placa": ["plaque",
+"牌子"
+],
+"pleno": ["council meeting",
+"市议会全体会议"
+],
+"poeta": ["poet",
+"诗人"
+],
+"polar": ["polar",
+"极地的"
+],
+"policía": ["police",
+"警察"
+],
+"póliza": ["insurance policy",
+"保险单"
+],
+"porqué": ["reason why",
+"原因"
+],
+"portal": ["entrance hall",
+"楼门口"
+],
+"posibilidad": ["possibility",
+"可能性"
+],
+"postura": ["position",
+"立场"
+],
+"precisamente": ["precisely",
+"正是"
+],
+"prejuicio": ["prejudice",
+"偏见"
+],
+"prensa": ["press",
+"报刊；名声"
+],
+"prioridad": ["priority",
+"优先"
+],
+"procedente": ["coming from",
+"来自"
+],
+"prodigioso": ["marvellous",
+"神奇的"
+],
+"producto": ["product",
+"产品"
+],
+"progreso": ["progress",
+"进步"
+],
+"prudente": ["cautious",
+"谨慎的"
+],
+"psicólogo": ["psychologist",
+"心理学家"
+],
+"publicidad": ["advertising",
+"广告"
+],
+"puerto": ["harbour",
+"港口"
+],
+"puñado": ["handful",
+"一把"
+],
+"puño": ["fist (de mi puño y letra: in my own hand)",
+"拳头（de mi puño y letra：亲笔）"
+],
+"quid": ["crux",
+"关键"
+],
+"quiénes": ["who",
+"谁（复数）",
+"quién"
+],
+"quieto": ["still",
+"不动的"
+],
+"quijote": ["Quixote",
+"吉诃德"
+],
+"quinto": ["fifth",
+"第五"
+],
+"rabo": ["tail",
+"尾巴"
+],
+"ramita": ["sprig",
+"小枝"
+],
+"ramón": ["Ramón (name)",
+"拉蒙（人名）"
+],
+"rampa": ["ramp",
+"坡道"
+],
+"rapidez": ["speed",
+"快速"
+],
+"rastro": ["trail",
+"痕迹"
+],
+"raya": ["line (pasarse de la raya: go too far)",
+"线（pasarse de la raya：过分）"
+],
+"razonable": ["reasonable",
+"合理的"
+],
+"rechoncho": ["tubby",
+"圆滚滚的"
+],
+"recién": ["newly",
+"刚刚"
+],
+"red": ["net, network",
+"网"
+],
+"reencarnación": ["reincarnation",
+"转世"
+],
+"regazo": ["lap",
+"膝头"
+],
+"relato": ["story",
+"叙述"
+],
+"reseña": ["review",
+"评价"
+],
+"residencia": ["(old people's) home",
+"养老院"
+],
+"resignación": ["resignation",
+"无可奈何"
+],
+"respeto": ["respect",
+"尊重"
+],
+"restaurador": ["restorer",
+"修复师"
+],
+"resto": ["rest",
+"其余"
+],
+"revisión": ["review",
+"复查"
+],
+"ridículo": ["ridiculous (quedar en ridículo: look a fool)",
+"可笑的（quedar en ridículo：出丑）"
+],
+"riman": ["they rhyme",
+"它们押韵",
+"rimar"
+],
+"risita": ["giggle",
+"轻笑"
+],
+"rodeo": ["detour (andarse con rodeos: beat about the bush)",
+"绕弯"
+],
+"romano": ["Roman",
+"罗马的"
+],
+"rueda": ["wheel",
+"轮子"
+],
+"ruedita": ["little wheel",
+"小轮子"
+],
+"rumbo": ["course, bearing",
+"航向"
+],
+"sabio": ["wise person",
+"有智慧的人"
+],
+"salchicha": ["sausage",
+"香肠"
+],
+"salón": ["living room",
+"客厅"
+],
+"salvador": ["Salvador (name)",
+"萨尔瓦多（人名）"
+],
+"sancho": ["Sancho (name)",
+"桑丘（人名）"
+],
+"sanz": ["Sanz (name)",
+"桑斯（人名）"
+],
+"sarpullido": ["rash",
+"疹子"
+],
+"sautuola": ["Sautuola (name)",
+"索图奥拉（人名）"
+],
+"seguidor": ["follower",
+"粉丝"
+],
+"seguridad": ["safety",
+"安全"
+],
+"sencillo": ["simple",
+"简单的"
+],
+"séptimo": ["seventh",
+"第七"
+],
+"seriedad": ["seriousness",
+"严肃"
+],
+"sifr": ["sifr (Arabic: empty)",
+"sifr（阿拉伯语：空）"
+],
+"signo": ["sign",
+"符号"
+],
+"silbador": ["whistler",
+"吹口哨的人"
+],
+"silla": ["chair",
+"椅子"
+],
+"simbólico": ["token, symbolic",
+"象征性的"
+],
+"símbolo": ["symbol",
+"象征"
+],
+"similar": ["similar",
+"相似的"
+],
+"simons": ["Simons (name)",
+"西蒙斯（人名）"
+],
+"sinceridad": ["honesty",
+"坦诚"
+],
+"sincero": ["sincere",
+"真诚的"
+],
+"social": ["social",
+"社会的"
+],
+"soldado": ["soldier",
+"士兵"
+],
+"solemne": ["solemn",
+"严肃的"
+],
+"sonido": ["sound",
+"声音"
+],
+"sordina": ["mute (for instruments)",
+"消音器"
+],
+"sospechoso": ["suspicious",
+"可疑的"
+],
+"sótano": ["basement",
+"地下室"
+],
+"sudor": ["sweat",
+"汗"
+],
+"supermercado": ["supermarket",
+"超市"
+],
+"suya": ["his, hers, yours, theirs",
+"他/她/您的（阴性）",
+"suyo"
+],
+"talento": ["talent",
+"天赋"
+],
+"taller": ["workshop",
+"修车铺，工作坊"
+],
+"tapia": ["wall",
+"围墙"
+],
+"tarea": ["task",
+"任务"
+],
+"taza": ["cup",
+"杯子"
+],
+"techo": ["ceiling",
+"天花板"
+],
+"teclado": ["keyboard",
+"键盘"
+],
+"técnica": ["technique",
+"技巧"
+],
+"tedio": ["tedium",
+"乏味"
+],
+"tedioso": ["tedious",
+"枯燥的"
+],
+"teletrabajo": ["working from home",
+"在家办公"
+],
+"temblón": ["shaky",
+"颤抖的"
+],
+"temblorosa": ["trembling",
+"颤抖的",
+"tembloroso"
+],
+"tendencia": ["trend",
+"趋势"
+],
+"teoría": ["theory",
+"理论"
+],
+"terminal": ["terminal",
+"航站楼"
+],
+"terreno": ["ground (tantear el terreno: test the waters)",
+"地面（tantear el terreno：探口风）"
+],
+"terror": ["horror",
+"恐怖"
+],
+"tesoro": ["treasure",
+"宝贝"
+],
+"testigo": ["witness",
+"证人"
+],
+"tibio": ["lukewarm",
+"温热的"
+],
+"tinción": ["staining",
+"染色"
+],
+"tipo": ["type (aguantar el tipo: keep one's composure)",
+"类型（aguantar el tipo：稳住）"
+],
+"tomás": ["Tomás (name)",
+"托马斯（人名）"
+],
+"tono": ["tone",
+"音调"
+],
+"tonto": ["silly",
+"傻的"
+],
+"tope": ["cap, limit",
+"上限"
+],
+"torpe": ["clumsy",
+"笨拙的"
+],
+"touché": ["touché",
+"说得对，算你赢"
+],
+"trasto": ["piece of junk",
+"破烂"
+],
+"trecho": ["stretch, distance",
+"一段距离"
+],
+"tremendo": ["tremendous",
+"惊人的"
+],
+"tripa": ["tummy",
+"肚子"
+],
+"tripulación": ["crew",
+"机组"
+],
+"turista": ["tourist",
+"游客"
+],
+"turístico": ["tourist (adj.)",
+"旅游的"
+],
+"u": ["or (before o-, ho-)",
+"或者（在 o-、ho- 前）",
+"o"
+],
+"unanimidad": ["unanimity",
+"一致通过"
+],
+"unesco": ["Unesco",
+"联合国教科文组织"
+],
+"ustedes": ["you (all, polite)",
+"您几位"
+],
+"valentía": ["bravery",
+"勇敢"
+],
+"valiente": ["brave",
+"勇敢的"
+],
+"vasito": ["little glass",
+"小杯"
+],
+"veintidós": ["twenty-two",
+"二十二"
+],
+"veintitrés": ["twenty-three",
+"二十三"
+],
+"verso": ["line of poetry",
+"诗句"
+],
+"vértigo": ["dizziness",
+"眩晕，发怵"
+],
+"veterano": ["senior, veteran",
+"资历最老的"
+],
+"viajero": ["traveller",
+"旅客"
+],
+"viga": ["beam",
+"房梁"
+],
+"villacana": ["Villacana (the town without its ñ)",
+"维亚卡纳（没有 ñ 的镇名）"
+],
+"villacaña": ["Villacaña (invented town)",
+"维亚卡尼亚（虚构的镇）"
+],
+"virtud": ["virtue",
+"优点"
+],
+"viruela": ["smallpox",
+"天花"
+],
+"vocación": ["vocation",
+"志向"
+],
+"vocal": ["vowel",
+"元音"
+],
+"volandas": ["(en volandas) lifted up",
+"（en volandas）抬着"
+],
+"volumen": ["volume",
+"音量；卷，册"
+],
+"voluntario": ["volunteer",
+"志愿者"
+],
+"web": ["website",
+"网站"
+],
+"x": ["X",
+"X"
+],
+"zendal": ["Zendal (name)",
+"森达尔（人名）"
+],
+"zorro": ["fox",
+"狐狸"
+],
+"descuéntemelos": ["knock them off (the price) for me",
+"请给我扣掉",
+"descontar"
+],
+"caérsele": ["to fall from him/her",
+"从他/她手里掉下",
+"caer"
+],
+"cayéndosenos": ["falling on us",
+"掉到我们头上",
+"caer"
+],
+"apareciendo": ["appearing",
+"出现",
+"aparecer"
+],
+"critica": ["he/she criticises; criticise!",
+"批评",
+"criticar"
+],
+"genera": ["it generates",
+"产生",
+"generar"
+],
+"nacido": ["born",
+"出生的",
+"nacer"
+],
+"sucedido": ["happened",
+"发生了",
+"suceder"
+],
+"bebé": ["baby",
+"宝宝"
+],
+"frase": ["sentence",
+"句子"
+],
+"frases": ["sentences",
+"句子（复数）",
+"frase"
+],
+"intereses": ["interest (money)",
+"利息",
+"interés"
+],
+"refranes": ["proverbs",
+"谚语（复数）",
+"refrán"
+],
+"temblona": ["shaky",
+"颤抖的",
+"temblón"
+],
+"verdadero": ["true",
+"真实的"
+],
+"abandonado": ["to abandon (past participle)",
+"抛弃（分词，已经）",
+"abandonar"
+],
+"abras": ["to open (you, subjunctive)",
+"打开（虚拟式，你）",
+"abrir"
+],
+"abrieron": ["to open (they, past)",
+"打开（过去时，一次性，他们）",
+"abrir"
+],
+"abrirlos": ["to open",
+"打开（后面连着 los）",
+"abrir"
+],
+"aburrías": ["to bore; to get bored (you, past, ongoing)",
+"使无聊；觉得无聊（过去时，持续或习惯，你）",
+"aburrir"
+],
+"aburrirme": ["to bore; to get bored",
+"使无聊；觉得无聊（后面连着 me）",
+"aburrir"
+],
+"aburriste": ["to bore; to get bored (you, past)",
+"使无聊；觉得无聊（过去时，一次性，你）",
+"aburrir"
+],
+"acabarán": ["to finish (they, will)",
+"结束；做完（将来时，他们）",
+"acabar"
+],
+"acabas": ["to finish (you)",
+"结束；做完（现在时，你）",
+"acabar"
+],
+"aceptarías": ["to accept (you, would)",
+"接受（条件式，你）",
+"aceptar"
+],
+"acercando": ["to bring near; to come closer (-ing form)",
+"靠近（进行式，正在）",
+"acercar"
+],
+"acertando": ["to get right (-ing form)",
+"答对；猜中（进行式，正在）",
+"acertar"
+],
+"achacarlo": ["to put down to",
+"归咎于（后面连着 lo）",
+"achacar"
+],
+"aclaró": ["to clear up (he/she, past)",
+"弄清楚（过去时，一次性，他/她/您）",
+"aclarar"
+],
+"aconsejaba": ["to advise (I/he/she, past, ongoing)",
+"建议（过去时，持续或习惯，我／他/她/您）",
+"aconsejar"
+],
+"acordamos": ["to agree; to remember (acordarse) (we; we, past)",
+"约定；记得（acordarse）（现在时，我们；过去时，一次性，我们）",
+"acordar"
+],
+"acorta": ["to shorten (he/she)",
+"缩短（现在时，他/她/您）",
+"acortar"
+],
+"acostábamos": ["to put to bed; to go to bed (we, past, ongoing)",
+"让睡；上床睡觉（过去时，持续或习惯，我们）",
+"acostar"
+],
+"activan": ["to activate (they)",
+"激活（现在时，他们）",
+"activar"
+],
+"actuaron": ["to act (they, past)",
+"表演；行动（过去时，一次性，他们）",
+"actuar"
+],
+"acudirías": ["to turn to (you, would)",
+"求助于（条件式，你）",
+"acudir"
+],
+"acusó": ["to accuse (he/she, past)",
+"指责；指控（过去时，一次性，他/她/您）",
+"acusar"
+],
+"admita": ["to admit; to allow (I/he/she, subjunctive)",
+"承认；允许（虚拟式，我／他/她/您）",
+"admitir"
+],
+"admite": ["to admit; to allow (he/she)",
+"承认；允许（现在时，他/她/您）",
+"admitir"
+],
+"afecta": ["to affect (he/she)",
+"影响（现在时，他/她/您）",
+"afectar"
+],
+"afinaba": ["to sharpen; to tune (I/he/she, past, ongoing)",
+"使更灵敏；调音（过去时，持续或习惯，我／他/她/您）",
+"afinar"
+],
+"afirmarlo": ["to claim",
+"断言（后面连着 lo）",
+"afirmar"
+],
+"agradecían": ["to thank; to appreciate (they, past, ongoing)",
+"感谢（过去时，持续或习惯，他们）",
+"agradecer"
+],
+"aguantáis": ["to put up with; to last (you all)",
+"忍受；坚持（现在时，你们）",
+"aguantar"
+],
+"aguantando": ["to put up with; to last (-ing form)",
+"忍受；坚持（进行式，正在）",
+"aguantar"
+],
+"aguantar": ["to put up with; to last",
+"忍受；坚持（原形）",
+"aguantar"
+],
+"aguante": ["to put up with; to last (I/he/she, subjunctive)",
+"忍受；坚持（虚拟式，我／他/她/您）",
+"aguantar"
+],
+"aguanté": ["to put up with; to last (I, past)",
+"忍受；坚持（过去时，一次性，我）",
+"aguantar"
+],
+"ahorcan": ["to hang (they)",
+"绞死（现在时，他们）",
+"ahorcar"
+],
+"ahorraba": ["to save (I/he/she, past, ongoing)",
+"节省（过去时，持续或习惯，我／他/她/您）",
+"ahorrar"
+],
+"ahorrado": ["to save (past participle)",
+"节省（分词，已经）",
+"ahorrar"
+],
+"ahorro": ["to save (I)",
+"节省（现在时，我）",
+"ahorrar"
+],
+"alegráis": ["to make happy (you all)",
+"使高兴（现在时，你们）",
+"alegrar"
+],
+"alzó": ["to raise (he/she, past)",
+"抬高（过去时，一次性，他/她/您）",
+"alzar"
+],
+"amanece": ["to dawn; to wake up (he/she)",
+"天亮；醒来时（现在时，他/她/您）",
+"amanecer"
+],
+"amaneció": ["to dawn; to wake up (he/she, past)",
+"天亮；醒来时（过去时，一次性，他/她/您）",
+"amanecer"
+],
+"andan": ["to walk (they)",
+"走路（现在时，他们）",
+"andar"
+],
+"andarme": ["to walk",
+"走路（后面连着 me）",
+"andar"
+],
+"andarse": ["to walk",
+"走路（后面连着 se）",
+"andar"
+],
+"ando": ["to walk (I)",
+"走路（现在时，我）",
+"andar"
+],
+"animar": ["to encourage; to feel like",
+"鼓励；愿意试试（原形）",
+"animar"
+],
+"anuncia": ["to announce (he/she)",
+"宣布（现在时，他/她/您）",
+"anunciar"
+],
+"anunciaba": ["to announce (I/he/she, past, ongoing)",
+"宣布（过去时，持续或习惯，我／他/她/您）",
+"anunciar"
+],
+"anunciaban": ["to announce (they, past, ongoing)",
+"宣布（过去时，持续或习惯，他们）",
+"anunciar"
+],
+"anunciar": ["to announce",
+"宣布（原形）",
+"anunciar"
+],
+"añadí": ["to add (I, past)",
+"加上（过去时，一次性，我）",
+"añadir"
+],
+"añadía": ["to add (I/he/she, past, ongoing)",
+"加上（过去时，持续或习惯，我／他/她/您）",
+"añadir"
+],
+"añadían": ["to add (they, past, ongoing)",
+"加上（过去时，持续或习惯，他们）",
+"añadir"
+],
+"apartado": ["to set aside (past participle)",
+"挪开；留出（分词，已经）",
+"apartar"
+],
+"aplastar": ["to flatten",
+"压扁（原形）",
+"aplastar"
+],
+"aplaudía": ["to clap (I/he/she, past, ongoing)",
+"鼓掌（过去时，持续或习惯，我／他/她/您）",
+"aplaudir"
+],
+"aplaudió": ["to clap (he/she, past)",
+"鼓掌（过去时，一次性，他/她/您）",
+"aplaudir"
+],
+"aplaudir": ["to clap",
+"鼓掌（原形）",
+"aplaudir"
+],
+"aportó": ["to contribute (he/she, past)",
+"贡献（过去时，一次性，他/她/您）",
+"aportar"
+],
+"aprendí": ["to learn (I, past)",
+"学习（过去时，一次性，我）",
+"aprender"
+],
+"apriete": ["to squeeze (I/he/she, subjunctive)",
+"握紧；按（虚拟式，我／他/她/您）",
+"apretar"
+],
+"aprobar": ["to pass (an exam)",
+"及格（原形）",
+"aprobar"
+],
+"aprovechado": ["to make the most of (past participle)",
+"利用（分词，已经）",
+"aprovechar"
+],
+"apuntaba": ["to write down; to sign up (I/he/she, past, ongoing)",
+"记下；报名（过去时，持续或习惯，我／他/她/您）",
+"apuntar"
+],
+"apuntan": ["to write down; to sign up (they)",
+"记下；报名（现在时，他们）",
+"apuntar"
+],
+"apuntar": ["to write down; to sign up",
+"记下；报名（原形）",
+"apuntar"
+],
+"apuntarse": ["to write down; to sign up",
+"记下；报名（后面连着 se）",
+"apuntar"
+],
+"apúntelo": ["to write down; to sign up (he/she, command)",
+"记下；报名（命令式，他/她/您，后面连着 lo）",
+"apuntar"
+],
+"archivar": ["to file away",
+"存档（原形）",
+"archivar"
+],
+"arreglada": ["to fix (past participle)",
+"修理（分词，已经）",
+"arreglar"
+],
+"arrepentiste": ["to regret (you, past)",
+"后悔（过去时，一次性，你）",
+"arrepentir"
+],
+"asa": ["to roast (he/she)",
+"烤（现在时，他/她/您）",
+"asar"
+],
+"asegurarlo": ["to assure; to make sure",
+"保证；确认（后面连着 lo）",
+"asegurar"
+],
+"asoma": ["to look out; to show (he/she)",
+"探出（现在时，他/她/您）",
+"asomar"
+],
+"asumo": ["to accept; to take on (I)",
+"承担；接受（现在时，我）",
+"asumir"
+],
+"asusten": ["to frighten (they, subjunctive)",
+"吓唬（虚拟式，他们）",
+"asustar"
+],
+"atada": ["to tie (past participle)",
+"绑；系（分词，已经）",
+"atar"
+],
+"atadas": ["to tie (past participle)",
+"绑；系（分词，已经）",
+"atar"
+],
+"atar": ["to tie",
+"绑；系（原形）",
+"atar"
+],
+"atara": ["to tie (I/he/she, past subjunctive)",
+"绑；系（虚拟式过去时，我／他/她/您）",
+"atar"
+],
+"atendiéndonos": ["to attend to (-ing form)",
+"接待；照料（进行式，正在，后面连着 nos）",
+"atender"
+],
+"atrevieron": ["to dare (they, past)",
+"敢（过去时，一次性，他们）",
+"atrever"
+],
+"automatizaron": ["to automate (they, past)",
+"自动化（过去时，一次性，他们）",
+"automatizar"
+],
+"avanzaba": ["to move forward (I/he/she, past, ongoing)",
+"前进（过去时，持续或习惯，我／他/她/您）",
+"avanzar"
+],
+"averiguar": ["to find out",
+"查明（原形）",
+"averiguar"
+],
+"avisan": ["to let know; to warn (they)",
+"通知；提醒（现在时，他们）",
+"avisar"
+],
+"ayudamos": ["to help (we; we, past)",
+"帮助（现在时，我们；过去时，一次性，我们）",
+"ayudar"
+],
+"bailado": ["to dance (past participle)",
+"跳舞（分词，已经）",
+"bailar"
+],
+"bajan": ["to go down; to lower (they)",
+"下来；降低（现在时，他们）",
+"bajar"
+],
+"bajaron": ["to go down; to lower (they, past)",
+"下来；降低（过去时，一次性，他们）",
+"bajar"
+],
+"bajé": ["to go down; to lower (I, past)",
+"下来；降低（过去时，一次性，我）",
+"bajar"
+],
+"bastaba": ["to be enough (I/he/she, past, ongoing)",
+"足够（过去时，持续或习惯，我／他/她/您）",
+"bastar"
+],
+"bloqueamos": ["to block; to freeze up (we; we, past)",
+"拉黑；卡住（现在时，我们；过去时，一次性，我们）",
+"bloquear"
+],
+"bloqueas": ["to block; to freeze up (you)",
+"拉黑；卡住（现在时，你）",
+"bloquear"
+],
+"borrarlo": ["to delete; to rub out",
+"删除；擦掉（后面连着 lo）",
+"borrar"
+],
+"borrarse": ["to delete; to rub out",
+"删除；擦掉（后面连着 se）",
+"borrar"
+],
+"buscado": ["to look for (past participle)",
+"寻找（分词，已经）",
+"buscar"
+],
+"cabéis": ["to fit (you all)",
+"装得下（现在时，你们）",
+"caber"
+],
+"cabría": ["to fit (I/he/she, would)",
+"装得下（条件式，我／他/她/您）",
+"caber"
+],
+"caerse": ["to fall",
+"掉；摔倒（后面连着 se）",
+"caer"
+],
+"caiga": ["to fall (I/he/she, subjunctive)",
+"掉；摔倒（虚拟式，我／他/她/您）",
+"caer"
+],
+"calado": ["to see through (past participle)",
+"看穿（分词，已经）",
+"calar"
+],
+"calificar": ["to mark",
+"评分（原形）",
+"calificar"
+],
+"callamos": ["to be quiet (we; we, past)",
+"不说话（现在时，我们；过去时，一次性，我们）",
+"callar"
+],
+"callan": ["to be quiet (they)",
+"不说话（现在时，他们）",
+"callar"
+],
+"callando": ["to be quiet (-ing form)",
+"不说话（进行式，正在）",
+"callar"
+],
+"callar": ["to be quiet",
+"不说话（原形）",
+"callar"
+],
+"callara": ["to be quiet (I/he/she, past subjunctive)",
+"不说话（虚拟式过去时，我／他/她/您）",
+"callar"
+],
+"callártelo": ["to be quiet",
+"不说话（后面连着 te lo）",
+"callar"
+],
+"calles": ["to be quiet (you, subjunctive)",
+"不说话（虚拟式，你）",
+"callar"
+],
+"callo": ["to be quiet (I)",
+"不说话（现在时，我）",
+"callar"
+],
+"cambiaré": ["to change (I, will)",
+"改变；交换（将来时，我）",
+"cambiar"
+],
+"cambiaría": ["to change (I/he/she, would)",
+"改变；交换（条件式，我／他/她/您）",
+"cambiar"
+],
+"cambias": ["to change (you)",
+"改变；交换（现在时，你）",
+"cambiar"
+],
+"cambié": ["to change (I, past)",
+"改变；交换（过去时，一次性，我）",
+"cambiar"
+],
+"cancelado": ["to cancel (past participle)",
+"取消（分词，已经）",
+"cancelar"
+],
+"cantando": ["to sing (-ing form)",
+"唱歌（进行式，正在）",
+"cantar"
+],
+"cargaba": ["to load; to charge (I/he/she, past, ongoing)",
+"装载；充电（过去时，持续或习惯，我／他/她/您）",
+"cargar"
+],
+"cargarían": ["to load; to charge (they, would)",
+"装载；充电（条件式，他们）",
+"cargar"
+],
+"cargo": ["to load; to charge (I)",
+"装载；充电（现在时，我）",
+"cargar"
+],
+"cayeron": ["to fall (they, past)",
+"掉；摔倒（过去时，一次性，他们）",
+"caer"
+],
+"cazan": ["to hunt (they)",
+"捕猎（现在时，他们）",
+"cazar"
+],
+"cerraba": ["to close (I/he/she, past, ongoing)",
+"关上（过去时，持续或习惯，我／他/她/您）",
+"cerrar"
+],
+"cerraras": ["to close (you, past subjunctive)",
+"关上（虚拟式过去时，你）",
+"cerrar"
+],
+"charla": ["to chat (he/she)",
+"聊天（现在时，他/她/您）",
+"charlar"
+],
+"charlar": ["to chat",
+"聊天（原形）",
+"charlar"
+],
+"chifla": ["to be mad about (he/she)",
+"使着迷（现在时，他/她/您）",
+"chiflar"
+],
+"chiflado": ["to be mad about (past participle)",
+"使着迷（分词，已经）",
+"chiflar"
+],
+"chirría": ["to squeak; to grate (he/she)",
+"吱吱响；使不舒服（现在时，他/她/您）",
+"chirriar"
+],
+"choquen": ["to crash; to surprise (they, subjunctive)",
+"碰撞；使惊讶（虚拟式，他们）",
+"chocar"
+],
+"clasificar": ["to sort",
+"分类（原形）",
+"clasificar"
+],
+"clavados": ["to nail; to get exactly right (past participle)",
+"钉；做得正好（分词，已经）",
+"clavar"
+],
+"cobran": ["to charge; to be paid (they)",
+"收钱；领钱（现在时，他们）",
+"cobrar"
+],
+"cogerle": ["to take",
+"拿；坐（车）（后面连着 le）",
+"coger"
+],
+"coincidimos": ["to coincide (we; we, past)",
+"同时发生；一致（现在时，我们；过去时，一次性，我们）",
+"coincidir"
+],
+"cojeaba": ["to limp (I/he/she, past, ongoing)",
+"一瘸一拐（过去时，持续或习惯，我／他/她/您）",
+"cojear"
+],
+"cojo": ["to take (I)",
+"拿；坐（车）（现在时，我）",
+"coger"
+],
+"coleccionar": ["to collect",
+"收集（原形）",
+"coleccionar"
+],
+"comenta": ["to mention; to comment (he/she)",
+"提到；评论（现在时，他/她/您）",
+"comentar"
+],
+"comentar": ["to mention; to comment",
+"提到；评论（原形）",
+"comentar"
+],
+"comentaré": ["to mention; to comment (I, will)",
+"提到；评论（将来时，我）",
+"comentar"
+],
+"comíamos": ["to eat (we, past, ongoing)",
+"吃（过去时，持续或习惯，我们）",
+"comer"
+],
+"compararse": ["to compare",
+"比较（后面连着 se）",
+"comparar"
+],
+"compárate": ["to compare (you, command)",
+"比较（命令式，你，后面连着 te）",
+"comparar"
+],
+"comparo": ["to compare (I)",
+"比较（现在时，我）",
+"comparar"
+],
+"compartió": ["to share (he/she, past)",
+"分享（过去时，一次性，他/她/您）",
+"compartir"
+],
+"compense": ["to be worth it (I/he/she, subjunctive)",
+"值得；补偿（虚拟式，我／他/她/您）",
+"compensar"
+],
+"comprarle": ["to buy",
+"买（后面连着 le）",
+"comprar"
+],
+"compraron": ["to buy (they, past)",
+"买（过去时，一次性，他们）",
+"comprar"
+],
+"comprobaba": ["to check (I/he/she, past, ongoing)",
+"核实（过去时，持续或习惯，我／他/她/您）",
+"comprobar"
+],
+"comprobado": ["to check (past participle)",
+"核实（分词，已经）",
+"comprobar"
+],
+"comprobarías": ["to check (you, would)",
+"核实（条件式，你）",
+"comprobar"
+],
+"comprometo": ["to commit (I)",
+"承诺（现在时，我）",
+"comprometer"
+],
+"comunican": ["to communicate (they)",
+"沟通（现在时，他们）",
+"comunicar"
+],
+"concentrado": ["to concentrate (past participle)",
+"集中注意力（分词，已经）",
+"concentrar"
+],
+"concluir": ["to conclude",
+"得出结论（原形）",
+"concluir"
+],
+"conectarnos": ["to connect; to log on",
+"连接；上线（后面连着 nos）",
+"conectar"
+],
+"confesando": ["to confess (-ing form)",
+"承认（进行式，正在）",
+"confesar"
+],
+"confesar": ["to confess",
+"承认（原形）",
+"confesar"
+],
+"confesó": ["to confess (he/she, past)",
+"承认（过去时，一次性，他/她/您）",
+"confesar"
+],
+"conmueves": ["to touch; to move (you)",
+"感动（现在时，你）",
+"conmover"
+],
+"conocer": ["to know; to meet",
+"认识（原形）",
+"conocer"
+],
+"conocíamos": ["to know; to meet (we, past, ongoing)",
+"认识（过去时，持续或习惯，我们）",
+"conocer"
+],
+"conocían": ["to know; to meet (they, past, ongoing)",
+"认识（过去时，持续或习惯，他们）",
+"conocer"
+],
+"conociera": ["to know; to meet (I/he/she, past subjunctive)",
+"认识（虚拟式过去时，我／他/她/您）",
+"conocer"
+],
+"conservaba": ["to keep (I/he/she, past, ongoing)",
+"保存（过去时，持续或习惯，我／他/她/您）",
+"conservar"
+],
+"conservara": ["to keep (I/he/she, past subjunctive)",
+"保存（虚拟式过去时，我／他/她/您）",
+"conservar"
+],
+"constaba": ["to be on record (I/he/she, past, ongoing)",
+"确知；有记录（过去时，持续或习惯，我／他/她/您）",
+"constar"
+],
+"conste": ["to be on record (I/he/she, subjunctive)",
+"确知；有记录（虚拟式，我／他/她/您）",
+"constar"
+],
+"construye": ["to build (he/she)",
+"建造（现在时，他/她/您）",
+"construir"
+],
+"consultaría": ["to consult (I/he/she, would)",
+"咨询（条件式，我／他/她/您）",
+"consultar"
+],
+"contad": ["to tell; to count (you all, command)",
+"讲述；数（命令式，你们）",
+"contar"
+],
+"contamos": ["to tell; to count (we; we, past)",
+"讲述；数（现在时，我们；过去时，一次性，我们）",
+"contar"
+],
+"contaras": ["to tell; to count (you, past subjunctive)",
+"讲述；数（虚拟式过去时，你）",
+"contar"
+],
+"contarle": ["to tell; to count",
+"讲述；数（后面连着 le）",
+"contar"
+],
+"contarles": ["to tell; to count",
+"讲述；数（后面连着 les）",
+"contar"
+],
+"contármelo": ["to tell; to count",
+"讲述；数（后面连着 me lo）",
+"contar"
+],
+"contestarías": ["to answer (you, would)",
+"回答（条件式，你）",
+"contestar"
+],
+"contestarles": ["to answer",
+"回答（后面连着 les）",
+"contestar"
+],
+"continuar": ["to continue",
+"继续（原形）",
+"continuar"
+],
+"contratado": ["to hire (past participle)",
+"雇用（分词，已经）",
+"contratar"
+],
+"controlar": ["to control",
+"控制（原形）",
+"controlar"
+],
+"controlo": ["to control (I)",
+"控制（现在时，我）",
+"controlar"
+],
+"convenga": ["to be advisable (I/he/she, subjunctive)",
+"最好；合适（虚拟式，我／他/她/您）",
+"convenir"
+],
+"convertido": ["to turn into (past participle)",
+"变成（分词，已经）",
+"convertir"
+],
+"convertirlo": ["to turn into",
+"变成（后面连着 lo）",
+"convertir"
+],
+"conviene": ["to be advisable (he/she)",
+"最好；合适（现在时，他/她/您）",
+"convenir"
+],
+"convierte": ["to turn into (he/she)",
+"变成（现在时，他/她/您）",
+"convertir"
+],
+"convocó": ["to call (a meeting) (he/she, past)",
+"召集（过去时，一次性，他/她/您）",
+"convocar"
+],
+"copiar": ["to copy",
+"抄；复制（原形）",
+"copiar"
+],
+"corran": ["to run (they, subjunctive)",
+"跑（虚拟式，他们）",
+"correr"
+],
+"corresponda": ["to be due; to correspond (I/he/she, subjunctive)",
+"应得；对应（虚拟式，我／他/她/您）",
+"corresponder"
+],
+"cortarles": ["to cut",
+"切；剪（后面连着 les）",
+"cortar"
+],
+"costado": ["to cost; to be hard (past participle)",
+"花费；觉得难（分词，已经）",
+"costar"
+],
+"costar": ["to cost; to be hard",
+"花费；觉得难（原形）",
+"costar"
+],
+"costaría": ["to cost; to be hard (I/he/she, would)",
+"花费；觉得难（条件式，我／他/她/您）",
+"costar"
+],
+"creas": ["to create (you)",
+"创造（现在时，你）",
+"crear"
+],
+"créeme": ["to create (he/she, command)",
+"创造（命令式，他/她/您，后面连着 me）",
+"crear"
+],
+"creí": ["to believe; to think (I, past)",
+"相信；认为（过去时，一次性，我）",
+"creer"
+],
+"criar": ["to raise",
+"养育（原形）",
+"criar"
+],
+"crío": ["to raise (I)",
+"养育（现在时，我）",
+"criar"
+],
+"crucemos": ["to cross (we, subjunctive)",
+"穿过（虚拟式，我们）",
+"cruzar"
+],
+"cruzas": ["to cross (you)",
+"穿过（现在时，你）",
+"cruzar"
+],
+"cuadra": ["to fit; to add up (he/she)",
+"对得上（现在时，他/她/您）",
+"cuadrar"
+],
+"cuelga": ["to hang up (he/she)",
+"挂；挂断（现在时，他/她/您）",
+"colgar"
+],
+"cuelgo": ["to hang up (I)",
+"挂；挂断（现在时，我）",
+"colgar"
+],
+"cuénteme": ["to tell; to count (he/she, command)",
+"讲述；数（命令式，他/她/您，后面连着 me）",
+"contar"
+],
+"cuidaba": ["to look after (I/he/she, past, ongoing)",
+"照顾（过去时，持续或习惯，我／他/她/您）",
+"cuidar"
+],
+"cuidarla": ["to look after",
+"照顾（后面连着 la）",
+"cuidar"
+],
+"culpa": ["to blame (he/she)",
+"责怪（现在时，他/她/您）",
+"culpar"
+],
+"cumpliera": ["to keep (a promise) (I/he/she, past subjunctive)",
+"实现；遵守（虚拟式过去时，我／他/她/您）",
+"cumplir"
+],
+"daban": ["to give (they, past, ongoing)",
+"给（过去时，持续或习惯，他们）",
+"dar"
+],
+"damos": ["to give (we)",
+"给（现在时，我们）",
+"dar"
+],
+"dándole": ["to give (-ing form)",
+"给（进行式，正在，后面连着 le）",
+"dar"
+],
+"dándonos": ["to give (-ing form)",
+"给（进行式，正在，后面连着 nos）",
+"dar"
+],
+"debate": ["to debate (he/she)",
+"争论（现在时，他/她/您）",
+"debatir"
+],
+"debatía": ["to debate (I/he/she, past, ongoing)",
+"争论（过去时，持续或习惯，我／他/她/您）",
+"debatir"
+],
+"debes": ["to must; to owe (you)",
+"应该；欠（现在时，你）",
+"deber"
+],
+"debía": ["to must; to owe (I/he/she, past, ongoing)",
+"应该；欠（过去时，持续或习惯，我／他/她/您）",
+"deber"
+],
+"debilita": ["to weaken (he/she)",
+"使变弱（现在时，他/她/您）",
+"debilitar"
+],
+"decepcionarlos": ["to disappoint",
+"使失望（后面连着 los）",
+"decepcionar"
+],
+"decían": ["to say (they, past, ongoing)",
+"说（过去时，持续或习惯，他们）",
+"decir"
+],
+"decide": ["to decide (he/she)",
+"决定（现在时，他/她/您）",
+"decidir"
+],
+"decides": ["to decide (you)",
+"决定（现在时，你）",
+"decidir"
+],
+"decidí": ["to decide (I, past)",
+"决定（过去时，一次性，我）",
+"decidir"
+],
+"decírtelo": ["to say",
+"说（后面连着 te lo）",
+"decir"
+],
+"declarado": ["to declare (past participle)",
+"宣布（分词，已经）",
+"declarar"
+],
+"declaró": ["to declare (he/she, past)",
+"宣布（过去时，一次性，他/她/您）",
+"declarar"
+],
+"deformarse": ["to distort",
+"使变形（后面连着 se）",
+"deformar"
+],
+"dejando": ["to let; to leave (-ing form)",
+"让；留下（进行式，正在）",
+"dejar"
+],
+"dejarnos": ["to let; to leave",
+"让；留下（后面连着 nos）",
+"dejar"
+],
+"delegar": ["to delegate",
+"委派（原形）",
+"delegar"
+],
+"demos": ["to give (we, subjunctive)",
+"给（虚拟式，我们）",
+"dar"
+],
+"demostrando": ["to prove (-ing form)",
+"证明（进行式，正在）",
+"demostrar"
+],
+"demostrarlo": ["to prove",
+"证明（后面连着 lo）",
+"demostrar"
+],
+"demuestre": ["to prove (I/he/she, subjunctive)",
+"证明（虚拟式，我／他/她/您）",
+"demostrar"
+],
+"denuncias": ["to report (you)",
+"举报（现在时，你）",
+"denunciar"
+],
+"depender": ["to depend",
+"取决于（原形）",
+"depender"
+],
+"desayunábamos": ["to have breakfast (we, past, ongoing)",
+"吃早餐（过去时，持续或习惯，我们）",
+"desayunar"
+],
+"descansaban": ["to rest (they, past, ongoing)",
+"休息（过去时，持续或习惯，他们）",
+"descansar"
+],
+"descansamos": ["to rest (we; we, past)",
+"休息（现在时，我们；过去时，一次性，我们）",
+"descansar"
+],
+"desconfiar": ["to distrust",
+"不信任（原形）",
+"desconfiar"
+],
+"descubriendo": ["to discover (-ing form)",
+"发现（进行式，正在）",
+"descubrir"
+],
+"descubrimos": ["to discover (we; we, past)",
+"发现（现在时，我们；过去时，一次性，我们）",
+"descubrir"
+],
+"descuido": ["to not worry; to neglect (I)",
+"放心；忽视（现在时，我）",
+"descuidar"
+],
+"desear": ["to wish",
+"希望（原形）",
+"desear"
+],
+"desfilando": ["to parade (-ing form)",
+"列队走过（进行式，正在）",
+"desfilar"
+],
+"desmontado": ["to take apart (past participle)",
+"拆开；推翻（分词，已经）",
+"desmontar"
+],
+"despedirte": ["to say goodbye",
+"告别（后面连着 te）",
+"despedir"
+],
+"despertaba": ["to wake up (I/he/she, past, ongoing)",
+"醒来（过去时，持续或习惯，我／他/她/您）",
+"despertar"
+],
+"destriparla": ["to spoil (a story)",
+"剧透（后面连着 la）",
+"destripar"
+],
+"destripártela": ["to spoil (a story)",
+"剧透（后面连着 te la）",
+"destripar"
+],
+"destrozar": ["to wreck",
+"毁掉（原形）",
+"destrozar"
+],
+"destrozarlo": ["to wreck",
+"毁掉（后面连着 lo）",
+"destrozar"
+],
+"devolver": ["to give back",
+"还；退（原形）",
+"devolver"
+],
+"devolverla": ["to give back",
+"还；退（后面连着 la）",
+"devolver"
+],
+"dibuja": ["to draw (he/she)",
+"画（现在时，他/她/您）",
+"dibujar"
+],
+"dibujaban": ["to draw (they, past, ongoing)",
+"画（过去时，持续或习惯，他们）",
+"dibujar"
+],
+"dibujara": ["to draw (I/he/she, past subjunctive)",
+"画（虚拟式过去时，我／他/她/您）",
+"dibujar"
+],
+"dígamelo": ["to say (he/she, command)",
+"说（命令式，他/她/您，后面连着 me lo）",
+"decir"
+],
+"digamos": ["to say (we, subjunctive)",
+"说（虚拟式，我们）",
+"decir"
+],
+"digan": ["to say (they, subjunctive)",
+"说（虚拟式，他们）",
+"decir"
+],
+"dijera": ["to say (I/he/she, past subjunctive)",
+"说（虚拟式过去时，我／他/她/您）",
+"decir"
+],
+"dirá": ["to say (he/she, will)",
+"说（将来时，他/她/您）",
+"decir"
+],
+"dirás": ["to say (you, will)",
+"说（将来时，你）",
+"decir"
+],
+"dirigieron": ["to run; to direct (they, past)",
+"领导（过去时，一次性，他们）",
+"dirigir"
+],
+"dirigirse": ["to run; to direct",
+"领导（后面连着 se）",
+"dirigir"
+],
+"disculpan": ["to excuse; to apologise (they)",
+"原谅；道歉（现在时，他们）",
+"disculpar"
+],
+"discutan": ["to argue (they, subjunctive)",
+"争论（虚拟式，他们）",
+"discutir"
+],
+"discutiendo": ["to argue (-ing form)",
+"争论（进行式，正在）",
+"discutir"
+],
+"discutir": ["to argue",
+"争论（原形）",
+"discutir"
+],
+"discuto": ["to argue (I)",
+"争论（现在时，我）",
+"discutir"
+],
+"díselo": ["to say (you, command)",
+"说（命令式，你，后面连着 se lo）",
+"decir"
+],
+"diseñado": ["to design (past participle)",
+"设计（分词，已经）",
+"diseñar"
+],
+"disfrazado": ["to dress up (past participle)",
+"化装（分词，已经）",
+"disfrazar"
+],
+"disimulas": ["to pretend (you)",
+"装作没事（现在时，你）",
+"disimular"
+],
+"dispara": ["to shoot; to race (he/she)",
+"射；急剧加快（现在时，他/她/您）",
+"disparar"
+],
+"distinga": ["to make out (I/he/she, subjunctive)",
+"分辨出（虚拟式，我／他/她/您）",
+"distinguir"
+],
+"distingue": ["to make out (he/she)",
+"分辨出（现在时，他/她/您）",
+"distinguir"
+],
+"divaga": ["to wander (he/she)",
+"走神；漫想（现在时，他/她/您）",
+"divagar"
+],
+"doblarla": ["to bend",
+"弯；折（后面连着 la）",
+"doblar"
+],
+"dolía": ["to hurt (I/he/she, past, ongoing)",
+"疼；使难受（过去时，持续或习惯，我／他/她/您）",
+"doler"
+],
+"domina": ["to master (he/she)",
+"掌握（现在时，他/她/您）",
+"dominar"
+],
+"dominó": ["to master (he/she, past)",
+"掌握（过去时，一次性，他/她/您）",
+"dominar"
+],
+"donarlo": ["to donate",
+"捐赠（后面连着 lo）",
+"donar"
+],
+"dormía": ["to sleep (I/he/she, past, ongoing)",
+"睡觉（过去时，持续或习惯，我／他/她/您）",
+"dormir"
+],
+"dudado": ["to doubt (past participle)",
+"怀疑（分词，已经）",
+"dudar"
+],
+"dudando": ["to doubt (-ing form)",
+"怀疑（进行式，正在）",
+"dudar"
+],
+"dudar": ["to doubt",
+"怀疑（原形）",
+"dudar"
+],
+"dudo": ["to doubt (I)",
+"怀疑（现在时，我）",
+"dudar"
+],
+"duraría": ["to last (I/he/she, would)",
+"持续（条件式，我／他/她/您）",
+"durar"
+],
+"durmió": ["to sleep (he/she, past)",
+"睡觉（过去时，一次性，他/她/您）",
+"dormir"
+],
+"echarle": ["to throw; to pour",
+"扔；倒（后面连着 le）",
+"echar"
+],
+"echen": ["to throw; to pour (they, subjunctive)",
+"扔；倒（虚拟式，他们）",
+"echar"
+],
+"embarcó": ["to board (he/she, past)",
+"登机；上船（过去时，一次性，他/她/您）",
+"embarcar"
+],
+"emociona": ["to move; to excite (he/she)",
+"感动；使激动（现在时，他/她/您）",
+"emocionar"
+],
+"empeñó": ["to insist (empeñarse) (he/she, past)",
+"坚持（empeñarse）（过去时，一次性，他/她/您）",
+"empeñar"
+],
+"empeoro": ["to make worse (I)",
+"弄得更糟（现在时，我）",
+"empeorar"
+],
+"empezaba": ["to begin (I/he/she, past, ongoing)",
+"开始（过去时，持续或习惯，我／他/她/您）",
+"empezar"
+],
+"empezando": ["to begin (-ing form)",
+"开始（进行式，正在）",
+"empezar"
+],
+"empezaré": ["to begin (I, will)",
+"开始（将来时，我）",
+"empezar"
+],
+"empuja": ["to push (he/she)",
+"推（现在时，他/她/您）",
+"empujar"
+],
+"empujaron": ["to push (they, past)",
+"推（过去时，一次性，他们）",
+"empujar"
+],
+"encajaban": ["to fit (they, past, ongoing)",
+"吻合（过去时，持续或习惯，他们）",
+"encajar"
+],
+"encanto": ["to love (I)",
+"非常喜欢（现在时，我）",
+"encantar"
+],
+"encargáramos": ["to be in charge; to order (we, past subjunctive)",
+"负责；委托（虚拟式过去时，我们）",
+"encargar"
+],
+"encargó": ["to be in charge; to order (he/she, past)",
+"负责；委托（过去时，一次性，他/她/您）",
+"encargar"
+],
+"encendida": ["to light; to switch on (past participle)",
+"点燃；打开（分词，已经）",
+"encender"
+],
+"encendiera": ["to light; to switch on (I/he/she, past subjunctive)",
+"点燃；打开（虚拟式过去时，我／他/她/您）",
+"encender"
+],
+"enciende": ["to light; to switch on (he/she)",
+"点燃；打开（现在时，他/她/您）",
+"encender"
+],
+"encontraron": ["to find (they, past)",
+"找到（过去时，一次性，他们）",
+"encontrar"
+],
+"encuentra": ["to find (he/she)",
+"找到（现在时，他/她/您）",
+"encontrar"
+],
+"enfermó": ["to fall ill (he/she, past)",
+"生病（过去时，一次性，他/她/您）",
+"enfermar"
+],
+"enganchado": ["to hook (past participle)",
+"吸引住（分词，已经）",
+"enganchar"
+],
+"engordaba": ["to get fat (I/he/she, past, ongoing)",
+"变胖（过去时，持续或习惯，我／他/她/您）",
+"engordar"
+],
+"ensaya": ["to rehearse (he/she)",
+"排练（现在时，他/她/您）",
+"ensayar"
+],
+"ensayamos": ["to rehearse (we; we, past)",
+"排练（现在时，我们；过去时，一次性，我们）",
+"ensayar"
+],
+"ensayo": ["to rehearse (I)",
+"排练（现在时，我）",
+"ensayar"
+],
+"enseñáis": ["to teach; to show (you all)",
+"教；给看（现在时，你们）",
+"enseñar"
+],
+"ensuciar": ["to dirty",
+"弄脏（原形）",
+"ensuciar"
+],
+"entenderás": ["to understand (you, will)",
+"明白（将来时，你）",
+"entender"
+],
+"enterar": ["to find out",
+"得知（原形）",
+"enterar"
+],
+"enteraríamos": ["to find out (we, would)",
+"得知（条件式，我们）",
+"enterar"
+],
+"enteras": ["to find out (you)",
+"得知（现在时，你）",
+"enterar"
+],
+"entiende": ["to understand (he/she)",
+"明白（现在时，他/她/您）",
+"entender"
+],
+"entiendes": ["to understand (you)",
+"明白（现在时，你）",
+"entender"
+],
+"entraba": ["to enter (I/he/she, past, ongoing)",
+"进入（过去时，持续或习惯，我／他/她/您）",
+"entrar"
+],
+"entrada": ["to enter (past participle)",
+"进入（分词，已经）",
+"entrar"
+],
+"entrado": ["to enter (past participle)",
+"进入（分词，已经）",
+"entrar"
+],
+"entras": ["to enter (you)",
+"进入（现在时，你）",
+"entrar"
+],
+"entregar": ["to hand over",
+"交给（原形）",
+"entregar"
+],
+"entretenemos": ["to entertain; to keep busy (we)",
+"使消遣；拖住（现在时，我们）",
+"entretener"
+],
+"entusiasmó": ["to thrill (he/she, past)",
+"使兴奋（过去时，一次性，他/她/您）",
+"entusiasmar"
+],
+"equivocándose": ["to get wrong (-ing form)",
+"弄错（进行式，正在，后面连着 se）",
+"equivocar"
+],
+"equivocarme": ["to get wrong",
+"弄错（后面连着 me）",
+"equivocar"
+],
+"equivoco": ["to get wrong (I)",
+"弄错（现在时，我）",
+"equivocar"
+],
+"equivoquen": ["to get wrong (they, subjunctive)",
+"弄错（虚拟式，他们）",
+"equivocar"
+],
+"éramos": ["to be (we, past, ongoing)",
+"是（过去时，持续或习惯，我们）",
+"ser"
+],
+"escogerte": ["to choose",
+"选择（后面连着 te）",
+"escoger"
+],
+"escriba": ["to write (I/he/she, subjunctive)",
+"写（虚拟式，我／他/她/您）",
+"escribir"
+],
+"escriben": ["to write (they)",
+"写（现在时，他们）",
+"escribir"
+],
+"escribí": ["to write (I, past)",
+"写（过去时，一次性，我）",
+"escribir"
+],
+"escribiéndonos": ["to write (-ing form)",
+"写（进行式，正在，后面连着 nos）",
+"escribir"
+],
+"escribirnos": ["to write",
+"写（后面连着 nos）",
+"escribir"
+],
+"escrita": ["to write (past participle)",
+"写（分词，已经）",
+"escribir"
+],
+"escucha": ["to listen (he/she)",
+"听（现在时，他/她/您）",
+"escuchar"
+],
+"escuchado": ["to listen (past participle)",
+"听（分词，已经）",
+"escuchar"
+],
+"escuchamos": ["to listen (we; we, past)",
+"听（现在时，我们；过去时，一次性，我们）",
+"escuchar"
+],
+"esfumado": ["to vanish (esfumarse) (past participle)",
+"消失（esfumarse）（分词，已经）",
+"esfumar"
+],
+"estafa": ["to swindle (he/she)",
+"诈骗（现在时，他/她/您）",
+"estafar"
+],
+"estafado": ["to swindle (past participle)",
+"诈骗（分词，已经）",
+"estafar"
+],
+"estaremos": ["to be (we, will)",
+"在；是（状态）（将来时，我们）",
+"estar"
+],
+"estaría": ["to be (I/he/she, would)",
+"在；是（状态）（条件式，我／他/她/您）",
+"estar"
+],
+"estira": ["to stretch (he/she)",
+"拉长；伸（现在时，他/她/您）",
+"estirar"
+],
+"estirar": ["to stretch",
+"拉长；伸（原形）",
+"estirar"
+],
+"estrenados": ["to premiere; to use for the first time (past participle)",
+"首演；第一次用（分词，已经）",
+"estrenar"
+],
+"estrenan": ["to premiere; to use for the first time (they)",
+"首演；第一次用（现在时，他们）",
+"estrenar"
+],
+"estrenarla": ["to premiere; to use for the first time",
+"首演；第一次用（后面连着 la）",
+"estrenar"
+],
+"estropeaba": ["to spoil; to break down (I/he/she, past, ongoing)",
+"弄坏（过去时，持续或习惯，我／他/她/您）",
+"estropear"
+],
+"estropeado": ["to spoil; to break down (past participle)",
+"弄坏（分词，已经）",
+"estropear"
+],
+"estropeen": ["to spoil; to break down (they, subjunctive)",
+"弄坏（虚拟式，他们）",
+"estropear"
+],
+"estudiara": ["to study (I/he/she, past subjunctive)",
+"学习（虚拟式过去时，我／他/她/您）",
+"estudiar"
+],
+"estudio": ["to study (I)",
+"学习（现在时，我）",
+"estudiar"
+],
+"estuvieras": ["to be (you, past subjunctive)",
+"在；是（状态）（虚拟式过去时，你）",
+"estar"
+],
+"exagerando": ["to exaggerate (-ing form)",
+"夸张（进行式，正在）",
+"exagerar"
+],
+"exagerar": ["to exaggerate",
+"夸张（原形）",
+"exagerar"
+],
+"exige": ["to demand (he/she)",
+"要求（现在时，他/她/您）",
+"exigir"
+],
+"existan": ["to exist (they, subjunctive)",
+"存在（虚拟式，他们）",
+"existir"
+],
+"existieron": ["to exist (they, past)",
+"存在（过去时，一次性，他们）",
+"existir"
+],
+"explicarlo": ["to explain",
+"解释（后面连着 lo）",
+"explicar"
+],
+"explicarse": ["to explain",
+"解释（后面连着 se）",
+"explicar"
+],
+"exploraba": ["to explore (I/he/she, past, ongoing)",
+"探索（过去时，持续或习惯，我／他/她/您）",
+"explorar"
+],
+"extrañada": ["to surprise (past participle)",
+"使奇怪（分词，已经）",
+"extrañar"
+],
+"fabricaba": ["to make (I/he/she, past, ongoing)",
+"制造（过去时，持续或习惯，我／他/她/您）",
+"fabricar"
+],
+"fallara": ["to miss; to fail (I/he/she, past subjunctive)",
+"失误（虚拟式过去时，我／他/她/您）",
+"fallar"
+],
+"falle": ["to miss; to fail (I/he/she, subjunctive)",
+"失误（虚拟式，我／他/她/您）",
+"fallar"
+],
+"falsificar": ["to forge",
+"伪造（原形）",
+"falsificar"
+],
+"faltar": ["to be missing",
+"缺少（原形）",
+"faltar"
+],
+"faltó": ["to be missing (he/she, past)",
+"缺少（过去时，一次性，他/她/您）",
+"faltar"
+],
+"fastidia": ["to annoy (he/she)",
+"使烦（现在时，他/她/您）",
+"fastidiar"
+],
+"fastidio": ["to annoy (I)",
+"使烦（现在时，我）",
+"fastidiar"
+],
+"felicitarse": ["to congratulate",
+"祝贺（后面连着 se）",
+"felicitar"
+],
+"fiarnos": ["to trust",
+"信任（后面连着 nos）",
+"fiar"
+],
+"figuran": ["to appear; to imagine (figurarse) (they)",
+"出现在；想象（figurarse）（现在时，他们）",
+"figurar"
+],
+"figuras": ["to appear; to imagine (figurarse) (you)",
+"出现在；想象（figurarse）（现在时，你）",
+"figurar"
+],
+"figuro": ["to appear; to imagine (figurarse) (I)",
+"出现在；想象（figurarse）（现在时，我）",
+"figurar"
+],
+"fíjate": ["to notice (you, command)",
+"注意（命令式，你，后面连着 te）",
+"fijar"
+],
+"firmarla": ["to sign",
+"签名（后面连着 la）",
+"firmar"
+],
+"firmas": ["to sign (you)",
+"签名（现在时，你）",
+"firmar"
+],
+"firme": ["to sign (I/he/she, subjunctive)",
+"签名（虚拟式，我／他/她/您）",
+"firmar"
+],
+"firmo": ["to sign (I)",
+"签名（现在时，我）",
+"firmar"
+],
+"formada": ["to form (past participle)",
+"形成（分词，已经）",
+"formar"
+],
+"formaron": ["to form (they, past)",
+"形成（过去时，一次性，他们）",
+"formar"
+],
+"frenar": ["to slow down; to brake",
+"减速；刹车（原形）",
+"frenar"
+],
+"fundirse": ["to merge; to melt",
+"融合；融化（后面连着 se）",
+"fundir"
+],
+"gasta": ["to spend; to use up (he/she)",
+"花（钱）；用掉（现在时，他/她/您）",
+"gastar"
+],
+"giraba": ["to spin; to turn (I/he/she, past, ongoing)",
+"旋转；转弯（过去时，持续或习惯，我／他/她/您）",
+"girar"
+],
+"girando": ["to spin; to turn (-ing form)",
+"旋转；转弯（进行式，正在）",
+"girar"
+],
+"girar": ["to spin; to turn",
+"旋转；转弯（原形）",
+"girar"
+],
+"giro": ["to spin; to turn (I)",
+"旋转；转弯（现在时，我）",
+"girar"
+],
+"golpea": ["to hit (he/she)",
+"敲打（现在时，他/她/您）",
+"golpear"
+],
+"graba": ["to record (he/she)",
+"录制（现在时，他/她/您）",
+"grabar"
+],
+"grabando": ["to record (-ing form)",
+"录制（进行式，正在）",
+"grabar"
+],
+"gritamos": ["to shout (we; we, past)",
+"喊叫（现在时，我们；过去时，一次性，我们）",
+"gritar"
+],
+"guarda": ["to keep; to put away (he/she)",
+"保存；收好（现在时，他/她/您）",
+"guardar"
+],
+"guardadnos": ["to keep; to put away (you all, command)",
+"保存；收好（命令式，你们，后面连着 nos）",
+"guardar"
+],
+"guardamos": ["to keep; to put away (we; we, past)",
+"保存；收好（现在时，我们；过去时，一次性，我们）",
+"guardar"
+],
+"guardarías": ["to keep; to put away (you, would)",
+"保存；收好（条件式，你）",
+"guardar"
+],
+"haberse": ["to have (done)",
+"（助动词）已经（后面连着 se）",
+"haber"
+],
+"hablamos": ["to speak (we; we, past)",
+"说话（现在时，我们；过去时，一次性，我们）",
+"hablar"
+],
+"hablarse": ["to speak",
+"说话（后面连着 se）",
+"hablar"
+],
+"hablé": ["to speak (I, past)",
+"说话（过去时，一次性，我）",
+"hablar"
+],
+"hablen": ["to speak (they, subjunctive)",
+"说话（虚拟式，他们）",
+"hablar"
+],
+"habrán": ["to have (done) (they, will)",
+"（助动词）已经（将来时，他们）",
+"haber"
+],
+"hacerse": ["to do; to make",
+"做（后面连着 se）",
+"hacer"
+],
+"hagan": ["to do; to make (they, subjunctive)",
+"做（虚拟式，他们）",
+"hacer"
+],
+"hallado": ["to find (past participle)",
+"发现（分词，已经）",
+"hallar"
+],
+"harté": ["to get fed up (hartarse) (I, past)",
+"受够（hartarse）（过去时，一次性，我）",
+"hartar"
+],
+"hazle": ["to do; to make (you, command)",
+"做（命令式，你，后面连着 le）",
+"hacer"
+],
+"hicieran": ["to do; to make (they, past subjunctive)",
+"做（虚拟式过去时，他们）",
+"hacer"
+],
+"hilaba": ["to spin (thread) (I/he/she, past, ongoing)",
+"纺（线）（过去时，持续或习惯，我／他/她/您）",
+"hilar"
+],
+"huimos": ["to flee (we; we, past)",
+"逃跑（现在时，我们；过去时，一次性，我们）",
+"huir"
+],
+"hundido": ["to sink (past participle)",
+"沉没（分词，已经）",
+"hundir"
+],
+"huyes": ["to flee (you)",
+"逃跑（现在时，你）",
+"huir"
+],
+"ideas": ["to devise (you)",
+"想出（现在时，你）",
+"idear"
+],
+"ideó": ["to devise (he/she, past)",
+"想出（过去时，一次性，他/她/您）",
+"idear"
+],
+"imaginó": ["to imagine (he/she, past)",
+"想象（过去时，一次性，他/她/您）",
+"imaginar"
+],
+"impide": ["to prevent (he/she)",
+"阻止（现在时，他/她/您）",
+"impedir"
+],
+"impones": ["to impose; to be intimidating (you)",
+"强加；有威严（现在时，你）",
+"imponer"
+],
+"importara": ["to matter; to mind (I/he/she, past subjunctive)",
+"要紧；介意（虚拟式过去时，我／他/她/您）",
+"importar"
+],
+"incluía": ["to include (I/he/she, past, ongoing)",
+"包括（过去时，持续或习惯，我／他/她/您）",
+"incluir"
+],
+"incluidos": ["to include (you all, command)",
+"包括（命令式，你们，后面连着 os）",
+"incluir"
+],
+"indican": ["to show; to point out (they)",
+"指示（现在时，他们）",
+"indicar"
+],
+"influyen": ["to influence (they)",
+"影响（现在时，他们）",
+"influir"
+],
+"informado": ["to inform (past participle)",
+"告知（分词，已经）",
+"informar"
+],
+"insinuando": ["to hint (-ing form)",
+"暗示（进行式，正在）",
+"insinuar"
+],
+"insinúo": ["to hint (I)",
+"暗示（现在时，我）",
+"insinuar"
+],
+"insiste": ["to insist (he/she)",
+"坚持（现在时，他/她/您）",
+"insistir"
+],
+"insulta": ["to insult (he/she)",
+"辱骂（现在时，他/她/您）",
+"insultar"
+],
+"insultar": ["to insult",
+"辱骂（原形）",
+"insultar"
+],
+"introdujo": ["to introduce (he/she, past)",
+"引入（过去时，一次性，他/她/您）",
+"introducir"
+],
+"inventabas": ["to invent; to make up (you, past, ongoing)",
+"发明；编造（过去时，持续或习惯，你）",
+"inventar"
+],
+"inventamos": ["to invent; to make up (we; we, past)",
+"发明；编造（现在时，我们；过去时，一次性，我们）",
+"inventar"
+],
+"inventarse": ["to invent; to make up",
+"发明；编造（后面连着 se）",
+"inventar"
+],
+"investiga": ["to research (he/she)",
+"研究（现在时，他/她/您）",
+"investigar"
+],
+"invite": ["to invite; to treat (I/he/she, subjunctive)",
+"邀请；请客（虚拟式，我／他/她/您）",
+"invitar"
+],
+"jugáramos": ["to play (we, past subjunctive)",
+"玩（虚拟式过去时，我们）",
+"jugar"
+],
+"jura": ["to swear (he/she)",
+"发誓（现在时，他/她/您）",
+"jurar"
+],
+"juramos": ["to swear (we; we, past)",
+"发誓（现在时，我们；过去时，一次性，我们）",
+"jurar"
+],
+"juran": ["to swear (they)",
+"发誓（现在时，他们）",
+"jurar"
+],
+"juraría": ["to swear (I/he/she, would)",
+"发誓（条件式，我／他/她/您）",
+"jurar"
+],
+"juré": ["to swear (I, past)",
+"发誓（过去时，一次性，我）",
+"jurar"
+],
+"justificarse": ["to justify",
+"说明理由（后面连着 se）",
+"justificar"
+],
+"justificarte": ["to justify",
+"说明理由（后面连着 te）",
+"justificar"
+],
+"lanzaba": ["to throw (I/he/she, past, ongoing)",
+"投；扔（过去时，持续或习惯，我／他/她/您）",
+"lanzar"
+],
+"lanzar": ["to throw",
+"投；扔（原形）",
+"lanzar"
+],
+"leería": ["to read (I/he/she, would)",
+"读（条件式，我／他/她/您）",
+"leer"
+],
+"levantada": ["to lift; to get up (past participle)",
+"抬起；起床（分词，已经）",
+"levantar"
+],
+"levantar": ["to lift; to get up",
+"抬起；起床（原形）",
+"levantar"
+],
+"levante": ["to lift; to get up (I/he/she, subjunctive)",
+"抬起；起床（虚拟式，我／他/她/您）",
+"levantar"
+],
+"limitaba": ["to limit (I/he/she, past, ongoing)",
+"限制（过去时，持续或习惯，我／他/她/您）",
+"limitar"
+],
+"lío": ["to mix up (I)",
+"弄混；弄乱（现在时，我）",
+"liar"
+],
+"llamarlo": ["to call",
+"叫；打电话（后面连着 lo）",
+"llamar"
+],
+"llegaba": ["to arrive (I/he/she, past, ongoing)",
+"到达（过去时，持续或习惯，我／他/她/您）",
+"llegar"
+],
+"llegada": ["to arrive (past participle)",
+"到达（分词，已经）",
+"llegar"
+],
+"llevarla": ["to take; to wear; to have been",
+"带；穿；已经（多久）（后面连着 la）",
+"llevar"
+],
+"llevarle": ["to take; to wear; to have been",
+"带；穿；已经（多久）（后面连着 le）",
+"llevar"
+],
+"llorar": ["to cry",
+"哭（原形）",
+"llorar"
+],
+"lloré": ["to cry (I, past)",
+"哭（过去时，一次性，我）",
+"llorar"
+],
+"localicé": ["to locate (I, past)",
+"找到（过去时，一次性，我）",
+"localizar"
+],
+"logró": ["to manage (he/she, past)",
+"成功做到（过去时，一次性，他/她/您）",
+"lograr"
+],
+"lucharías": ["to fight (you, would)",
+"奋斗（条件式，你）",
+"luchar"
+],
+"madruga": ["to get up early (he/she)",
+"早起（现在时，他/她/您）",
+"madrugar"
+],
+"madrugada": ["to get up early (past participle)",
+"早起（分词，已经）",
+"madrugar"
+],
+"mandado": ["to send; to order (past participle)",
+"派；命令（分词，已经）",
+"mandar"
+],
+"mandan": ["to send; to order (they)",
+"派；命令（现在时，他们）",
+"mandar"
+],
+"mandar": ["to send; to order",
+"派；命令（原形）",
+"mandar"
+],
+"mandaron": ["to send; to order (they, past)",
+"派；命令（过去时，一次性，他们）",
+"mandar"
+],
+"mantente": ["to keep (you, command)",
+"保持（命令式，你，后面连着 te）",
+"mantener"
+],
+"mantiene": ["to keep (he/she)",
+"保持（现在时，他/她/您）",
+"mantener"
+],
+"marcha": ["to leave; to go (he/she)",
+"离开；进行（现在时，他/她/您）",
+"marchar"
+],
+"mejora": ["to improve (he/she)",
+"改进（现在时，他/她/您）",
+"mejorar"
+],
+"mejorado": ["to improve (past participle)",
+"改进（分词，已经）",
+"mejorar"
+],
+"mejorando": ["to improve (-ing form)",
+"改进（进行式，正在）",
+"mejorar"
+],
+"mejoró": ["to improve (he/she, past)",
+"改进（过去时，一次性，他/她/您）",
+"mejorar"
+],
+"mentí": ["to lie (I, past)",
+"说谎（过去时，一次性，我）",
+"mentir"
+],
+"mentían": ["to lie (they, past, ongoing)",
+"说谎（过去时，持续或习惯，他们）",
+"mentir"
+],
+"meter": ["to put in",
+"放进（原形）",
+"meter"
+],
+"metido": ["to put in (past participle)",
+"放进（分词，已经）",
+"meter"
+],
+"metimos": ["to put in (we, past)",
+"放进（过去时，一次性，我们）",
+"meter"
+],
+"mezclarlo": ["to mix",
+"混合（后面连着 lo）",
+"mezclar"
+],
+"miento": ["to lie (I)",
+"说谎（现在时，我）",
+"mentir"
+],
+"mintiendo": ["to lie (-ing form)",
+"说谎（进行式，正在）",
+"mentir"
+],
+"mirando": ["to look (-ing form)",
+"看（进行式，正在）",
+"mirar"
+],
+"mirara": ["to look (I/he/she, past subjunctive)",
+"看（虚拟式过去时，我／他/她/您）",
+"mirar"
+],
+"miraron": ["to look (they, past)",
+"看（过去时，一次性，他们）",
+"mirar"
+],
+"miró": ["to look (he/she, past)",
+"看（过去时，一次性，他/她/您）",
+"mirar"
+],
+"moja": ["to wet (he/she)",
+"弄湿（现在时，他/她/您）",
+"mojar"
+],
+"molestar": ["to bother",
+"打扰（原形）",
+"molestar"
+],
+"mover": ["to move",
+"移动（原形）",
+"mover"
+],
+"muere": ["to die (he/she)",
+"死；……得要命（现在时，他/她/您）",
+"morir"
+],
+"mueren": ["to die (they)",
+"死；……得要命（现在时，他们）",
+"morir"
+],
+"muerto": ["to die (past participle)",
+"死；……得要命（分词，已经）",
+"morir"
+],
+"multiplicar": ["to multiply",
+"乘（原形）",
+"multiplicar"
+],
+"muriéndose": ["to die (-ing form)",
+"死；……得要命（进行式，正在，后面连着 se）",
+"morir"
+],
+"nace": ["to be born (he/she)",
+"出生（现在时，他/她/您）",
+"nacer"
+],
+"necesitaba": ["to need (I/he/she, past, ongoing)",
+"需要（过去时，持续或习惯，我／他/她/您）",
+"necesitar"
+],
+"negaron": ["to deny (they, past)",
+"否认（过去时，一次性，他们）",
+"negar"
+],
+"negocia": ["to negotiate (he/she)",
+"谈判（现在时，他/她/您）",
+"negociar"
+],
+"niega": ["to deny (he/she)",
+"否认（现在时，他/她/您）",
+"negar"
+],
+"niegues": ["to deny (you, subjunctive)",
+"否认（虚拟式，你）",
+"negar"
+],
+"notan": ["to notice (they)",
+"注意到（现在时，他们）",
+"notar"
+],
+"notas": ["to notice (you)",
+"注意到（现在时，你）",
+"notar"
+],
+"note": ["to notice (I/he/she, subjunctive)",
+"注意到（虚拟式，我／他/她/您）",
+"notar"
+],
+"obedecer": ["to obey",
+"服从（原形）",
+"obedecer"
+],
+"obligaba": ["to force (I/he/she, past, ongoing)",
+"强迫（过去时，持续或习惯，我／他/她/您）",
+"obligar"
+],
+"obligados": ["to force (past participle)",
+"强迫（分词，已经）",
+"obligar"
+],
+"ocupe": ["to occupy (I/he/she, subjunctive)",
+"占用；使忙碌（虚拟式，我／他/她/您）",
+"ocupar"
+],
+"ocurrir": ["to happen; to occur to",
+"发生；想到（原形）",
+"ocurrir"
+],
+"ofende": ["to offend (he/she)",
+"冒犯（现在时，他/她/您）",
+"ofender"
+],
+"ofender": ["to offend",
+"冒犯（原形）",
+"ofender"
+],
+"ofenderlo": ["to offend",
+"冒犯（后面连着 lo）",
+"ofender"
+],
+"ofendida": ["to offend (past participle)",
+"冒犯（分词，已经）",
+"ofender"
+],
+"ofendidas": ["to offend (past participle)",
+"冒犯（分词，已经）",
+"ofender"
+],
+"ofrecer": ["to offer",
+"提供；主动提出（原形）",
+"ofrecer"
+],
+"ofreciéramos": ["to offer (we, past subjunctive)",
+"提供；主动提出（虚拟式过去时，我们）",
+"ofrecer"
+],
+"oirán": ["to hear (they, will)",
+"听见（将来时，他们）",
+"oír"
+],
+"oís": ["to hear (you all)",
+"听见（现在时，你们）",
+"oír"
+],
+"olía": ["to smell (I/he/she, past, ongoing)",
+"闻起来（过去时，持续或习惯，我／他/她/您）",
+"oler"
+],
+"olvidar": ["to forget",
+"忘记（原形）",
+"olvidar"
+],
+"olvidara": ["to forget (I/he/she, past subjunctive)",
+"忘记（虚拟式过去时，我／他/她/您）",
+"olvidar"
+],
+"olvidaran": ["to forget (they, past subjunctive)",
+"忘记（虚拟式过去时，他们）",
+"olvidar"
+],
+"olvidaría": ["to forget (I/he/she, would)",
+"忘记（条件式，我／他/她/您）",
+"olvidar"
+],
+"optó": ["to choose (he/she, past)",
+"选择（过去时，一次性，他/她/您）",
+"optar"
+],
+"ordenadas": ["to order; to tidy (past participle)",
+"命令；整理（分词，已经）",
+"ordenar"
+],
+"oyen": ["to hear (they)",
+"听见（现在时，他们）",
+"oír"
+],
+"pagan": ["to pay (they)",
+"付钱（现在时，他们）",
+"pagar"
+],
+"pago": ["to pay (I)",
+"付钱（现在时，我）",
+"pagar"
+],
+"pague": ["to pay (I/he/she, subjunctive)",
+"付钱（虚拟式，我／他/她/您）",
+"pagar"
+],
+"parar": ["to stop; to save (a shot)",
+"停；挡住（原形）",
+"parar"
+],
+"pararle": ["to stop; to save (a shot)",
+"停；挡住（后面连着 le）",
+"parar"
+],
+"pararlo": ["to stop; to save (a shot)",
+"停；挡住（后面连着 lo）",
+"parar"
+],
+"pararse": ["to stop; to save (a shot)",
+"停；挡住（后面连着 se）",
+"parar"
+],
+"paras": ["to stop; to save (a shot) (you)",
+"停；挡住（现在时，你）",
+"parar"
+],
+"parecer": ["to seem",
+"看起来（原形）",
+"parecer"
+],
+"parecerme": ["to seem",
+"看起来（后面连着 me）",
+"parecer"
+],
+"pareciera": ["to seem (I/he/she, past subjunctive)",
+"看起来（虚拟式过去时，我／他/她/您）",
+"parecer"
+],
+"pares": ["to stop; to save (a shot) (you, subjunctive)",
+"停；挡住（虚拟式，你）",
+"parar"
+],
+"parezcan": ["to seem (they, subjunctive)",
+"看起来（虚拟式，他们）",
+"parecer"
+],
+"pasando": ["to happen; to spend; to pass (-ing form)",
+"发生；度过；经过（进行式，正在）",
+"pasar"
+],
+"pasándola": ["to happen; to spend; to pass (-ing form)",
+"发生；度过；经过（进行式，正在，后面连着 la）",
+"pasar"
+],
+"pasara": ["to happen; to spend; to pass (I/he/she, past subjunctive)",
+"发生；度过；经过（虚拟式过去时，我／他/她/您）",
+"pasar"
+],
+"pasaran": ["to happen; to spend; to pass (they, past subjunctive)",
+"发生；度过；经过（虚拟式过去时，他们）",
+"pasar"
+],
+"paseado": ["to walk (past participle)",
+"散步（分词，已经）",
+"pasear"
+],
+"pases": ["to happen; to spend; to pass (you, subjunctive)",
+"发生；度过；经过（虚拟式，你）",
+"pasar"
+],
+"pedían": ["to ask for (they, past, ongoing)",
+"请求；点（菜）（过去时，持续或习惯，他们）",
+"pedir"
+],
+"pediste": ["to ask for (you, past)",
+"请求；点（菜）（过去时，一次性，你）",
+"pedir"
+],
+"pegada": ["to stick; to hit (past participle)",
+"粘；打（分词，已经）",
+"pegar"
+],
+"pego": ["to stick; to hit (I)",
+"粘；打（现在时，我）",
+"pegar"
+],
+"pegue": ["to stick; to hit (I/he/she, subjunctive)",
+"粘；打（虚拟式，我／他/她/您）",
+"pegar"
+],
+"pélala": ["to peel (you, command)",
+"剥皮（命令式，你，后面连着 la）",
+"pelar"
+],
+"pelar": ["to peel",
+"剥皮（原形）",
+"pelar"
+],
+"pensara": ["to think (I/he/she, past subjunctive)",
+"想（虚拟式过去时，我／他/她/您）",
+"pensar"
+],
+"pensemos": ["to think (we, subjunctive)",
+"想（虚拟式，我们）",
+"pensar"
+],
+"perdemos": ["to lose (we)",
+"丢；输（现在时，我们）",
+"perder"
+],
+"perderá": ["to lose (he/she, will)",
+"丢；输（将来时，他/她/您）",
+"perder"
+],
+"perdería": ["to lose (I/he/she, would)",
+"丢；输（条件式，我／他/她/您）",
+"perder"
+],
+"perderme": ["to lose",
+"丢；输（后面连着 me）",
+"perder"
+],
+"perderse": ["to lose",
+"丢；输（后面连着 se）",
+"perder"
+],
+"perdonar": ["to forgive",
+"原谅（原形）",
+"perdonar"
+],
+"perfora": ["to bore through (he/she)",
+"穿透（现在时，他/她/您）",
+"perforar"
+],
+"perjudica": ["to harm (he/she)",
+"损害（现在时，他/她/您）",
+"perjudicar"
+],
+"peso": ["to weigh (I)",
+"重（多少）（现在时，我）",
+"pesar"
+],
+"picaba": ["to sting; to be spurred (by curiosity) (I/he/she, past, ongoing)",
+"叮；激起（好奇）（过去时，持续或习惯，我／他/她/您）",
+"picar"
+],
+"pida": ["to ask for (I/he/she, subjunctive)",
+"请求；点（菜）（虚拟式，我／他/她/您）",
+"pedir"
+],
+"pidieras": ["to ask for (you, past subjunctive)",
+"请求；点（菜）（虚拟式过去时，你）",
+"pedir"
+],
+"pierdas": ["to lose (you, subjunctive)",
+"丢；输（虚拟式，你）",
+"perder"
+],
+"pierden": ["to lose (they)",
+"丢；输（现在时，他们）",
+"perder"
+],
+"pillen": ["to catch (they, subjunctive)",
+"抓到；赶上（虚拟式，他们）",
+"pillar"
+],
+"pinta": ["to paint (he/she)",
+"画（现在时，他/她/您）",
+"pintar"
+],
+"pintaba": ["to paint (I/he/she, past, ongoing)",
+"画（过去时，持续或习惯，我／他/她/您）",
+"pintar"
+],
+"pintados": ["to paint (past participle)",
+"画（分词，已经）",
+"pintar"
+],
+"pintarían": ["to paint (they, would)",
+"画（条件式，他们）",
+"pintar"
+],
+"pisa": ["to tread on (he/she)",
+"踩（现在时，他/她/您）",
+"pisar"
+],
+"planto": ["to plant; to turn up (plantarse) (I)",
+"种；到场（plantarse）（现在时，我）",
+"plantar"
+],
+"ponerse": ["to put",
+"放（后面连着 se）",
+"poner"
+],
+"ponga": ["to put (I/he/she, subjunctive)",
+"放（虚拟式，我／他/她/您）",
+"poner"
+],
+"pongan": ["to put (they, subjunctive)",
+"放（虚拟式，他们）",
+"poner"
+],
+"poniendo": ["to put (-ing form)",
+"放（进行式，正在）",
+"poner"
+],
+"posadas": ["to pose; to perch (past participle)",
+"摆姿势；停落（分词，已经）",
+"posar"
+],
+"posamos": ["to pose; to perch (we; we, past)",
+"摆姿势；停落（现在时，我们；过去时，一次性，我们）",
+"posar"
+],
+"predecía": ["to predict (I/he/she, past, ongoing)",
+"预测（过去时，持续或习惯，我／他/她/您）",
+"predecir"
+],
+"preferimos": ["to prefer (we; we, past)",
+"更喜欢（现在时，我们；过去时，一次性，我们）",
+"preferir"
+],
+"preguntara": ["to ask (I/he/she, past subjunctive)",
+"问（虚拟式过去时，我／他/她/您）",
+"preguntar"
+],
+"preguntarías": ["to ask (you, would)",
+"问（条件式，你）",
+"preguntar"
+],
+"preguntarle": ["to ask",
+"问（后面连着 le）",
+"preguntar"
+],
+"preguntarse": ["to ask",
+"问（后面连着 se）",
+"preguntar"
+],
+"pregúntate": ["to ask (you, command)",
+"问（命令式，你，后面连着 te）",
+"preguntar"
+],
+"preocupa": ["to worry (he/she)",
+"使担心（现在时，他/她/您）",
+"preocupar"
+],
+"preocupaban": ["to worry (they, past, ongoing)",
+"使担心（过去时，持续或习惯，他们）",
+"preocupar"
+],
+"preocupado": ["to worry (past participle)",
+"使担心（分词，已经）",
+"preocupar"
+],
+"presentado": ["to present; to introduce (past participle)",
+"展示；介绍（分词，已经）",
+"presentar"
+],
+"preséntate": ["to present; to introduce (you, command)",
+"展示；介绍（命令式，你，后面连着 te）",
+"presentar"
+],
+"presta": ["to lend; to lend itself (prestarse) (he/she)",
+"借；容易……（prestarse）（现在时，他/她/您）",
+"prestar"
+],
+"prestamos": ["to lend; to lend itself (prestarse) (we; we, past)",
+"借；容易……（prestarse）（现在时，我们；过去时，一次性，我们）",
+"prestar"
+],
+"prestar": ["to lend; to lend itself (prestarse)",
+"借；容易……（prestarse）（原形）",
+"prestar"
+],
+"preste": ["to lend; to lend itself (prestarse) (I/he/she, subjunctive)",
+"借；容易……（prestarse）（虚拟式，我／他/她/您）",
+"prestar"
+],
+"presumo": ["to show off (I)",
+"炫耀（现在时，我）",
+"presumir"
+],
+"probando": ["to try; to taste (-ing form)",
+"尝试；品尝（进行式，正在）",
+"probar"
+],
+"procrastina": ["to procrastinate (he/she)",
+"拖延（现在时，他/她/您）",
+"procrastinar"
+],
+"prohibió": ["to forbid (he/she, past)",
+"禁止（过去时，一次性，他/她/您）",
+"prohibir"
+],
+"prométeme": ["to promise (you, command)",
+"保证；答应（命令式，你，后面连着 me）",
+"prometer"
+],
+"pronunciar": ["to pronounce",
+"发音（原形）",
+"pronunciar"
+],
+"propusiera": ["to suggest (I/he/she, past subjunctive)",
+"提议（虚拟式过去时，我／他/她/您）",
+"proponer"
+],
+"protesté": ["to protest (I, past)",
+"抗议（过去时，一次性，我）",
+"protestar"
+],
+"publicaron": ["to publish (they, past)",
+"发表（过去时，一次性，他们）",
+"publicar"
+],
+"publicó": ["to publish (he/she, past)",
+"发表（过去时，一次性，他/她/您）",
+"publicar"
+],
+"puedan": ["to can (they, subjunctive)",
+"能；可以（虚拟式，他们）",
+"poder"
+],
+"puesta": ["to put (past participle)",
+"放（分词，已经）",
+"poner"
+],
+"puestos": ["to put (past participle)",
+"放（分词，已经）",
+"poner"
+],
+"pulsado": ["to press (past participle)",
+"按（分词，已经）",
+"pulsar"
+],
+"pulsar": ["to press",
+"按（原形）",
+"pulsar"
+],
+"pusiste": ["to put (you, past)",
+"放（过去时，一次性，你）",
+"poner"
+],
+"quebró": ["to go bust (he/she, past)",
+"破产（过去时，一次性，他/她/您）",
+"quebrar"
+],
+"quedando": ["to stay; to be left; to arrange to meet (-ing form)",
+"留下；剩下；约见（进行式，正在）",
+"quedar"
+],
+"quedara": ["to stay; to be left; to arrange to meet (I/he/she, past subjunctive)",
+"留下；剩下；约见（虚拟式过去时，我／他/她/您）",
+"quedar"
+],
+"quédate": ["to stay; to be left; to arrange to meet (you, command)",
+"留下；剩下；约见（命令式，你，后面连着 te）",
+"quedar"
+],
+"quepamos": ["to fit (we, subjunctive)",
+"装得下（虚拟式，我们）",
+"caber"
+],
+"querido": ["to want; to love (past participle)",
+"想要；爱（分词，已经）",
+"querer"
+],
+"querrías": ["to want; to love (you, would)",
+"想要；爱（条件式，你）",
+"querer"
+],
+"quieras": ["to want; to love (you, subjunctive)",
+"想要；爱（虚拟式，你）",
+"querer"
+],
+"quise": ["to want; to love (I, past)",
+"想要；爱（过去时，一次性，我）",
+"querer"
+],
+"quisiera": ["to want; to love (I/he/she, past subjunctive)",
+"想要；爱（虚拟式过去时，我／他/她/您）",
+"querer"
+],
+"quitamos": ["to take away (we; we, past)",
+"拿走；去掉（现在时，我们；过去时，一次性，我们）",
+"quitar"
+],
+"quitando": ["to take away (-ing form)",
+"拿走；去掉（进行式，正在）",
+"quitar"
+],
+"quitarle": ["to take away",
+"拿走；去掉（后面连着 le）",
+"quitar"
+],
+"quiten": ["to take away (they, subjunctive)",
+"拿走；去掉（虚拟式，他们）",
+"quitar"
+],
+"quitó": ["to take away (he/she, past)",
+"拿走；去掉（过去时，一次性，他/她/您）",
+"quitar"
+],
+"reaccionar": ["to react",
+"反应（原形）",
+"reaccionar"
+],
+"rebajar": ["to lower",
+"降低（原形）",
+"rebajar"
+],
+"recibieron": ["to receive (they, past)",
+"收到（过去时，一次性，他们）",
+"recibir"
+],
+"recibirme": ["to receive",
+"收到（后面连着 me）",
+"recibir"
+],
+"reclamarlo": ["to claim; to complain",
+"要求；投诉（后面连着 lo）",
+"reclamar"
+],
+"recobra": ["to recover (he/she)",
+"恢复（现在时，他/她/您）",
+"recobrar"
+],
+"recogería": ["to pick up; to tidy (I/he/she, would)",
+"捡起；收拾（条件式，我／他/她/您）",
+"recoger"
+],
+"recogerla": ["to pick up; to tidy",
+"捡起；收拾（后面连着 la）",
+"recoger"
+],
+"recogerme": ["to pick up; to tidy",
+"捡起；收拾（后面连着 me）",
+"recoger"
+],
+"recomendaran": ["to recommend (they, past subjunctive)",
+"推荐（虚拟式过去时，他们）",
+"recomendar"
+],
+"reconcilian": ["to reconcile (they)",
+"使和好（现在时，他们）",
+"reconciliar"
+],
+"reconocen": ["to recognise; to admit (they)",
+"认出；承认（现在时，他们）",
+"reconocer"
+],
+"reconocerlo": ["to recognise; to admit",
+"认出；承认（后面连着 lo）",
+"reconocer"
+],
+"reconocí": ["to recognise; to admit (I, past)",
+"认出；承认（过去时，一次性，我）",
+"reconocer"
+],
+"reconozco": ["to recognise; to admit (I)",
+"认出；承认（现在时，我）",
+"reconocer"
+],
+"recordamos": ["to remember; to remind (we; we, past)",
+"记得；提醒（现在时，我们；过去时，一次性，我们）",
+"recordar"
+],
+"recordar": ["to remember; to remind",
+"记得；提醒（原形）",
+"recordar"
+],
+"recordara": ["to remember; to remind (I/he/she, past subjunctive)",
+"记得；提醒（虚拟式过去时，我／他/她/您）",
+"recordar"
+],
+"recordó": ["to remember; to remind (he/she, past)",
+"记得；提醒（过去时，一次性，他/她/您）",
+"recordar"
+],
+"recorre": ["to travel through (he/she)",
+"走遍（现在时，他/她/您）",
+"recorrer"
+],
+"recorrió": ["to travel through (he/she, past)",
+"走遍（过去时，一次性，他/她/您）",
+"recorrer"
+],
+"recortado": ["to cut out (past participle)",
+"剪下（分词，已经）",
+"recortar"
+],
+"rectificar": ["to correct",
+"更正（原形）",
+"rectificar"
+],
+"recuerdan": ["to remember; to remind (they)",
+"记得；提醒（现在时，他们）",
+"recordar"
+],
+"recuerdo": ["to remember; to remind (I)",
+"记得；提醒（现在时，我）",
+"recordar"
+],
+"recurrir": ["to resort to",
+"求助于（原形）",
+"recurrir"
+],
+"redacta": ["to write up (he/she)",
+"撰写（现在时，他/她/您）",
+"redactar"
+],
+"reducen": ["to reduce (they)",
+"减少（现在时，他们）",
+"reducir"
+],
+"reenviaros": ["to forward",
+"转发（后面连着 os）",
+"reenviar"
+],
+"reescribe": ["to rewrite (he/she)",
+"重写（现在时，他/她/您）",
+"reescribir"
+],
+"reescribirlo": ["to rewrite",
+"重写（后面连着 lo）",
+"reescribir"
+],
+"reescribo": ["to rewrite (I)",
+"重写（现在时，我）",
+"reescribir"
+],
+"reflejan": ["to reflect (they)",
+"反射（现在时，他们）",
+"reflejar"
+],
+"refuerza": ["to strengthen (he/she)",
+"加强（现在时，他/她/您）",
+"reforzar"
+],
+"regalando": ["to give (a present) (-ing form)",
+"赠送（进行式，正在）",
+"regalar"
+],
+"regalar": ["to give (a present)",
+"赠送（原形）",
+"regalar"
+],
+"regaña": ["to tell off (he/she)",
+"责骂（现在时，他/她/您）",
+"regañar"
+],
+"regatea": ["to haggle (he/she)",
+"讲价（现在时，他/她/您）",
+"regatear"
+],
+"regatear": ["to haggle",
+"讲价（原形）",
+"regatear"
+],
+"reíamos": ["to laugh (we, past, ongoing)",
+"笑（过去时，持续或习惯，我们）",
+"reír"
+],
+"reírse": ["to laugh",
+"笑（后面连着 se）",
+"reír"
+],
+"remover": ["to stir; to turn over",
+"翻动（原形）",
+"remover"
+],
+"rendido": ["to give up (past participle)",
+"放弃；投降（分词，已经）",
+"rendir"
+],
+"renunciar": ["to give up",
+"放弃（原形）",
+"renunciar"
+],
+"repara": ["to repair; to notice (he/she)",
+"修理；注意到（现在时，他/她/您）",
+"reparar"
+],
+"reparar": ["to repair; to notice",
+"修理；注意到（原形）",
+"reparar"
+],
+"reparé": ["to repair; to notice (I, past)",
+"修理；注意到（过去时，一次性，我）",
+"reparar"
+],
+"reparto": ["to share out (I)",
+"分配（现在时，我）",
+"repartir"
+],
+"repetirlos": ["to repeat",
+"重复（后面连着 los）",
+"repetir"
+],
+"repetirse": ["to repeat",
+"重复（后面连着 se）",
+"repetir"
+],
+"replantearan": ["to reconsider (they, past subjunctive)",
+"重新考虑（虚拟式过去时，他们）",
+"replantear"
+],
+"reproduce": ["to play back (he/she)",
+"播放（现在时，他/她/您）",
+"reproducir"
+],
+"reservas": ["to reserve; to book (you)",
+"保留；预订（现在时，你）",
+"reservar"
+],
+"respetan": ["to respect (they)",
+"尊重（现在时，他们）",
+"respetar"
+],
+"responder": ["to answer",
+"回答（原形）",
+"responder"
+],
+"restriegues": ["to rub in (you, subjunctive)",
+"揉搓；往伤口撒盐（虚拟式，你）",
+"restregar"
+],
+"resultaron": ["to turn out (they, past)",
+"结果是；显得（过去时，一次性，他们）",
+"resultar"
+],
+"retire": ["to take back (I/he/she, subjunctive)",
+"收回（虚拟式，我／他/她/您）",
+"retirar"
+],
+"retoca": ["to touch up (he/she)",
+"修改（现在时，他/她/您）",
+"retocar"
+],
+"reunido": ["to gather; to be in a meeting (past participle)",
+"聚集；开会（分词，已经）",
+"reunir"
+],
+"revela": ["to reveal (he/she)",
+"揭示（现在时，他/她/您）",
+"revelar"
+],
+"revisar": ["to check",
+"检查（原形）",
+"revisar"
+],
+"revisé": ["to check (I, past)",
+"检查（过去时，一次性，我）",
+"revisar"
+],
+"ríe": ["to laugh (he/she)",
+"笑（现在时，他/她/您）",
+"reír"
+],
+"ríen": ["to laugh (they)",
+"笑（现在时，他们）",
+"reír"
+],
+"ríete": ["to laugh (you, command)",
+"笑（命令式，你，后面连着 te）",
+"reír"
+],
+"robarte": ["to steal",
+"偷（后面连着 te）",
+"robar"
+],
+"rodearse": ["to go round; to surround",
+"绕过；围绕（后面连着 se）",
+"rodear"
+],
+"rogaban": ["to beg (they, past, ongoing)",
+"恳求（过去时，持续或习惯，他们）",
+"rogar"
+],
+"rompa": ["to break (I/he/she, subjunctive)",
+"打破；弄坏（虚拟式，我／他/她/您）",
+"romper"
+],
+"ronda": ["to go round; to be about (he/she)",
+"萦绕；大约（现在时，他/她/您）",
+"rondar"
+],
+"rondaba": ["to go round; to be about (I/he/she, past, ongoing)",
+"萦绕；大约（过去时，持续或习惯，我／他/她/您）",
+"rondar"
+],
+"ruego": ["to beg (I)",
+"恳求（现在时，我）",
+"rogar"
+],
+"saber": ["to know",
+"知道；会（原形）",
+"saber"
+],
+"saberse": ["to know",
+"知道；会（后面连着 se）",
+"saber"
+],
+"sabíamos": ["to know (we, past, ongoing)",
+"知道；会（过去时，持续或习惯，我们）",
+"saber"
+],
+"sabría": ["to know (I/he/she, would)",
+"知道；会（条件式，我／他/她/您）",
+"saber"
+],
+"sabríamos": ["to know (we, would)",
+"知道；会（条件式，我们）",
+"saber"
+],
+"sacáis": ["to take out (you all)",
+"拿出（现在时，你们）",
+"sacar"
+],
+"sacarlo": ["to take out",
+"拿出（后面连着 lo）",
+"sacar"
+],
+"sacaron": ["to take out (they, past)",
+"拿出（过去时，一次性，他们）",
+"sacar"
+],
+"saldemos": ["to settle (we, subjunctive)",
+"结清（虚拟式，我们）",
+"saldar"
+],
+"salidas": ["to go out; to turn out (past participle)",
+"出去；结果（分词，已经）",
+"salir"
+],
+"saltado": ["to jump (past participle)",
+"跳（分词，已经）",
+"saltar"
+],
+"salto": ["to jump (I)",
+"跳（现在时，我）",
+"saltar"
+],
+"saludar": ["to greet",
+"打招呼（原形）",
+"saludar"
+],
+"salvaron": ["to save (they, past)",
+"救（过去时，一次性，他们）",
+"salvar"
+],
+"salvo": ["to save (I)",
+"救（现在时，我）",
+"salvar"
+],
+"sean": ["to be (they, subjunctive)",
+"是（虚拟式，他们）",
+"ser"
+],
+"seca": ["to dry (he/she)",
+"弄干；枯萎（现在时，他/她/您）",
+"secar"
+],
+"seguidas": ["to follow; to continue (past participle)",
+"跟着；继续（分词，已经）",
+"seguir"
+],
+"sentado": ["to sit; to suit (past participle)",
+"坐；（感觉）合适（分词，已经）",
+"sentar"
+],
+"sentía": ["to feel; to be sorry (I/he/she, past, ongoing)",
+"感觉；遗憾（过去时，持续或习惯，我／他/她/您）",
+"sentir"
+],
+"sentimos": ["to feel; to be sorry (we; we, past)",
+"感觉；遗憾（现在时，我们；过去时，一次性，我们）",
+"sentir"
+],
+"sentir": ["to feel; to be sorry",
+"感觉；遗憾（原形）",
+"sentir"
+],
+"sentirnos": ["to feel; to be sorry",
+"感觉；遗憾（后面连着 nos）",
+"sentir"
+],
+"señales": ["to point to (you, subjunctive)",
+"指向（虚拟式，你）",
+"señalar"
+],
+"señaló": ["to point to (he/she, past)",
+"指向（过去时，一次性，他/她/您）",
+"señalar"
+],
+"separa": ["to separate (he/she)",
+"分开（现在时，他/她/您）",
+"separar"
+],
+"separando": ["to separate (-ing form)",
+"分开（进行式，正在）",
+"separar"
+],
+"sepas": ["to know (you, subjunctive)",
+"知道；会（虚拟式，你）",
+"saber"
+],
+"servido": ["to serve; to be useful (past participle)",
+"服务；有用（分词，已经）",
+"servir"
+],
+"siente": ["to sit; to suit (I/he/she, subjunctive)",
+"坐；（感觉）合适（虚拟式，我／他/她/您）",
+"sentar"
+],
+"sientes": ["to sit; to suit (you, subjunctive)",
+"坐；（感觉）合适（虚拟式，你）",
+"sentar"
+],
+"sigo": ["to follow; to continue (I)",
+"跟着；继续（现在时，我）",
+"seguir"
+],
+"sigues": ["to follow; to continue (you)",
+"跟着；继续（现在时，你）",
+"seguir"
+],
+"silbar": ["to whistle",
+"吹口哨（原形）",
+"silbar"
+],
+"sintió": ["to feel; to be sorry (he/she, past)",
+"感觉；遗憾（过去时，一次性，他/她/您）",
+"sentir"
+],
+"sirva": ["to serve; to be useful (I/he/she, subjunctive)",
+"服务；有用（虚拟式，我／他/她/您）",
+"servir"
+],
+"sobrevivió": ["to survive (he/she, past)",
+"存活（过去时，一次性，他/她/您）",
+"sobrevivir"
+],
+"solemos": ["usually (do) (we)",
+"通常；常常（现在时，我们）",
+"soler"
+],
+"soltar": ["to let go; to release",
+"放开；放出（原形）",
+"soltar"
+],
+"soñando": ["to dream (-ing form)",
+"做梦（进行式，正在）",
+"soñar"
+],
+"soportado": ["to bear (past participle)",
+"忍受（分词，已经）",
+"soportar"
+],
+"sorprendería": ["to surprise (I/he/she, would)",
+"使惊讶（条件式，我／他/她/您）",
+"sorprender"
+],
+"sorprendí": ["to surprise (I, past)",
+"使惊讶（过去时，一次性，我）",
+"sorprender"
+],
+"sospechamos": ["to suspect (we; we, past)",
+"怀疑（现在时，我们；过去时，一次性，我们）",
+"sospechar"
+],
+"sospechar": ["to suspect",
+"怀疑（原形）",
+"sospechar"
+],
+"sostenga": ["to maintain; to hold (I/he/she, subjunctive)",
+"主张；支撑（虚拟式，我／他/她/您）",
+"sostener"
+],
+"sostienen": ["to maintain; to hold (they)",
+"主张；支撑（现在时，他们）",
+"sostener"
+],
+"subí": ["to go up; to upload (I, past)",
+"上去；上传（过去时，一次性，我）",
+"subir"
+],
+"subirías": ["to go up; to upload (you, would)",
+"上去；上传（条件式，你）",
+"subir"
+],
+"subirla": ["to go up; to upload",
+"上去；上传（后面连着 la）",
+"subir"
+],
+"subo": ["to go up; to upload (I)",
+"上去；上传（现在时，我）",
+"subir"
+],
+"suelta": ["to let go; to release (he/she)",
+"放开；放出（现在时，他/她/您）",
+"soltar"
+],
+"sueltas": ["to let go; to release (you)",
+"放开；放出（现在时，你）",
+"soltar"
+],
+"sueñas": ["to dream (you)",
+"做梦（现在时，你）",
+"soñar"
+],
+"sugiere": ["to suggest (he/she)",
+"让人想到；建议（现在时，他/她/您）",
+"sugerir"
+],
+"sugirió": ["to suggest (he/she, past)",
+"让人想到；建议（过去时，一次性，他/她/您）",
+"sugerir"
+],
+"sujetara": ["to hold (I/he/she, past subjunctive)",
+"抓住；管住（虚拟式过去时，我／他/她/您）",
+"sujetar"
+],
+"sulfures": ["to get worked up (you, subjunctive)",
+"上火（虚拟式，你）",
+"sulfurar"
+],
+"supieran": ["to know (they, past subjunctive)",
+"知道；会（虚拟式过去时，他们）",
+"saber"
+],
+"supieras": ["to know (you, past subjunctive)",
+"知道；会（虚拟式过去时，你）",
+"saber"
+],
+"suplica": ["to beg (he/she)",
+"哀求（现在时，他/她/您）",
+"suplicar"
+],
+"suplicarles": ["to beg",
+"哀求（后面连着 les）",
+"suplicar"
+],
+"supones": ["to suppose (you)",
+"假定（现在时，你）",
+"suponer"
+],
+"suponía": ["to suppose (I/he/she, past, ongoing)",
+"假定（过去时，持续或习惯，我／他/她/您）",
+"suponer"
+],
+"surcada": ["to furrow (past participle)",
+"布满沟壑（分词，已经）",
+"surcar"
+],
+"suspirar": ["to sigh",
+"叹气（原形）",
+"suspirar"
+],
+"sustituirla": ["to replace",
+"代替（后面连着 la）",
+"sustituir"
+],
+"tachada": ["to cross out (past participle)",
+"划掉（分词，已经）",
+"tachar"
+],
+"tanteado": ["to test; to sound out (past participle)",
+"试探（分词，已经）",
+"tantear"
+],
+"tantear": ["to test; to sound out",
+"试探（原形）",
+"tantear"
+],
+"tapamos": ["to cover (we; we, past)",
+"遮住（现在时，我们；过去时，一次性，我们）",
+"tapar"
+],
+"tapas": ["to cover (you)",
+"遮住（现在时，你）",
+"tapar"
+],
+"tejió": ["to weave (he/she, past)",
+"编织（过去时，一次性，他/她/您）",
+"tejer"
+],
+"temo": ["to fear (I)",
+"害怕（现在时，我）",
+"temer"
+],
+"ten": ["to have (you, command)",
+"有（命令式，你）",
+"tener"
+],
+"tenerme": ["to have",
+"有（后面连着 me）",
+"tener"
+],
+"tenido": ["to have (past participle)",
+"有（分词，已经）",
+"tener"
+],
+"termines": ["to finish (you, subjunctive)",
+"结束（虚拟式，你）",
+"terminar"
+],
+"tiran": ["to throw; to dive (they)",
+"扔；扑倒（现在时，他们）",
+"tirar"
+],
+"titulaba": ["to be titled (I/he/she, past, ongoing)",
+"题为（过去时，持续或习惯，我／他/她/您）",
+"titular"
+],
+"titularía": ["to be titled (I/he/she, would)",
+"题为（条件式，我／他/她/您）",
+"titular"
+],
+"tocaba": ["to touch; to play; to be one's turn (I/he/she, past, ongoing)",
+"碰；弹奏；轮到（过去时，持续或习惯，我／他/她/您）",
+"tocar"
+],
+"tocaras": ["to touch; to play; to be one's turn (you, past subjunctive)",
+"碰；弹奏；轮到（虚拟式过去时，你）",
+"tocar"
+],
+"tomabas": ["to take; to have (food) (you, past, ongoing)",
+"拿；吃，喝（过去时，持续或习惯，你）",
+"tomar"
+],
+"tomada": ["to take; to have (food) (past participle)",
+"拿；吃，喝（分词，已经）",
+"tomar"
+],
+"toque": ["to touch; to play; to be one's turn (I/he/she, subjunctive)",
+"碰；弹奏；轮到（虚拟式，我／他/她/您）",
+"tocar"
+],
+"toquen": ["to touch; to play; to be one's turn (they, subjunctive)",
+"碰；弹奏；轮到（虚拟式，他们）",
+"tocar"
+],
+"traduce": ["to translate (he/she)",
+"翻译（现在时，他/她/您）",
+"traducir"
+],
+"traducido": ["to translate (past participle)",
+"翻译（分词，已经）",
+"traducir"
+],
+"traducirías": ["to translate (you, would)",
+"翻译（条件式，你）",
+"traducir"
+],
+"tragárselo": ["to swallow",
+"吞下（后面连着 se lo）",
+"tragar"
+],
+"trago": ["to swallow (I)",
+"吞下（现在时，我）",
+"tragar"
+],
+"tramite": ["to process (I/he/she, subjunctive)",
+"办理（虚拟式，我／他/她/您）",
+"tramitar"
+],
+"tratarlo": ["to treat; to try",
+"对待；讲的是（后面连着 lo）",
+"tratar"
+],
+"tratarse": ["to treat; to try",
+"对待；讲的是（后面连着 se）",
+"tratar"
+],
+"tuvierais": ["to have (you all, past subjunctive)",
+"有（虚拟式过去时，你们）",
+"tener"
+],
+"une": ["to join (he/she)",
+"连接（现在时，他/她/您）",
+"unir"
+],
+"usadla": ["to use (you all, command)",
+"用（命令式，你们，后面连着 la）",
+"usar"
+],
+"usado": ["to use (past participle)",
+"用（分词，已经）",
+"usar"
+],
+"vaciar": ["to empty",
+"清空（原形）",
+"vaciar"
+],
+"vacuna": ["to vaccinate (he/she)",
+"接种疫苗（现在时，他/她/您）",
+"vacunar"
+],
+"vacunadas": ["to vaccinate (past participle)",
+"接种疫苗（分词，已经）",
+"vacunar"
+],
+"valen": ["to be worth (they)",
+"值（现在时，他们）",
+"valer"
+],
+"valía": ["to be worth (I/he/she, past, ongoing)",
+"值（过去时，持续或习惯，我／他/她/您）",
+"valer"
+],
+"valiera": ["to be worth (I/he/she, past subjunctive)",
+"值（虚拟式过去时，我／他/她/您）",
+"valer"
+],
+"vayan": ["to go (they, subjunctive)",
+"去（虚拟式，他们）",
+"ir"
+],
+"vea": ["to see (I/he/she, subjunctive)",
+"看见（虚拟式，我／他/她/您）",
+"ver"
+],
+"vean": ["to see (they, subjunctive)",
+"看见（虚拟式，他们）",
+"ver"
+],
+"vende": ["to sell (he/she)",
+"卖（现在时，他/她/您）",
+"vender"
+],
+"verlas": ["to see",
+"看见（后面连着 las）",
+"ver"
+],
+"verle": ["to see",
+"看见（后面连着 le）",
+"ver"
+],
+"verme": ["to see",
+"看见（后面连着 me）",
+"ver"
+],
+"vete": ["to go (you, command)",
+"去（命令式，你，后面连着 te）",
+"ir"
+],
+"viajamos": ["to travel (we; we, past)",
+"旅行（现在时，我们；过去时，一次性，我们）",
+"viajar"
+],
+"viera": ["to see (I/he/she, past subjunctive)",
+"看见（虚拟式过去时，我／他/她/您）",
+"ver"
+],
+"viniendo": ["to come (-ing form)",
+"来（进行式，正在）",
+"venir"
+],
+"volverá": ["to return; to become (he/she, will)",
+"回来；变得（将来时，他/她/您）",
+"volver"
+],
+"volverías": ["to return; to become (you, would)",
+"回来；变得（条件式，你）",
+"volver"
+],
+"volverme": ["to return; to become",
+"回来；变得（后面连着 me）",
+"volver"
+],
+"volvía": ["to return; to become (I/he/she, past, ongoing)",
+"回来；变得（过去时，持续或习惯，我／他/她/您）",
+"volver"
+],
+"vuelto": ["to return; to become (past participle)",
+"回来；变得（分词，已经）",
+"volver"
+],
+"vuelvo": ["to return; to become (I)",
+"回来；变得（现在时，我）",
+"volver"
+],
+"zanjó": ["to settle (he/she, past)",
+"一锤定音（过去时，一次性，他/她/您）",
+"zanjar"
+],
+"zarpó": ["to set sail (he/she, past)",
+"启航（过去时，一次性，他/她/您）",
+"zarpar"
+],
+"absurda": ["absurd",
+"荒唐的（阴性）",
+"absurdo"
+],
+"accidentes": ["accident",
+"意外，事故（复数）",
+"accidente"
+],
+"acueductos": ["aqueduct",
+"引水渠（复数）",
+"acueducto"
+],
+"ajena": ["someone else's",
+"别人的（阴性）",
+"ajeno"
+],
+"ajenas": ["someone else's",
+"别人的（阴性复数）",
+"ajeno"
+],
+"ancianos": ["old man",
+"老人（复数）",
+"anciano"
+],
+"anteriores": ["previous",
+"前一个（复数）",
+"anterior"
+],
+"anuncios": ["advert",
+"广告（复数）",
+"anuncio"
+],
+"argumentos": ["argument",
+"论据，理由（复数）",
+"argumento"
+],
+"arpones": ["harpoon",
+"鱼叉（复数）",
+"arpón"
+],
+"artes": ["art",
+"艺术（复数）",
+"arte"
+],
+"asombrosa": ["astonishing",
+"惊人的（阴性）",
+"asombroso"
+],
+"ausencias": ["absence",
+"缺少，不在（复数）",
+"ausencia"
+],
+"aventuras": ["adventure",
+"冒险（复数）",
+"aventura"
+],
+"babilonios": ["Babylonian",
+"巴比伦人（复数）",
+"babilonio"
+],
+"bajísima": ["very low",
+"极低的（阴性）",
+"bajísimo"
+],
+"baldosas": ["tile",
+"瓷砖（复数）",
+"baldosa"
+],
+"bandos": ["side, faction",
+"一派（复数）",
+"bando"
+],
+"banqueros": ["banker",
+"银行家（复数）",
+"banquero"
+],
+"barrancos": ["ravine",
+"深谷（复数）",
+"barranco"
+],
+"bisontes": ["bison",
+"野牛（复数）",
+"bisonte"
+],
+"bocinas": ["horn",
+"喇叭（复数）",
+"bocina"
+],
+"bodas": ["wedding",
+"婚礼（复数）",
+"boda"
+],
+"breves": ["short",
+"简短的（复数）",
+"breve"
+],
+"bromistas": ["joker; playful",
+"爱开玩笑的（复数）",
+"bromista"
+],
+"buceadores": ["diver",
+"潜水员（复数）",
+"buceador"
+],
+"bueyes": ["ox",
+"牛（复数）",
+"buey"
+],
+"bulos": ["hoax",
+"假消息（复数）",
+"bulo"
+],
+"caballerías": ["chivalry (novelas de caballerías)",
+"骑士（小说）（复数）",
+"caballería"
+],
+"cabezas": ["head",
+"头（复数）",
+"cabeza"
+],
+"cabos": ["end; loose end (atar cabos)",
+"线头（atar cabos：串起线索）（复数）",
+"cabo"
+],
+"cabras": ["goat",
+"山羊（复数）",
+"cabra"
+],
+"cajones": ["drawer",
+"抽屉（复数）",
+"cajón"
+],
+"calientes": ["hot",
+"热的（复数）",
+"caliente"
+],
+"camareros": ["waiter",
+"服务员（复数）",
+"camarero"
+],
+"canales": ["channel",
+"频道（复数）",
+"canal"
+],
+"canaria": ["Canary (from the Canary Islands)",
+"加那利的（阴性）",
+"canario"
+],
+"cañones": ["cannon",
+"大炮（复数）",
+"cañón"
+],
+"carteles": ["poster, sign",
+"海报，牌子（复数）",
+"cartel"
+],
+"cartógrafos": ["mapmaker",
+"制图师（复数）",
+"cartógrafo"
+],
+"cascos": ["helmet; headphones (cascos)",
+"头盔；耳机（cascos）（复数）",
+"casco"
+],
+"casos": ["case",
+"情况（复数）",
+"caso"
+],
+"células": ["cell",
+"细胞（复数）",
+"célula"
+],
+"ceros": ["zero",
+"零（复数）",
+"cero"
+],
+"chavales": ["kid",
+"小孩，年轻人（复数）",
+"chaval"
+],
+"chinos": ["Chinese",
+"中国的（复数）",
+"chino"
+],
+"cicatrices": ["scar",
+"疤（复数）",
+"cicatriz"
+],
+"ciega": ["blind (a ciegas: blindly)",
+"瞎的（a ciegas：摸黑）（阴性）",
+"ciego"
+],
+"ciegas": ["blind (a ciegas: blindly)",
+"瞎的（a ciegas：摸黑）（阴性复数）",
+"ciego"
+],
+"ciertas": ["true; certain",
+"真的；某个（阴性）（复数）",
+"cierto"
+],
+"cigüeñas": ["stork",
+"白鹳（复数）",
+"cigüeña"
+],
+"codos": ["elbow (hablar por los codos: talk non-stop)",
+"胳膊肘（hablar por los codos：话多）（复数）",
+"codo"
+],
+"comerciantes": ["merchant",
+"商人（复数）",
+"comerciante"
+],
+"comienzos": ["beginning",
+"开始（复数）",
+"comienzo"
+],
+"conclusiones": ["conclusion",
+"结论（复数）",
+"conclusión"
+],
+"condiciones": ["condition",
+"条件（复数）",
+"condición"
+],
+"consonantes": ["consonant",
+"辅音（复数）",
+"consonante"
+],
+"conspiranoicas": ["conspiracy-minded",
+"阴谋论的（阴性复数）",
+"conspiranoico"
+],
+"continua": ["continuous",
+"连续的（阴性）",
+"continuo"
+],
+"contraria": ["opposite",
+"相反的（阴性）",
+"contrario"
+],
+"contraseñas": ["password",
+"密码（复数）",
+"contraseña"
+],
+"convencidos": ["convinced",
+"确信的（复数）",
+"convencido"
+],
+"conversaciones": ["conversation",
+"谈话（复数）",
+"conversación"
+],
+"cortinas": ["curtain",
+"帘子，幕布（复数）",
+"cortina"
+],
+"creativos": ["creative",
+"有创意的（复数）",
+"creativo"
+],
+"críticos": ["critic",
+"批评者（复数）",
+"crítico"
+],
+"cuentos": ["story, tale",
+"故事（复数）",
+"cuento"
+],
+"cuerdos": ["sane",
+"神志清醒的（复数）",
+"cuerdo"
+],
+"cuevas": ["cave",
+"洞窟（复数）",
+"cueva"
+],
+"culpables": ["guilty; culprit",
+"有错的；肇事者（复数）",
+"culpable"
+],
+"cuya": ["whose",
+"……的（关系词）（阴性）",
+"cuyo"
+],
+"datos": ["fact, data",
+"数据（复数）",
+"dato"
+],
+"décimas": ["tenth of a point",
+"零点一分（复数）",
+"décima"
+],
+"defectos": ["flaw",
+"缺点（复数）",
+"defecto"
+],
+"demasiada": ["too, too much",
+"太，太多（阴性）",
+"demasiado"
+],
+"dentada": ["toothed",
+"有齿的（阴性）",
+"dentado"
+],
+"descendientes": ["descendant",
+"后代（复数）",
+"descendiente"
+],
+"desconocidos": ["stranger",
+"陌生人（复数）",
+"desconocido"
+],
+"detalles": ["detail; kind gesture",
+"细节；体贴（复数）",
+"detalle"
+],
+"digna": ["worthy",
+"值得的（阴性）",
+"digno"
+],
+"directora": ["director, head",
+"主任，馆长，导演（阴性）",
+"director"
+],
+"distinta": ["different",
+"不一样的（阴性）",
+"distinto"
+],
+"diversas": ["various",
+"各种各样的（阴性复数）",
+"diverso"
+],
+"dueña": ["owner",
+"主人（阴性）",
+"dueño"
+],
+"duros": ["hard; old five-peseta coin",
+"硬的，严厉的；旧硬币（复数）",
+"duro"
+],
+"eclipses": ["eclipse",
+"日食，月食（复数）",
+"eclipse"
+],
+"empresas": ["company",
+"公司（复数）",
+"empresa"
+],
+"enfermeras": ["nurse",
+"护士（复数）",
+"enfermera"
+],
+"engranajes": ["gear",
+"齿轮（复数）",
+"engranaje"
+],
+"eñes": ["the letter ñ",
+"字母 ñ（复数）",
+"eñe"
+],
+"escaleras": ["stairs",
+"楼梯（复数）",
+"escalera"
+],
+"escalofríos": ["shiver",
+"哆嗦（复数）",
+"escalofrío"
+],
+"escalones": ["step",
+"台阶（复数）",
+"escalón"
+],
+"escuelas": ["school",
+"学校（复数）",
+"escuela"
+],
+"esculturas": ["sculpture",
+"雕像（复数）",
+"escultura"
+],
+"espacios": ["space",
+"空间；一段时间（复数）",
+"espacio"
+],
+"especies": ["species; kind",
+"物种；种类（复数）",
+"especie"
+],
+"espectáculos": ["show",
+"表演（复数）",
+"espectáculo"
+],
+"estaciones": ["station; season",
+"车站；季节（复数）",
+"estación"
+],
+"estafadores": ["swindler",
+"骗子（复数）",
+"estafador"
+],
+"estanterías": ["bookcase",
+"书架（复数）",
+"estantería"
+],
+"estupenda": ["great",
+"极好的（阴性）",
+"estupendo"
+],
+"fáciles": ["easy",
+"容易的（复数）",
+"fácil"
+],
+"farmacéutica": ["pharmacist",
+"药剂师（阴性）",
+"farmacéutico"
+],
+"fechas": ["date",
+"日期（复数）",
+"fecha"
+],
+"filtros": ["filter",
+"滤镜（复数）",
+"filtro"
+],
+"finos": ["fine",
+"精细的（复数）",
+"fino"
+],
+"folios": ["sheet of paper",
+"一页纸（复数）",
+"folio"
+],
+"fuerzas": ["strength",
+"力气（复数）",
+"fuerza"
+],
+"garabatos": ["scrawl",
+"乱涂乱画（复数）",
+"garabato"
+],
+"gargantas": ["throat",
+"喉咙（复数）",
+"garganta"
+],
+"gastos": ["expense",
+"费用（复数）",
+"gasto"
+],
+"golondrinas": ["swallow",
+"燕子（复数）",
+"golondrina"
+],
+"gorilas": ["gorilla",
+"大猩猩（复数）",
+"gorila"
+],
+"grados": ["degree",
+"度（复数）",
+"grado"
+],
+"graves": ["serious",
+"严重的（复数）",
+"grave"
+],
+"griegos": ["Greek",
+"希腊的（复数）",
+"griego"
+],
+"guardias": ["guard, duty",
+"值班；警察（复数）",
+"guardia"
+],
+"habitantes": ["inhabitant",
+"居民（复数）",
+"habitante"
+],
+"hablantes": ["speaker",
+"说话人（复数）",
+"hablante"
+],
+"helados": ["ice cream",
+"冰淇淋（复数）",
+"helado"
+],
+"hermosas": ["beautiful",
+"美丽的（阴性复数）",
+"hermoso"
+],
+"hija": ["son",
+"儿子（阴性）",
+"hijo"
+],
+"homologadas": ["certified",
+"认证合格的（阴性复数）",
+"homologado"
+],
+"huecos": ["gap",
+"空位（复数）",
+"hueco"
+],
+"huérfanos": ["orphan",
+"孤儿（复数）",
+"huérfano"
+],
+"imágenes": ["image",
+"图像（复数）",
+"imagen"
+],
+"imaginarias": ["imaginary",
+"想象的（阴性复数）",
+"imaginario"
+],
+"incendios": ["fire",
+"火灾（复数）",
+"incendio"
+],
+"incómoda": ["uncomfortable",
+"不自在的（阴性）",
+"incómodo"
+],
+"incompleta": ["incomplete",
+"不完整的（阴性）",
+"incompleto"
+],
+"independientes": ["independent",
+"独立的（复数）",
+"independiente"
+],
+"infinita": ["infinite",
+"无限的（阴性）",
+"infinito"
+],
+"infinitas": ["infinite",
+"无限的（阴性复数）",
+"infinito"
+],
+"ingeniosa": ["ingenious",
+"巧妙的（阴性）",
+"ingenioso"
+],
+"injusta": ["unfair",
+"不公平的（阴性）",
+"injusto"
+],
+"intacta": ["intact",
+"完好的（阴性）",
+"intacto"
+],
+"intenciones": ["intention",
+"用意（复数）",
+"intención"
+],
+"inútiles": ["useless",
+"没用的（复数）",
+"inútil"
+],
+"investigadores": ["researcher",
+"研究人员（复数）",
+"investigador"
+],
+"justos": ["fair; just",
+"公平的；正好（复数）",
+"justo"
+],
+"labios": ["lip",
+"嘴唇（复数）",
+"labio"
+],
+"lágrimas": ["tear",
+"眼泪（复数）",
+"lágrima"
+],
+"largos": ["long",
+"长的（复数）",
+"largo"
+],
+"latas": ["tin",
+"罐头（复数）",
+"lata"
+],
+"lecturas": ["reading",
+"阅读（复数）",
+"lectura"
+],
+"letras": ["letter; lyrics; handwriting",
+"字母；歌词；字迹（复数）",
+"letra"
+],
+"licencias": ["licence, liberty",
+"自由发挥（复数）",
+"licencia"
+],
+"límites": ["limit",
+"界限，局限（复数）",
+"límite"
+],
+"lingüistas": ["linguist",
+"语言学家（复数）",
+"lingüista"
+],
+"llenas": ["full",
+"满的（复数）",
+"lleno"
+],
+"lomos": ["spine (of a book)",
+"书脊（复数）",
+"lomo"
+],
+"magnífica": ["magnificent",
+"极好的（阴性）",
+"magnífico"
+],
+"malas": ["bad",
+"坏的（复数）",
+"malo"
+],
+"marinera": ["sailor; (tela marinera) something else",
+"水手；（tela marinera）不得了（阴性）",
+"marinero"
+],
+"marineros": ["sailor; (tela marinera) something else",
+"水手；（tela marinera）不得了（复数）",
+"marinero"
+],
+"matices": ["nuance",
+"细微差别（复数）",
+"matiz"
+],
+"memorias": ["memory",
+"记忆；回忆录（复数）",
+"memoria"
+],
+"mentiras": ["lie",
+"谎话（复数）",
+"mentira"
+],
+"menuda": ["tiny; (a menudo) often",
+"娇小的；（a menudo）经常（阴性）",
+"menudo"
+],
+"meses": ["month",
+"月（复数）",
+"mes"
+],
+"mismas": ["same",
+"一样的（复数）",
+"mismo"
+],
+"mismos": ["same",
+"一样的（复数）",
+"mismo"
+],
+"misteriosas": ["mysterious",
+"神秘的（阴性复数）",
+"misterioso"
+],
+"momentos": ["moment",
+"时刻（复数）",
+"momento"
+],
+"montones": ["pile",
+"一堆（复数）",
+"montón"
+],
+"mudanzas": ["move (of house)",
+"搬家（复数）",
+"mudanza"
+],
+"murmullos": ["murmur",
+"嘀咕声（复数）",
+"murmullo"
+],
+"museos": ["museum",
+"博物馆（复数）",
+"museo"
+],
+"negativa": ["negative",
+"否定的（阴性）",
+"negativo"
+],
+"nerviosa": ["nervous",
+"紧张的（阴性）",
+"nervioso"
+],
+"nocturnas": ["night",
+"夜间的（阴性复数）",
+"nocturno"
+],
+"normales": ["normal",
+"正常的（复数）",
+"normal"
+],
+"noticias": ["news",
+"新闻（复数）",
+"noticia"
+],
+"novelas": ["novel",
+"小说（复数）",
+"novela"
+],
+"objetos": ["object",
+"东西（复数）",
+"objeto"
+],
+"ofertas": ["offer",
+"优惠，提议（复数）",
+"oferta"
+],
+"olivos": ["olive tree",
+"橄榄树（复数）",
+"olivo"
+],
+"osos": ["bear",
+"熊（复数）",
+"oso"
+],
+"oxidadas": ["rusty",
+"生锈的（阴性复数）",
+"oxidado"
+],
+"oyentes": ["listener",
+"听众（复数）",
+"oyente"
+],
+"pálida": ["pale",
+"苍白的（阴性）",
+"pálido"
+],
+"paños": ["cloth",
+"布（复数）",
+"paño"
+],
+"participantes": ["participant",
+"参与者（复数）",
+"participante"
+],
+"patadas": ["kick",
+"一脚（复数）",
+"patada"
+],
+"pausas": ["pause",
+"停顿（复数）",
+"pausa"
+],
+"pecadores": ["sinner",
+"罪人（复数）",
+"pecador"
+],
+"pensamientos": ["thought",
+"想法（复数）",
+"pensamiento"
+],
+"pescadores": ["fisherman",
+"渔民（复数）",
+"pescador"
+],
+"pintarrajeada": ["scribbled on",
+"被乱涂的（阴性）",
+"pintarrajeado"
+],
+"pisos": ["flat; floor",
+"公寓；楼层（复数）",
+"piso"
+],
+"plana": ["flat",
+"平的（阴性）",
+"plano"
+],
+"polares": ["polar",
+"极地的（复数）",
+"polar"
+],
+"prejuicios": ["prejudice",
+"偏见（复数）",
+"prejuicio"
+],
+"premios": ["prize",
+"奖（复数）",
+"premio"
+],
+"propias": ["own",
+"自己的（阴性）（复数）",
+"propio"
+],
+"prudentes": ["cautious",
+"谨慎的（复数）",
+"prudente"
+],
+"psicólogos": ["psychologist",
+"心理学家（复数）",
+"psicólogo"
+],
+"públicos": ["public; audience",
+"公共的；观众（复数）",
+"público"
+],
+"puertas": ["door",
+"门（复数）",
+"puerta"
+],
+"quinta": ["fifth",
+"第五（阴性）",
+"quinto"
+],
+"redes": ["net, network",
+"网（复数）",
+"red"
+],
+"remedios": ["remedy",
+"办法（复数）",
+"remedio"
+],
+"reseñas": ["review",
+"评价（复数）",
+"reseña"
+],
+"respetos": ["respect",
+"尊重（复数）",
+"respeto"
+],
+"reuniones": ["meeting",
+"会议（复数）",
+"reunión"
+],
+"ridícula": ["ridiculous (quedar en ridículo: look a fool)",
+"可笑的（quedar en ridículo：出丑）（阴性）",
+"ridículo"
+],
+"rodeos": ["detour (andarse con rodeos: beat about the bush)",
+"绕弯（复数）",
+"rodeo"
+],
+"romanos": ["Roman",
+"罗马的（复数）",
+"romano"
+],
+"ruedas": ["wheel",
+"轮子（复数）",
+"rueda"
+],
+"rueditas": ["little wheel",
+"小轮子（复数）",
+"ruedita"
+],
+"rumbos": ["course, bearing",
+"航向（复数）",
+"rumbo"
+],
+"sabios": ["wise person",
+"有智慧的人（复数）",
+"sabio"
+],
+"santas": ["holy; saint",
+"神圣的；圣人（阴性复数）",
+"santo"
+],
+"seguidores": ["follower",
+"粉丝（复数）",
+"seguidor"
+],
+"sexta": ["sixth",
+"第六（阴性）",
+"sexto"
+],
+"silencios": ["silence",
+"安静（复数）",
+"silencio"
+],
+"simbólica": ["token, symbolic",
+"象征性的（阴性）",
+"simbólico"
+],
+"similares": ["similar",
+"相似的（复数）",
+"similar"
+],
+"sinceros": ["sincere",
+"真诚的（复数）",
+"sincero"
+],
+"situaciones": ["situation",
+"情况（复数）",
+"situación"
+],
+"sonidos": ["sound",
+"声音（复数）",
+"sonido"
+],
+"sospechosa": ["suspicious",
+"可疑的（阴性）",
+"sospechoso"
+],
+"tanta": ["so much",
+"这么多（阴性）",
+"tanto"
+],
+"tantos": ["so much",
+"这么多（复数）",
+"tanto"
+],
+"tapias": ["wall",
+"围墙（复数）",
+"tapia"
+],
+"teclados": ["keyboard",
+"键盘（复数）",
+"teclado"
+],
+"tediosa": ["tedious",
+"枯燥的（阴性）",
+"tedioso"
+],
+"temporadas": ["season",
+"季（复数）",
+"temporada"
+],
+"testigos": ["witness",
+"证人（复数）",
+"testigo"
+],
+"tibias": ["lukewarm",
+"温热的（阴性复数）",
+"tibio"
+],
+"títulos": ["title",
+"标题（复数）",
+"título"
+],
+"tonos": ["tone",
+"音调（复数）",
+"tono"
+],
+"tonterías": ["silly thing",
+"傻话，小事（复数）",
+"tontería"
+],
+"torpes": ["clumsy",
+"笨拙的（复数）",
+"torpe"
+],
+"tremenda": ["tremendous",
+"惊人的（阴性）",
+"tremendo"
+],
+"trucos": ["trick",
+"诀窍（复数）",
+"truco"
+],
+"turísticos": ["tourist (adj.)",
+"旅游的（复数）",
+"turístico"
+],
+"vacíos": ["empty",
+"空的（复数）",
+"vacío"
+],
+"verdaderas": ["true",
+"真正的（阴性）（复数）",
+"verdadero"
+],
+"veterana": ["senior, veteran",
+"资历最老的（阴性）",
+"veterano"
+],
+"viajeros": ["traveller",
+"旅客（复数）",
+"viajero"
+],
+"vigas": ["beam",
+"房梁（复数）",
+"viga"
+],
+"vocales": ["vowel",
+"元音（复数）",
+"vocal"
+],
+"voluntarios": ["volunteer",
+"志愿者（复数）",
+"voluntario"
+],
+"votos": ["vote",
+"选票（复数）",
+"voto"
+],
+"zonas": ["area",
+"地区（复数）",
+"zona"
+],
+"zoos": ["zoo",
+"动物园（复数）",
+"zoo"
 ]
 };
 const PHR=[
@@ -17163,5 +23457,55 @@ const PHR=[
 "buen viaje",
 "have a good trip",
 "旅途愉快"
+],
+[
+"a fin de cuentas",
+"when all's said and done",
+"说到底"
+],
+[
+"al fin y al cabo",
+"after all",
+"毕竟"
+],
+[
+"en absoluto",
+"not at all",
+"一点也不"
+],
+[
+"dar por hecho",
+"take for granted",
+"想当然"
+],
+[
+"de todas formas",
+"anyway",
+"反正"
+],
+[
+"a toda prisa",
+"in a great hurry",
+"飞快地"
+],
+[
+"con todo",
+"even so",
+"即便如此"
+],
+[
+"ni siquiera",
+"not even",
+"连……都不"
+],
+[
+"acto seguido",
+"straight afterwards",
+"紧接着"
+],
+[
+"de ahí que",
+"which is why",
+"所以"
 ]
 ];

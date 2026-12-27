@@ -93,7 +93,7 @@ const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
 const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 // ---- levels: every scene and text exists once per finished level ----
-const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1','B2'];
+const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1','B2','C1'];
 // a parent opens levels for each account; without accounts every finished level is open
 const allow=()=>me?me.levels:LVS,can=l=>READY.includes(l)&&allow().includes(l),open=()=>LVS.filter(can);
 const mayC=s=>s.b?can(s.lv):can('B1')||can(s.lv),mayS=s=>can(s.cl||'B1'),mayD=l=>allow().includes(l);
@@ -101,16 +101,16 @@ const near=l=>LVS.slice(0,LVS.indexOf(l)+1).filter(can).pop()||open()[0];
 const curLv=()=>can(S.lv)?S.lv:near('B1'),setLv=l=>{S.lv=l;save()};
 const atLv=l=>SCENES.filter(s=>l==='B1'?!s.b:s.lv===l),stLv=l=>STORIES.filter(s=>(s.cl||'B1')===l);
 function home(){
-  const lv=curLv(),pool=atLv(lv),texts=stLv(lv);
+  const lv=curLv(),pool=atLv(lv),texts=stLv(lv),bar=BAR[lv]||BARRIO;
   $('#levels').innerHTML=LVS.map(l=>`<button class="b" data-lv="${l}" aria-pressed="${l===lv}" ${can(l)?'':'disabled'}>${l}${can(l)?'':`<small>${READY.includes(l)?'未开通':'准备中'}</small>`}</button>`).join('')+(lv?'':'<p style="font-weight:700;margin:0">这个账号还没有能用的级别，请家长开通。</p>');
   $('#goTest').disabled=!lv;const ac=$('#acct');ac.hidden=!me;if(me)ac.textContent=me.name+(net==='off'?'（离线）':'');
   $('#where').textContent=me?'学习记录存在你的账号里，也留一份在这台设备上；录音不保存、不上传。':'学习记录只保存在这台设备上；录音不保存、不上传。';
-  $('#street').innerHTML=BARRIO.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>pool.find(s=>(s.b||s.id)===id)).filter(Boolean).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
+  $('#street').innerHTML=bar.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>pool.find(s=>(s.b||s.id)===id)).filter(Boolean).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
     return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('')}</div></div>`).join('');
-  $('#jump').innerHTML=BARRIO.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('')+`<button class="b go" data-ba="8">读文章（${texts.length} 篇）</button>`;
+  $('#jump').innerHTML=bar.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('')+`<button class="b go" data-ba="8">读文章（${texts.length} 篇）</button>`;
   const card=s=>`<button data-go="story-${s.id}">${s.ic?`<span class="ico">${ART[s.ic]}</span>`:`<img src="img/${s.b||s.id}-0.jpg" alt="" loading="lazy">`}<span><span class="es-t" lang="es">${s.es}</span>${s.zh}<br><small>${s.lv}${S.read[s.id]?'，读完了':''}</small></span></button>`;
   const got=a=>a.filter(s=>S.read[s.id]).length,A=texts.filter(s=>!s.ic),B=texts.filter(s=>s.ic);
-  $('#books').innerHTML=[['图画故事',A],['知识和生活',B]].map(([h,a])=>`<h3>${h}（读完 ${got(a)} / ${a.length}）</h3><div class="bk">${a.map(card).join('')}</div>`).join('');
+  $('#books').innerHTML=(texts[0]?.g?[...new Set(texts.map(s=>s.g))].map(g=>[g,texts.filter(s=>s.g===g)]):[['图画故事',A],['知识和生活',B]]).map(([h,a])=>`<h3>${h}（读完 ${got(a)} / ${a.length}）</h3><div class="bk">${a.map(card).join('')}</div>`).join('');
   const n=streak();$('#streak').textContent=n?`连续 ${n} 天`:'今天开始第一天';
   const p=S.pl,q=S.tp;$('#goTest').textContent=q?`继续水平测试（第 ${q.length+1} 题）`:p?`我的计划 ${p.lv}（${p.tasks.filter(isDone).length} / ${p.tasks.length}）`:'测测我的水平（20 题）';$('#goTest').dataset.go=q||!p?'test':'plan'}
 const bub=(s,i,show=ES)=>`<div class="m ${i%2?'y':''}"><div><small>${i%2?'你':s.who}</small>${pl(s.id+'-'+i,'听这句')}${tri(L(s.t[i]),show)}</div></div>`;
@@ -176,7 +176,7 @@ function story(s){let i=0;
     if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
 // ---- placement test, personal plan, targeted drills ----
-const LEV=['A1','A2','B1','B2'],NEED={A1:3,A2:3,B1:4,B2:4};
+const LEV=['A1','A2','B1','B2'],DLV=[...LEV,'C1'],NEED={A1:3,A2:3,B1:4,B2:4};
 const SK={pas:'讲过去的事',subj:'虚拟式',pron:'代词',ser:'ser、estar 和介词',cond:'将来和假设',habla:'对话里怎么说',oido:'听力'};
 const TRAIN={cine:'pron',piscina:'pron habla',museo:'habla ser',atracciones:'cond pas',acampada:'cond subj',patines:'subj pas',fotos:'subj',escape:'pas ser',pizza:'subj habla',fruta:'ser subj',tortilla:'ser pron',bocadillo:'pron habla',excursion:'pron subj',delegado:'subj cond',habitacion:'pron',hermano:'pron habla',perro:'cond pron',enfermo:'subj',llamar:'subj cond',paquete:'pron subj',taxi:'cond habla',avion:'pron ser',hotel:'ser habla',autobus:'subj habla',ropa:'subj pron',farmacia:'subj habla',correos:'pron cond',peluqueria:'pron ser',cumple:'subj pas',uvas:'subj cond',reyes:'pas',carnaval:'pron cond',verbena:'habla pron',inocentes:'habla pron',torneo:'cond ser',teatro:'habla pron',menu:'pron habla ser',churros:'cond habla',llamada:'pas subj',retiro:'pas cond',consejo:'subj cond',partido:'pas cond',juego:'pron habla',vuelta:'habla subj',examen:'pron pas',palabra:'ser habla',cena:'habla pron',metro:'ser cond',helado:'pron habla',calle:'ser habla',finde:'pas',pantallas:'cond subj',grupo:'subj habla',enfado:'pas habla',restaurante:'habla subj',devolver:'pron',medico:'pas cond',tren:'cond ser',planes:'habla cond',libros:'subj',perdido:'pas pron',mascota:'subj pron',debate:'subj cond',revista:'cond pas'};
 const ABOUT={A1:'刚起步：能打招呼、说自己是谁、点简单的东西。',A2:'能应付熟悉的日常小事，比如买东西、问路、说昨天做了什么。',B1:'能讲经历、说看法、处理日常中的小麻烦。',B2:'能比较自如地讨论、假设和说服别人。'};
@@ -192,9 +192,9 @@ function makePlan(a){
   const low=k=>k.miss.length?LEV.indexOf(k.miss[0]):9;
   const order=Object.keys(sk).sort((x,y)=>low(sk[x])-low(sk[y])||sk[x].r/sk[x].n-sk[y].r/sk[y].n);
   const weak=order.slice(0,3),want=lv,fresh=s=>S.done[s.id]?.every(Boolean)?1:0;
-  const far=s=>Math.abs(LEV.indexOf(s.lv)-LEV.indexOf(want)),fit=s=>{const i=weak.findIndex(w=>TRAIN[s.b||s.id].includes(w));return i<0?3:i};
+  const far=s=>Math.abs(LVS.indexOf(s.lv)-LVS.indexOf(want)),fit=s=>{const i=weak.findIndex(w=>TRAIN[s.b||s.id]?.includes(w));return i<0?3:i};
   const sc3=SCENES.filter(mayC).sort((x,y)=>fresh(x)-fresh(y)||far(x)-far(y)||fit(x)-fit(y)).slice(0,3);
-  const tasks=[];weak.forEach((w,i)=>{const dl=sk[w].miss.length?cl(sk[w].miss[0]):up,ok=LEV.filter(mayD).sort((x,y)=>Math.abs(LEV.indexOf(x)-LEV.indexOf(dl))-Math.abs(LEV.indexOf(y)-LEV.indexOf(dl)));if(ok.length)tasks.push({t:'d',id:w+ok[0]});if(sc3[i])tasks.push({t:'c',id:sc3[i].id})});
+  const tasks=[];weak.forEach((w,i)=>{const dl=sk[w].miss.length?cl(sk[w].miss[0]):up,ok=DLV.filter(mayD).sort((x,y)=>Math.abs(LVS.indexOf(x)-LVS.indexOf(dl))-Math.abs(LVS.indexOf(y)-LVS.indexOf(dl)));if(ok.length)tasks.push({t:'d',id:w+ok[0]});if(sc3[i])tasks.push({t:'c',id:sc3[i].id})});
   const ts=stLv(near(lv)),s=ts.find(s=>!S.read[s.id])||ts[0];if(s)tasks.push({t:'s',id:s.id});
   return {lv,t:Date.now(),d:day(),ok:a.filter(x=>x===0).length,by,sk,weak:weak.filter(w=>sk[w].miss.length),tasks,a}}
 const gap=q=>q.q.replace('___','<span class="gap">＿＿＿</span>');
@@ -211,7 +211,7 @@ function plan(){const p=S.pl;if(!p){location.hash='test';return}
 <div class="box"><h2>七项能力</h2>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="win" role="img" aria-label="答对 ${p.sk[k].r} / ${p.sk[k].n}">${Array.from({length:p.sk[k].n},(_,j)=>`<i class="${j<p.sk[k].r?'on':''}"></i>`).join('')}</span></div>`).join('')}<p class="fine">${p.weak.length?`先练：${p.weak.map(w=>SK[w]).join(' · ')}。`:'全部答对！计划里放的是更难的内容。'}</p></div>
 <div class="box"><h2>我的学习计划</h2><p style="margin:0 0 10px">${n<0?'全部完成！隔几个星期再测一次，看看进步。':'按顺序来，一天一两项就够。'}</p>${p.tasks.map((x,i)=>`<button class="task ${isDone(x)?'dn':''} ${i===n?'nx':''}" data-go="${taskHash(x)}"><span>${taskName(x)}</span><em>${isDone(x)?'完成':i===n?'现在做':''}</em></button>`).join('')}</div>
 ${bad.length?`<details class="box"><summary>看看错题（${bad.length}）</summary>${bad.map(([q,i])=>`<div class="wr">${pl('test-'+i,'听正确的句子')}${tri([q.es,q.zh,q.en],{es:1,zh:1})}<p>${q.y}</p></div>`).join('')}</details>`:''}
-<details class="box"><summary>全部专项练习</summary>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="row">${LEV.filter(mayD).map(l=>`<button class="b" data-go="drill-${k+l}">${l}</button>`).join('')}</span></div>`).join('')}</details>
+<details class="box"><summary>全部专项练习</summary>${Object.keys(SK).map(k=>`<div class="sk"><span>${SK[k]}</span><span class="row">${DLV.filter(mayD).map(l=>`<button class="b" data-go="drill-${k+l}">${l}</button>`).join('')}</span></div>`).join('')}</details>
 <p class="fine">这是 20 题的快速估计，只测语法、用法和听力，不测口语和写作，不能代替正式考试。</p><button class="b" id="again">重新测试</button>`;
   $('#again').onclick=()=>{S.tp=[];save();location.hash='test'}}
 function drill(id){const k=id.slice(0,-2),l=id.slice(-2),que=DRILLS[k].map((q,i)=>[q,i]).filter(([q])=>q.l===l),tot=que.length;let n=0,first=0,again=false;
@@ -266,7 +266,7 @@ async function manage(){
 ERR.dup='已经有这个名字了，换一个。';
 // ---- routing: #finde-0 … #finde-4, #story-0158, #daily ----
 function route(){shut();stop();dropRec();const out=cloud&&!me;$('#back').hidden=$('#slow').hidden=out;if(out){$('#home').hidden=true;$('#app').hidden=false;return login()}const h=location.hash.slice(1),m=h.match(/^([a-z]+)(?:-(\w+))?$/)||[];
-  sc=SCENES.find(s=>s.id===m[1]&&mayC(s));const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]&&mayS(s)),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&LEV.includes(m[2].slice(-2))&&mayD(m[2].slice(-2)),ac=me&&(h==='account'||h==='manage'&&me.admin),on=!!(sc||st||dr||ac||['daily','test','plan'].includes(h));
+  sc=SCENES.find(s=>s.id===m[1]&&mayC(s));const st=m[1]==='story'&&STORIES.find(s=>s.id===m[2]&&mayS(s)),dr=m[1]==='drill'&&DRILLS[m[2]?.slice(0,-2)]&&DLV.includes(m[2].slice(-2))&&mayD(m[2].slice(-2)),ac=me&&(h==='account'||h==='manage'&&me.admin),on=!!(sc||st||dr||ac||['daily','test','plan'].includes(h));
   $('#home').hidden=on;$('#app').hidden=!on;v.innerHTML='';
   if(sc)pack(sc.id);if(sc){const d=S.done[sc.id]||[];step=m[2]!=null?Math.min(4,+m[2]||0):Math.max(0,STEPS.findIndex((_,k)=>!d[k]));scene()}else if(st){const h0=location.hash;v.innerHTML='<p class="tip">正在打开……</p>';Promise.all([pack(st.id),st.pg?pack(st.b):0]).then(()=>{if(location.hash===h0)story(st)})}else if(dr)drill(m[2]);else if(ac)h==='manage'?manage():account();else if(h==='test')test();else if(h==='plan')plan();else if(on)daily();else home();
   scrollTo(0,0);if(on)$('h1',v)?.focus({preventScroll:true})}
