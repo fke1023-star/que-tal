@@ -93,7 +93,7 @@ const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|
 const COL=[['#f2545b','#fff','#1f4fd8'],['#1f4fd8','#fff','#f2545b'],['#fff6e0','#1d1a3a','#12907f'],['#12807a','#fff','#f2545b'],['#ff8a3d','#1d1a3a','#1f4fd8'],['#7b3fc4','#fff','#ff8a3d']];
 const BARRIO=[['和朋友聊','llamada consejo partido juego finde enfado planes palabra'],['一起去玩','cine piscina museo atracciones acampada patines escape retiro'],['吃吃喝喝','menu churros restaurante helado pizza fruta tortilla bocadillo'],['在学校','vuelta examen grupo excursion delegado debate revista teatro'],['在家里','cena pantallas habitacion hermano perro enfermo llamar paquete'],['路上','metro tren calle taxi avion hotel autobus fotos'],['办事买东西','perdido devolver medico libros mascota ropa farmacia correos'],['节日和活动','cumple uvas reyes carnaval verbena inocentes torneo peluqueria']];
 // ---- levels: every scene and text exists once per finished level ----
-const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1'];
+const LVS=['A1','A2','B1','B2','C1','C2'],READY=['A1','A2','B1','B2'];
 // a parent opens levels for each account; without accounts every finished level is open
 const allow=()=>me?me.levels:LVS,can=l=>READY.includes(l)&&allow().includes(l),open=()=>LVS.filter(can);
 const mayC=s=>s.b?can(s.lv):can('B1')||can(s.lv),mayS=s=>can(s.cl||'B1'),mayD=l=>allow().includes(l);
