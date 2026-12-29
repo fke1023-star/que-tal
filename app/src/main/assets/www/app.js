@@ -46,7 +46,7 @@ async function say(id){stop();const t=tok,u=await src(id);return t===tok&&u?play
 const PI='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" /><path d="M12 9l12 7-12 7z"/></svg>';
 const pl=(id,t='播放')=>`<button class="pl" data-say="${id}">${PI}<span>${t}</span></button>`;
 // ---- one sentence with its own language buttons: x = [es, zh, en], show = {es,zh,en}, ls = languages offered ----
-const LG={es:['原文','es'],zh:['中文','zh-CN'],en:['EN','en']};
+const LG={es:['ES','es'],zh:['中文','zh-CN'],en:['EN','en']};
 const tri=(x,show,ls=['es','zh','en'],k='')=>`<div class="tri" ${k&&`data-keep="${k}"`}>${ls.map(l=>`<p class="x-${l}" lang="${LG[l][1]}" ${show[l]?'':'hidden'}>${l==='es'?words(x[0]):x[['es','zh','en'].indexOf(l)]}</p>`).join('')}<div class="lg">${ls.map(l=>`<button data-lg="${l}" aria-pressed="${!!show[l]}" aria-label="${l==='es'?'西语原文':l==='zh'?'中文翻译':'英文翻译'}">${LG[l][0]}</button>`).join('')}</div></div>`;
 // ---- tap a Spanish word: meaning in English and Chinese (dict.js) ----
 const WORD=/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+/g,words=s=>s.replace(WORD,'<span class="wd">$&</span>');
