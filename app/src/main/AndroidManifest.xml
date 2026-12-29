@@ -5,8 +5,8 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
-    <application android:label="¿Qué tal?" android:icon="@mipmap/ic_launcher" android:allowBackup="true" android:theme="@style/App">
-        <activity android:name=".MainActivity" android:exported="true"
+    <application android:label="¿Qué tal?" android:icon="@mipmap/ic_launcher" android:allowBackup="true" android:enableOnBackInvokedCallback="true" android:theme="@style/App">
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>

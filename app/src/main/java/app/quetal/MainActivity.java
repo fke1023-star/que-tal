@@ -4,9 +4,14 @@ import android.Manifest;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.graphics.Insets;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.view.WindowInsets;
 import android.webkit.*;
+import android.widget.FrameLayout;
+import android.window.OnBackInvokedDispatcher;
 import java.io.*;
 import java.util.*;
 
@@ -20,7 +25,19 @@ public class MainActivity extends Activity {
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
         web = new WebView(this);
-        setContentView(web);
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(0xff1d1a3a);
+        root.addView(web);
+        setContentView(root);
+        // Android 15+ draws apps under the system bars: keep the page clear of the bars, camera cutout and keyboard.
+        if (Build.VERSION.SDK_INT >= 35) root.setOnApplyWindowInsetsListener((v, in) -> {
+            Insets i = in.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+            v.setPadding(i.left, i.top, i.right, i.bottom);
+            return WindowInsets.CONSUMED;
+        });
+        // Android 13+ delivers Back here; Android 16 no longer calls onBackPressed.
+        if (Build.VERSION.SDK_INT >= 33) getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::back);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
@@ -72,7 +89,8 @@ public class MainActivity extends Activity {
         return "application/octet-stream";
     }
 
-    @Override public void onBackPressed() {
+    @Override public void onBackPressed() { back(); } // Android 12 and older
+    private void back() {
         web.evaluateJavascript("goBack()", v -> { if (!"true".equals(v)) finish(); });
     }
     @Override protected void onPause() { super.onPause(); web.onPause(); }
