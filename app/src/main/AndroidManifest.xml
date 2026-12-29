@@ -5,6 +5,8 @@
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <!-- lets the app find the phone's speech recognition service (Android 11 and later) -->
+    <queries><intent><action android:name="android.speech.RecognitionService"/></intent></queries>
     <application android:label="¿Qué tal?" android:icon="@mipmap/ic_launcher" android:allowBackup="true" android:theme="@style/App">
         <activity android:name=".MainActivity" android:exported="true"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode">

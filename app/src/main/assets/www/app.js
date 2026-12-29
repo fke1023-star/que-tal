@@ -42,7 +42,7 @@ const pack=p=>(p=GRP[p]||p,packs[p]??=new Promise(res=>{const s=document.createE
 async function src(id){await pack(id.slice(0,id.lastIndexOf('-')));return clip[id]}
 const stop=()=>{tok++;player.pause();if(cur){cur();cur=null}};
 function playUrl(u){return new Promise(res=>{cur=()=>res(false);player.onended=()=>{cur=null;res(true)};player.onerror=()=>{cur=null;res(false)};player.src=u;player.preservesPitch=true;player.playbackRate=slow?.78:1;player.play().catch(()=>{cur=null;res(false)})})}
-async function say(id){stop();const t=tok,u=await src(id);return t===tok&&u?playUrl(u):false}
+async function say(id){const h=$('[data-hear].live');if(h){Hear.drop();hearIdle(h)}stop();const t=tok,u=await src(id);return t===tok&&u?playUrl(u):false}
 const PI='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" /><path d="M12 9l12 7-12 7z"/></svg>';
 const pl=(id,t='播放')=>`<button class="pl" data-say="${id}">${PI}<span>${t}</span></button>`;
 // ---- one sentence with its own language buttons: x = [es, zh, en], show = {es,zh,en}, ls = languages offered ----
@@ -71,11 +71,12 @@ const L=l=>[l.es,l.zh,l.en],ES={es:1};
 const cueShow=()=>S.cue||{zh:true},stShow=()=>S.st||{es:true};
 // ---- recorder: record, then compare with the model voice ----
 let mr=null,recUrl=null;
-const dropRec=()=>{if(mr){mr.onstop=null;try{mr.stop()}catch{}mr.stream.getTracks().forEach(t=>t.stop());mr=null}if(recUrl){URL.revokeObjectURL(recUrl);recUrl=null}};
+const dropRec=()=>{Hear.drop();if(mr){mr.onstop=null;try{mr.stop()}catch{}mr.stream.getTracks().forEach(t=>t.stop());mr=null}if(recUrl){URL.revokeObjectURL(recUrl);recUrl=null}};
 const recHtml='<div class="rec"><button class="b go" data-rec>开始录音</button><button class="b" data-mine hidden>听我说的</button></div><p class="recm" role="status" hidden></p>';
 async function recTap(b){
   const box=b.closest('.box'),mine=$('[data-mine]',box),msg=$('.recm',box);
   if(mr){mr.stop();return}
+  const h=$('[data-hear].live');Hear.drop();if(h)hearIdle(h);
   stop();b.disabled=true;
   try{
     if(!navigator.mediaDevices||!window.MediaRecorder)throw 0;
@@ -87,6 +88,28 @@ async function recTap(b){
     mr.start();b.textContent='说完了，停止';b.classList.add('live');msg.hidden=true;
   }catch{msg.textContent='这里用不了麦克风。没关系，大声说出来，再听示范比一比。';msg.hidden=false;b.hidden=true}
   b.disabled=false}
+const voiceNote=()=>'录音不保存。'+(Hear.can()?'点“查对错”时，由手机系统或浏览器自带的语音识别来听，声音可能会发给它们的服务商（例如谷歌、苹果）。':'');
+// ---- say it, then compare with the model sentence (hear.js) ----
+let aim=null; // {id, es, w: known mistakes [[text, reason]]}
+const hearHtml=t=>Hear.can()?`<div class="rec"><button class="b go" data-hear="${t}">${t}</button></div><p class="hl" lang="es" hidden></p><div class="hr" role="status"></div>`:'';
+const sayBox=()=>Hear.can()?hearHtml('开始说，查对错')+recHtml.replace('b go','b').replace('开始录音','只录音，自己听'):recHtml;
+const hearIdle=b=>{b.classList.remove('live');b.textContent=b.dataset.hear;const l=$('.hl',b.closest('.box'));l.hidden=true;l.textContent=''};
+const HERR={'not-allowed':'没有麦克风或语音识别的权限。在手机或浏览器的设置里打开，再试一次。','service-not-allowed':'这个浏览器不让用语音识别。换 Chrome 或 Safari 打开，或者用“只录音”。',network:'语音识别要联网，现在连不上。先用“只录音”，听示范比一比。','language-not-supported':'这台设备的语音识别没有西班牙语。在系统的语音输入设置里加上西班牙语，再试。',silent:'没有听到声音。靠近一点，大声再说一次。'};
+function hearTap(b){
+  if(b.classList.contains('live')){b.textContent='正在比对…';hearing.end();return}
+  const box=b.closest('.box'),line=$('.hl',box),out=$('.hr',box),to=aim;if(mr)mr.stop();stop();out.innerHTML='';
+  b.classList.add('live');b.textContent='说完了';line.hidden=false;line.textContent='正在听…';
+  hearing=Hear.listen({text:t=>{line.textContent=t||'正在听…'},full:s=>{const m=Hear.best(to.es,s);return m.ok===m.n},
+    done:(s,e)=>{if(!b.isConnected)return;hearIdle(b);b.dataset.hear='再说一次';b.textContent='再说一次';
+      if(!s.length){out.innerHTML=`<p class="er">${HERR[e]||'这次没识别成功，再试一次。'}</p>`;return}
+      out.innerHTML=verdict(Hear.best(to.es,s),to,s);const rv=$('#rev',box);if(rv)rv.hidden=true;out.scrollIntoView({block:'nearest',behavior:'smooth'})}})}
+let hearing=null;
+const esc2=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+function verdict(m,to,segs){
+  const slip=(to.w||[]).map(w=>({w,m:Hear.best(w[0],segs)})).filter(x=>x.m.score>m.score&&x.m.ok===x.m.n)[0],p=m.ok/m.n,left=m.n-m.ok;let i=0;
+  const model=to.es.replace(/\d+(?:[:.]\d+)*|[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+/g,w=>{const c=Hear.words(w).length,k=c?Math.min(...m.st.slice(i,i+c)):2,h=m.as[i];i+=c;return`<span class="wd ${['hm','hc','hk'][k]}">${w}</span>`+(k===1&&h?`<small class="hs">你说的像 ${esc2(h)}</small>`:'')});
+  const head=left===0?(m.extra.length>1?'范文里的词都说到了，还多说了几个。':'全说对了！'):p>=.8?`很接近，还差 ${left} 个词。`:p>=.4?`说对了 ${m.ok} / ${m.n} 个词。`:'和范文不太一样。如果你换了一种说法，意思对也可以。';
+  return`<p class="msg${p<.8?' mid':''}">${head}</p><p class="hh">听到你说</p><p class="ht" lang="es">${esc2(m.heard)}</p><p class="hh">范文</p><p class="ht" lang="es">${model}</p>${slip?`<p class="slip">小心这里：${slip.w[1]}</p>`:''}${left?'<p class="fine">绿色：说对了。虚线：没听到，或者听着像别的词。机器偶尔会听错，拿不准就听示范。</p>':''}${pl(to.id,'听示范')}`}
 // ---- views ----
 const v=$('#v');let sc,step,on={};
 const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -104,7 +127,7 @@ function home(){
   const lv=curLv(),pool=atLv(lv),texts=stLv(lv),bar=BAR[lv]||BARRIO;
   $('#levels').innerHTML=LVS.map(l=>`<button class="b" data-lv="${l}" aria-pressed="${l===lv}" ${can(l)?'':'disabled'}>${l}${can(l)?'':`<small>${READY.includes(l)?'未开通':'准备中'}</small>`}</button>`).join('')+(lv?'':'<p style="font-weight:700;margin:0">这个账号还没有能用的级别，请家长开通。</p>');
   $('#goTest').disabled=!lv;const ac=$('#acct');ac.hidden=!me;if(me)ac.textContent=me.name+(net==='off'?'（离线）':'');
-  $('#where').textContent=me?'学习记录存在你的账号里，也留一份在这台设备上；录音不保存、不上传。':'学习记录只保存在这台设备上；录音不保存、不上传。';
+  $('#where').textContent=me?'学习记录存在你的账号里，也留一份在这台设备上；'+voiceNote():'学习记录只保存在这台设备上；'+voiceNote();
   $('#street').innerHTML=bar.map(([t,ids],n)=>`<h2 class="ba" id="ba${n}">${t}</h2><div class="street"><div class="g">${ids.split(' ').map(id=>pool.find(s=>(s.b||s.id)===id)).filter(Boolean).map((s,i)=>{const c=COL[(i*5+(i/4|0))%6],d=S.done[s.id]||[],n=d.filter(Boolean).length;
     return `<button class="h ${i%3==1?'f':''}" style="--c:${c[0]};--t:${c[1]};--a:${c[2]}" data-go="${s.id}" aria-label="${s.zh}，已完成 ${n} / 5 步"><span class="roof"></span><span class="wall" style="padding-top:${[14,40,24,52][(i*3+(i/4|0))%4]}px"><span class="win">${STEPS.map((_,k)=>`<i class="${d[k]?'on':''}"></i>`).join('')}</span><b lang="es">${s.es}</b><span class="shop"><span class="aw"></span>${ART[s.ic]}${s.zh}<small>${s.lv}</small></span></span></button>`}).join('')}</div></div>`).join('');
   $('#jump').innerHTML=bar.map(([t],n)=>`<button class="b" data-ba="${n}">${t}</button>`).join('')+`<button class="b go" data-ba="8">读文章（${texts.length} 篇）</button>`;
@@ -152,8 +175,8 @@ function build(r){let i=1;
       else{draw(b);$('#bm').textContent='红色的这个词，位置不对。'}};
     draw()};go()}
 function act(r){let i=1;
-  const go=()=>{dropRec();const l=sc.t[i];
-    r.innerHTML=`<p class="tip">第 ${(i+1)/2} / 4 句。${sc.who}说完，你看着提示，用西语说出来。</p>${bub(sc,i-1)}<div class="box"><div class="cue">${tri(L(l),cueShow(),['zh','en'],'cue')}</div>${recHtml}<div class="rec"><button class="b" id="rev">看示范</button></div><div id="mod" hidden><div class="ansr">${tri(L(l),ES)}</div>${pl(sc.id+'-'+i,'听示范')}<p style="margin:8px 0 0">说法不一样也没关系，意思到了、语法对，就很好。</p></div></div><div class="row"><button class="b go" id="y">说出来了</button><button class="b" id="no">还不熟，过几天再考我</button></div>`;
+  const go=()=>{dropRec();const l=sc.t[i];aim={id:sc.id+'-'+i,es:l.es,w:l.w};
+    r.innerHTML=`<p class="tip">第 ${(i+1)/2} / 4 句。${sc.who}说完，你看着提示，用西语说出来。</p>${bub(sc,i-1)}<div class="box"><div class="cue">${tri(L(l),cueShow(),['zh','en'],'cue')}</div>${sayBox()}<div class="rec"><button class="b" id="rev">看示范</button></div><div id="mod" hidden><div class="ansr">${tri(L(l),ES)}</div>${pl(sc.id+'-'+i,'听示范')}<p style="margin:8px 0 0">说法不一样也没关系，意思到了、语法对，就很好。</p></div></div><div class="row"><button class="b go" id="y">说出来了</button><button class="b" id="no">还不熟，过几天再考我</button></div>`;
     say(sc.id+'-'+(i-1));$('#rev').onclick=e=>{$('#mod').hidden=false;e.currentTarget.hidden=true;say(sc.id+'-'+i)};
     const n=ok=>{rate(sc.id+'-'+i,ok);stop();dropRec();i+=2;if(i<sc.t.length+1)go();else{r.innerHTML='';done(3,'整段对话你都演下来了。')}};
     $('#y').onclick=()=>n(true);$('#no').onclick=()=>n(false)};go()}
@@ -168,11 +191,11 @@ function daily(){
   const open=(m)=>{dropRec();const p=all.length?all[Math.random()*all.length|0][0]:SCENES.find(s=>s.id==='finde'),i=Math.random()*2|0;v.innerHTML=hd+`<p class="tip">${m}</p>`+qbox(p.id+'-q'+i,p.q[i],'<p style="margin:0">今天的聊天题：想到什么说什么，至少三句。</p>')+'<button class="b go" id="dd">聊完了</button>';$('#dd').onclick=()=>{active();location.hash=''}};
   if(!all.length)return open('先去街上听完一段对话，它的句子就会出现在这里。今天先来聊聊：');
   const go=()=>{if(n>=due.length)return open(due.length?`${due.length} 句练完，${ok} 句脱口而出。最后聊一题：`:'今天要复习的都练完了。聊一题吧：');
-    dropRec();const [s,i]=due[n];v.innerHTML=hd+`<p class="tip">第 ${n+1} / ${due.length} 句，来自“${s.zh}”</p>${bub(s,i-1,{})}<div class="box"><div class="cue">${tri(L(s.t[i]),cueShow(),['zh','en'],'cue')}</div>${recHtml}<div class="rec"><button class="b" id="rev">看示范</button></div><div id="mod" hidden><div class="ansr">${tri(L(s.t[i]),ES)}</div>${pl(s.id+'-'+i,'听示范')}</div></div><div class="row"><button class="b go" id="y">脱口而出</button><button class="b" id="no">还不熟</button></div>`;
+    dropRec();const [s,i]=due[n];aim={id:s.id+'-'+i,es:s.t[i].es,w:s.t[i].w};v.innerHTML=hd+`<p class="tip">第 ${n+1} / ${due.length} 句，来自“${s.zh}”</p>${bub(s,i-1,{})}<div class="box"><div class="cue">${tri(L(s.t[i]),cueShow(),['zh','en'],'cue')}</div>${sayBox()}<div class="rec"><button class="b" id="rev">看示范</button></div><div id="mod" hidden><div class="ansr">${tri(L(s.t[i]),ES)}</div>${pl(s.id+'-'+i,'听示范')}</div></div><div class="row"><button class="b go" id="y">脱口而出</button><button class="b" id="no">还不熟</button></div>`;
     say(s.id+'-'+(i-1));$('#rev').onclick=e=>{$('#mod').hidden=false;e.currentTarget.hidden=true;setLg($('.m .tri'),'es',true);say(s.id+'-'+i)};
     const nx=g=>{rate(k(due[n]),g);ok+=g;n++;stop();go()};$('#y').onclick=()=>nx(true);$('#no').onclick=()=>nx(false)};go()}
 function story(s){let i=0;
-  const go=()=>{const p=s.seg[i],last=i==s.seg.length-1;v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>${s.cl||'B1'} · 第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg">${s.ic?`<div class="ico big">${ART[s.ic]}</div>`:`<img src="${(k=>pics[k]||`img/${k}.jpg`)((s.b||s.id)+'-'+(s.pg?s.pg[i]:i))}" alt="">`}${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}<p class="fine" style="margin:8px 0 0">点一下西语单词，看英文和中文。</p></div><div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。${s.ic?'':'CC BY，文字有改写。'}</p>`:''}`;
+  const go=()=>{dropRec();const p=s.seg[i],last=i==s.seg.length-1;aim={id:s.id+'-'+i,es:p[0]};v.innerHTML=`<div class="hd"><div><h1 tabindex="-1" lang="es" style="font-size:30px">${s.es}</h1><p>${s.cl||'B1'} · 第 ${i+1} / ${s.seg.length} 页</p></div></div><div class="pg">${s.ic?`<div class="ico big">${ART[s.ic]}</div>`:`<img src="${(k=>pics[k]||`img/${k}.jpg`)((s.b||s.id)+'-'+(s.pg?s.pg[i]:i))}" alt="">`}${pl(s.id+'-'+i,'听这一页')}${tri(p,stShow(),['es','zh','en'],'st')}<p class="fine" style="margin:8px 0 0">点一下西语单词，看英文和中文。</p></div>${Hear.can()?`<div class="box" style="margin:14px 0 0"><h2>读一读</h2><p style="margin:0">大声读这一页，看看哪些词读对了。</p>${hearHtml('开始读，查对错')}</div>`:''}<div class="row" style="margin:14px 0 20px"><button class="b" id="pv" ${i?'':'disabled hidden'}>上一页</button>${last?'':'<button class="b go" id="nx">下一页</button>'}</div>${last?`<h2 style="font-size:26px;margin-bottom:12px">说说你的想法</h2>${qbox(s.id+'-q',s.q,'')}<p style="font-size:15px">${s.by}。${s.ic?'':'CC BY，文字有改写。'}</p>`:''}`;
     if(last){S.read[s.id]=1;tick('s',s.id);active()}else $('#nx').onclick=()=>{i++;go();scrollTo(0,0);say(s.id+'-'+i)};
     $('#pv').onclick=()=>{i--;stop();dropRec();go();scrollTo(0,0)};};go();say(s.id+'-0')}
 // ---- placement test, personal plan, targeted drills ----
@@ -282,6 +305,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
   else if(d.step!=null){const h=sc.id+'-'+d.step;if(location.hash.slice(1)===h)route();else location.hash=h}
   else if('home' in d||b.id==='back')location.hash='';
   else if('rec' in d)recTap(b);
+  else if('hear' in d)hearTap(b);
   else if('mine' in d){stop();const s=slow;slow=false;playUrl(recUrl);slow=s}
   else if(b.id==='goDaily')location.hash='daily';
   else if(b.id==='slow'){slow=!slow;b.setAttribute('aria-pressed',slow);player.playbackRate=slow?.78:1}});
